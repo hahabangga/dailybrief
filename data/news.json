@@ -1,118 +1,39 @@
 {
   "date": "2026-12-03",
-  "generated_at_utc": "2026-12-02T17:03:28Z",
-  "cutoff_kst": "2026-12-03T02:03:00+09:00",
+  "generated_at_utc": "2026-12-02T23:28:27Z",
+  "cutoff_kst": "2026-12-03T08:28:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+        "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
         "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-        "summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec.",
-        "published": "Wed, 02 Dec 2026 17:02:54 GMT",
-        "published_kst": "2026-12-03T02:02:54+09:00",
+        "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. Lutnick says he’s OK with public Senate hearing on Dec.",
+        "published": "Wed, 02 Dec 2026 23:16:08 GMT",
+        "published_kst": "2026-12-03T08:16:08+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-        "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-        "published": "Wed, 02 Dec 2026 17:02:44 GMT",
-        "published_kst": "2026-12-03T02:02:44+09:00",
+        "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+        "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+        "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter. Salesforce stock sinks 10% on weak earnings and revenue forecast",
+        "published": "Wed, 02 Dec 2026 23:09:21 GMT",
+        "published_kst": "2026-12-03T08:09:21+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
+        "key_figures": [
+          "10%"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-        "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill. Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-        "published": "Wed, 02 Dec 2026 16:58:12 GMT",
-        "published_kst": "2026-12-03T01:58:12+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gold Climbed After A Cooler US Jobs Print - Finimize",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MRHNPYl96dG4wQnh4emZkZERpWllHMUtZbmR1a2tEVzRjakhjSmxoUlNCbmwtRW1RS09PYS1mUGNvb2ZXdW5JVDNGcW44d2x2Z1FXREI5UWZfN3ZiUTZuMXBhaDNMWnJXMmZJMzBYTUNGWV9udEtpYTln?oc=5",
-        "summary": "Gold Climbed After A Cooler US Jobs Print Finimize Gold Climbed After A Cooler US Jobs Print - Finimize",
-        "published": "Wed, 02 Dec 2026 16:47:06 GMT",
-        "published_kst": "2026-12-03T01:47:06+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-        "summary": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High Bloomberg.com Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
-        "published": "Wed, 02 Dec 2026 16:32:43 GMT",
-        "published_kst": "2026-12-03T01:32:43+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVJRY3NWWHVFT1BsNl9pWFRZNk55Mlh6YlV0dTBBU3JnNnRTNTV5c0VzNW9tcWkzLWp5cGxYbjhhT3JGX09tME1oZWhjTFluOUdxbEgxZURZTEpmSEZ4SDY1LUFialBfdVdOYTJTZ1EwV1E2Skk5SmJ6WDBaQ0JJS1hacm9abkJlZ2lkQ2RUNlh2dnVCTy1uZjU5X2pOSWdhQXhXeV9mQjFwTmdQc1kyckJ5Yw?oc=5",
-        "summary": "Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House WTOP News Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House - WTOP News",
-        "published": "Wed, 02 Dec 2026 16:18:57 GMT",
-        "published_kst": "2026-12-03T01:18:57+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "kr": [
-      {
-        "title": "차기 하나은행장에 강성묵 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04TllLRXVPWDFjcFlHTEZZcDZ1MmxyYTFKUHF2XzJBOHVLckRsazMyR2lBOEdKblVuT1lsbF9mTGhfbGZxWTJjSE1tUUx2NDFBYnRETm50NnVnZw?oc=5",
-        "summary": "차기 하나은행장에 강성묵 한국경제 차기 하나은행장에 강성묵 - 한국경제",
-        "published": "Wed, 02 Dec 2026 16:26:00 GMT",
-        "published_kst": "2026-12-03T01:26:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53OE9hX0hMb0hUYUtIZnl6eTN0MkxDNFc4ekx5LV9UZGNNTFFPcDJ6OEsxSTMzelAzU0FBcnU2NlVtZjJCbjcwbk4wMVA1aGk3UVJHTDhBVjhjQQ?oc=5",
-        "summary": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' 한국경제 코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' - 한국경제",
-        "published": "Wed, 02 Dec 2026 16:15:00 GMT",
-        "published_kst": "2026-12-03T01:15:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "경북 전통주 '안동소주', 기술 더해 글로벌 명주로 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CSXgwMTF0NmM3YzRuTS1TWFFhUm1ZRUh1WXpOOXZuendaQjRyXzV4MFZJZU1BMTNmR2tTY2tOWWpXZDJ0UVFMc0NMbW1LSGRpMXhpVnR5MGNBUQ?oc=5",
-        "summary": "경북 전통주 '안동소주', 기술 더해 글로벌 명주로 한국경제 경북 전통주 '안동소주', 기술 더해 글로벌 명주로 - 한국경제",
-        "published": "Wed, 02 Dec 2026 15:46:00 GMT",
-        "published_kst": "2026-12-03T00:46:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
-      {
-        "title": "E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution - Bergen Record",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVk9TYmRkdlg1ZC1DTTNvU1A2MjYyeG9CTEswZGNWS1FUUC1ZbTBVaHRjbFhxN0VNUnlMTUdUczctVFNhWDd0dThWM25FU1ExZDJSTEJEVzQxcy1VVjNZcGc0SDVGSXM0VUFxVnZBeGZVVjluc05zZGNYT2ZqZzRjbFpuOFZSOUNjRE9zSFpLLVNHcG5fRHZ0ZTBuWFU1dEowNEJTbXhBbWlOT1hOcUc0cE80RmRPd3I5bXJ5MUFtZVdoeml2d1FNZTZ4czVDdm9LYzZ2d01qSHpPTjNjVWx4ZTNDTDlFWldoRmQ5bUJzQnV2WEgxS2pRRUhlVk9Xc1ZoVHc?oc=5",
-        "summary": "E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution Bergen Record E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution - Bergen Record",
-        "published": "Wed, 02 Dec 2026 16:53:13 GMT",
-        "published_kst": "2026-12-03T01:53:13+09:00",
+        "title": "President Donald J. Trump tours The People’s House, December 2, 2026 - The White House (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0pjQ19PWU9td3liZHFhSE9RY3BDN1hZTUN2WGNheWJKb1g4cWJtXzNnQXc2SmhrNlRlU0wwaHhQRXBOQU5ocWV4V200WUhVZ0lqRzhtNlJzNi1xOXJaZmZ5VFJfZ29VX0NzVVM2Z3Y1SGk5QTVKUjFwTkpsaWo4UXg4ZTFHOGlycVFQb2JpR1F5TURtYkl2R080akZsM2dxc3c?oc=5",
+        "summary": "Trump tours The People’s House, December 2, 2026 The White House (.gov) President Donald J.",
+        "published": "Wed, 02 Dec 2026 22:57:28 GMT",
+        "published_kst": "2026-12-03T07:57:28+09:00",
         "domain": "google.com",
         "key_figures": [
           "2026"
@@ -121,22 +42,107 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "From control to influence: new Kearney Supply Chain Institute research finds as supply chain risk is increasingly external in origin, success depends on strategic shift from \"partners\" to \"co-architects\" - TMCnet",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wYVVGWTNUekxfQ294YlhsWGpkZmRoWVU1amw4ZjdveFNtYUlMcXdoMmNYaXh3bV9RMkcxaFJNRmh4R185bGQ3UkNFcW9UODZwMUhQTDEyS0cyVWpJczZaZ2x4eWQ?oc=5",
-        "summary": "From control to influence: new Kearney Supply Chain Institute research finds as supply chain risk is increasingly external in origin, success depends on strategic shift from \"partners\" to \"co-architects\" TMCnet From control to influence: new Kearney Supply Chain Institute research finds as supply chain risk is increasingly external in origin, success depends on strategic shift from \"partners\" to \"co-architects\" - TMCnet",
-        "published": "Wed, 02 Dec 2026 15:03:51 GMT",
-        "published_kst": "2026-12-03T00:03:51+09:00",
+        "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+        "summary": "and if the administration turned a blind eye,\" said Rep. \"We need to know if Nvidia broke export control laws ...",
+        "published": "Wed, 02 Dec 2026 22:46:46 GMT",
+        "published_kst": "2026-12-03T07:46:46+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump touts White House historical group after its silence on his changes - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEZnNGxBd0pONUlLOUwwdEJTTzd1ZURyelJJLUg3NnNIZTkwRkJRR3NDZHhzNUh1SkdlVHRzcU1xUFd1bWVMN0haLTNaY2txVTRuRkRrNFd1d2p0czMwOElhNzFpLXQ3SUFsUlY4XzRMM0JnbmZhck1WNVpVbVZGTTl6ODdHMGFIVzdEWmM3OEpMNzFlSTZ3bzR1UDJKU05nRF9CZC04WUVPRnV3V29vTW80X19YSTdjd19GR3J2UQ?oc=5",
+        "summary": "Trump touts White House historical group after its silence on his changes The Washington Post Trump touts White House historical group after its silence on his changes - The Washington Post",
+        "published": "Wed, 02 Dec 2026 22:18:58 GMT",
+        "published_kst": "2026-12-03T07:18:58+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "707 Cayman Holdings (Nasdaq: JEM) Accelerates AI-Driven Supply Chain Transformation Through Strategic High-Performance Computing Partnership - StreetInsider",
-        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNdU5pOUctUWhTVnJyVGFMRlUyVGFVSVBHME5wVDFjaHlfUDluUVZNb0FVelpYYUd4czNZV2JBSENmLWd0d2tBMTlPTllfT1puZGdNWGRJbUVBQ0psV21raDNfeEVfRUM0SlAxZDFxNU9YQjd3NFA1M3MycXFidmFVMXVJbkRLMlVDTE8wT0VyLTRzNVc3Vzh4TzBPSGVIX3A5MEdva2JjSGFvaFVTV2JmNkpiS0VVY2tiNFZmR1p0Y29CUW96ekF3TFdkdnVLWHVQS1QteUxMYXJncnhnV3JZOVQyOGtjZFlQaWRKYzhOcHBialNURWxhOHBQTTJ2NWFtU1VGdDI3dl9qR1Y1bG5DeU1RV3pibzd2SWdrTVZzZ0g0bWsyRWkyV0RmZU0wb2c?oc=5",
-        "summary": "707 Cayman Holdings (Nasdaq: JEM) Accelerates AI-Driven Supply Chain Transformation Through Strategic High-Performance Computing Partnership StreetInsider 707 Cayman Holdings (Nasdaq: JEM) Accelerates AI-Driven Supply Chain Transformation Through Strategic High-Performance Computing Partnership - StreetInsider",
-        "published": "Wed, 02 Dec 2026 14:11:19 GMT",
-        "published_kst": "2026-12-02T23:11:19+09:00",
+        "title": "List: See road closures in downtown DC for Thursday's National Christmas Tree Lighting - NBC4 Washington",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzFlOXBWT2pHb1NzMjJiMUF6Tmt2dEY1SGFxMlRRbGQzNTJBU3NZcjRlNjBJQkIwNWZ4eGI0MUs2VXMyY3VCc3JfTnlROS1EeWxlR0N6aEtEenMtY2NkU3NSdGVVdEdERkhiUUtoaWtWNTlMVkM0ZlZxcE81QWJMQkFmSEtMSUNzVDNlODc4WW9PdzlZc1UyYXZ2RHpjZU5LOXBpNm9zZHZhWU5JdG0tcUg1Qy1oY05nUkx1ckZHMGNuRjNPN19vcXAxc2ZUQUJXQndTRHliTmQxZ9IB4gFBVV95cUxPVzFMN1NsUGNBaVJ2NzVyRExEejlTVVR3SzBla0p1ZklWX29yc2x0LWZsLTRoWEdTYVRzN1RxbTFaa3NMSVRNS1pqNkdERVRZakJ4Q0hqeEZ1cUhmRWswV0NDR01KQzkyUHJrNndqamlvQmcyZEowejUxSVZQQ2N5VW4tcHN5YmlSZ25HNDRxcGEtalVRS2NVSlJERlpGdERKZlZUWWw3MUpjWEcxQk1JWlhOeWhkRnoyUFJqdllVbU5EVm1PYjRoSlFzY2FfZkEyQ3NqLTdZWlBhVm9hYlZpMTZn?oc=5",
+        "summary": "List: See road closures in downtown DC for Thursday's National Christmas Tree Lighting NBC4 Washington List: See road closures in downtown DC for Thursday's National Christmas Tree Lighting - NBC4 Washington",
+        "published": "Wed, 02 Dec 2026 22:15:55 GMT",
+        "published_kst": "2026-12-03T07:15:55+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "kr": [
+      {
+        "title": "5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEQVU2bFdWX2RtYmFpeDIxaUo0MERKQ042S1RRa2dhOHRLbnZwU2ItMXBpUUxVbGFJNVFZdGlwdnp1Z1VoTVRCV3Y5VURrOHZDTUZlaU1FV2Rndw?oc=5",
+        "summary": "5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] 한국경제 5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] - 한국경제",
+        "published": "Wed, 02 Dec 2026 23:24:13 GMT",
+        "published_kst": "2026-12-03T08:24:13+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wOXhIOHBoSjJRU0RPOEE4UDR3Vm1BUU9XT2V4Mm1hNXAzMkhxd2sxbzB3YU5wU1hmbFRlR1kyTTNXSmMwU1JUQVdPMkdVZ2w0Si03a0ptdXE1QQ?oc=5",
+        "summary": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우] 한국경제 이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우] - 한국경제",
+        "published": "Wed, 02 Dec 2026 23:23:38 GMT",
+        "published_kst": "2026-12-03T08:23:38+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "7500"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[마켓라이브]12월 3일 증시 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tWTZjY1VaOENEUXN5alhjWHExdTBuMG1sTXZwNWpBWVJxbWtjMGVVVUcyLU9sVlRVRkpqX0Q2Sjh5TXJobXA4VTZpai1ickkzX2FVc3FfOHhOQQ?oc=5",
+        "summary": "[마켓라이브]12월 3일 증시 한국경제 [마켓라이브]12월 3일 증시 - 한국경제",
+        "published": "Wed, 02 Dec 2026 23:20:55 GMT",
+        "published_kst": "2026-12-03T08:20:55+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "world": [
+      {
+        "title": "Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global - Axios",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjFSYm5PaUVPYlhpVzZWazV5T0FhTUl3WGZqUE4zM1NZWmM1VDdtb2htQVNSWlF4RUd6WUhwT0FkR25uMEdXSTU3WWRtd0hINEh0bHc0cFVTMkZETWNBUkVRLUN4Vkd5eGdFWk1QakFERldfSTZlejhTOVFVR3BadUpBQ2hVaS1NUThqRHhyeEZwWXNIbFFwOHlHaXM5ZURVVGk1NmM0NUNTaTA4eG9VXw?oc=5",
+        "summary": "Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global Axios Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global - Axios",
+        "published": "Wed, 02 Dec 2026 22:03:21 GMT",
+        "published_kst": "2026-12-03T07:03:21+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Supply Chain Maturity Drops at $1B Revenue - Supply & Demand Chain Executive",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQemNGbmZDNUJycXYtVFRHd3NuVWVrTXF2ck9xRm1oT0RReXF0YmVyTUtyX081Y0VxRU9RRmVYWF9qZ3RNbUJkbzhCQTJjc1RvM0JJVkpSOWQzRUpkSHVnZHlYdVFPYzR1SWpCSER0Q0NrS05oRXZJdW9EZlF5S1pPLXdBWkZDLUQ4dWVSU0xCY3ZOcGJjQUFuWkRwanZBamtacE9VYUNRUnVCM3hhdWRTaVgwQ3M3VWUzUDcxLWdiY3lNQ0E2ZlQzZ29pRTlEaGRGWC1KOGowVUVPdng3WVU4c1dvazgyX0hRRGhXQw?oc=5",
+        "summary": "Supply Chain Maturity Drops at $1B Revenue Supply & Demand Chain Executive Supply Chain Maturity Drops at $1B Revenue - Supply & Demand Chain Executive",
+        "published": "Wed, 02 Dec 2026 21:33:25 GMT",
+        "published_kst": "2026-12-03T06:33:25+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "$1"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Your Next Supply Chain May Be The Products You've Already Sold - Investing News Network",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2pTWmI5bkRkX1YwUzFmeS1PVWtaQWxCSHM0eWhZd0Y0QTlvLTNSbjVPM1BQdjZXNnpnMXUtT0pBME1NZkk3VkwzcDhrUktUYXQ2RjlKSWl6WUluT2REc0RkLXVsNXp4X2ZySzlqMW5tMDE3UW1UeDZScjd1aTVWUkxXZ2s5MlVtbWFEOG9tWFVQbkU?oc=5",
+        "summary": "Your Next Supply Chain May Be The Products You've Already Sold Investing News Network Your Next Supply Chain May Be The Products You've Already Sold - Investing News Network",
+        "published": "Wed, 02 Dec 2026 19:02:28 GMT",
+        "published_kst": "2026-12-03T04:02:28+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -144,6 +150,6 @@
       }
     ]
   },
-  "wrap_summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. / 차기 하나은행장에 강성묵 한국경제 차기 하나은행장에 강성묵 - 한국경제 / E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution Bergen Record E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution - Bergen Record",
+  "wrap_summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. Lutnick says he’s OK with public Senate hearing on Dec. / 5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] 한국경제 5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] - 한국경제 / Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global Axios Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global - Axios",
   "invest_summary": ""
 }
