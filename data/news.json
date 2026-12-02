@@ -1,73 +1,71 @@
 {
   "date": "2026-12-02",
-  "generated_at_utc": "2026-12-01T18:12:39Z",
-  "cutoff_kst": "2026-12-02T03:12:00+09:00",
+  "generated_at_utc": "2026-12-02T00:30:08Z",
+  "cutoff_kst": "2026-12-02T09:30:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-        "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees. Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-        "published": "Tue, 01 Dec 2026 17:59:39 GMT",
-        "published_kst": "2026-12-02T02:59:39+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmRnQ0JhdVVqellmdENWMVRFVTNETVpHNHN5QmQ5S2lUaGkzYkxmX2lRM0ZBa09DSWphV3gtdHAwbEZPVWtNYTNuNDZPQzVLMnUtX2IxWU83dkZubTFILTZEaENaYTBOT2h3LW1zMzVNT2xTQnkySHF0SWZ5LTU3Q1ljM1FzMVhEcWNZZENqaXRlN1F0Um5saTF3?oc=5",
-        "summary": "Trump and Azerbaijan leader meet at White House to deepen ties Reuters Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
-        "published": "Tue, 01 Dec 2026 17:49:15 GMT",
-        "published_kst": "2026-12-02T02:49:15+09:00",
+        "title": "Strong US jobs data keeps gold prices pressured amid rate hike expectations - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZXdPa2ktb1FBTFItS0Y3S0owSVR1aUNESkMxOWFXT1pzUGFpQWtMRTRWOFhBMmp6SWFVNG9XVTdFZ3NrR3loc0lJbTVFdzY2OXQ2M2lLMVNTZFRVYVVyc0tRNHdwZkp5ZnpXaWlWcWR4aS1vNVREeFRmQURwbHR5cXNpcWE4Y3JkNnlFZGVjLTljMEJuWFAzaU83aWhRMmQ4SjQ3MG1n?oc=5",
+        "summary": "Strong US jobs data keeps gold prices pressured amid rate hike expectations Crypto Briefing Strong US jobs data keeps gold prices pressured amid rate hike expectations - Crypto Briefing",
+        "published": "Wed, 02 Dec 2026 00:21:47 GMT",
+        "published_kst": "2026-12-02T09:21:47+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-        "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-        "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models. Amazon releases open-weight AI model as potential China crackdown looms",
-        "published": "Tue, 01 Dec 2026 17:45:01 GMT",
-        "published_kst": "2026-12-02T02:45:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Meta is testing whether AI agents can sell hardware",
-        "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-        "summary": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan. Meta is testing whether AI agents can sell hardware",
-        "published": "Tue, 01 Dec 2026 17:42:22 GMT",
-        "published_kst": "2026-12-02T02:42:22+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$299"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Ranking Member Maxine Waters: “The American People Sent a Clear Message to Congress: Stop the Trump Family Corruption, Stop Jacking Up Prices, and Focus on the People, Not Billionaires.” - House Financial Services Committee Democrats (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQU5zcE1xSU9JQUFYc2NYN0R2WWQzeDMwS0t6TXhTVXQ2aDRMUmpzdmhrRHlJMC03MFBndUltbnZoZFB3WFV1cHNJUVZRb2VsVTNIb0d2VXlDMWZCNm1JMlhwcVF1MVd0Unc5cjhsbDJVLTVnblVlQ1RobTZMNUhpUm5fazJjOFFydVhZbS10eEVCZw?oc=5",
-        "summary": "Ranking Member Maxine Waters: “The American People Sent a Clear Message to Congress: Stop the Trump Family Corruption, Stop Jacking Up Prices, and Focus on the People, Not Billionaires.” House Financial Services Committee Democrats (.gov) Ranking Member Maxine Waters: “The American People Sent a Clear Message to Congress: Stop the Trump Family Corruption, Stop Jacking Up Prices, and Focus on the People, Not Billionaires.” - House Financial Services Committee Democrats (.gov)",
-        "published": "Tue, 01 Dec 2026 17:00:00 GMT",
-        "published_kst": "2026-12-02T02:00:00+09:00",
+        "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
+        "summary": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High Bloomberg.com Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
+        "published": "Wed, 02 Dec 2026 00:06:00 GMT",
+        "published_kst": "2026-12-02T09:06:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers - NVIDIA Newsroom",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOEVmbUQ3cVh6LXNZQ2hYbGdpODNSdllBN1VnaS10TUQ2MFlJMzFsX3VJSEs4amY2MmEtRU1XLTNsN0VzMXRDZGsxTm9MYTY4emJJMzhKV3E4NVRkUTA1Rk1MQ3doTm5BbXhRdkZ3V3l2aWpvclQyaE1VMXg3TEdtVXB5S0hEOWxLbUlfOGdVUWd0MU1zeUxrMzF5c3FJemtoaEpCWjdDQmpxRE9wZVRKdDVHanFjUDJKWHUxSjZ3?oc=5",
-        "summary": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers NVIDIA Newsroom NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers - NVIDIA Newsroom",
-        "published": "Tue, 01 Dec 2026 16:46:08 GMT",
-        "published_kst": "2026-12-02T01:46:08+09:00",
+        "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. Warren Buffett, the billionaire sage of investing, dies at age 96",
+        "published": "Wed, 02 Dec 2026 00:04:27 GMT",
+        "published_kst": "2026-12-02T09:04:27+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+        "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+        "summary": "Trump Account 'Invest America Fund' will allow donors to pool funds A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
+        "published": "Tue, 01 Dec 2026 23:49:38 GMT",
+        "published_kst": "2026-12-02T08:49:38+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump library foundation eyes historic Red Cross property next to White House - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmdqOEN5ZVU2OWFSazFJeE1aYWxOY3ZjTDVFcWZSbmJ1UnFqVDByc2M2TEhNWXRtTWxpLUlidnAxOTllXzkxSDJuLUJfbnhJQU9zbjYxeFZXUTVjRlRhZVV5WjRfWjJWODJFYm9GZ1haa0VVRnhScGhiLTlIVXlmUzJuQ1VWTU80TVFlM3JtWFRoZ1FXZ1lTU2dadEdGeFU4b2Z2Ui1DMmZnb2pEYnhZNjhPYzN1WDU2eUpLTFEzZ09rMm1IeW9FeDNXVUVYTzhNd1g3T2FR?oc=5",
+        "summary": "Trump library foundation eyes historic Red Cross property next to White House The Washington Post Trump library foundation eyes historic Red Cross property next to White House - The Washington Post",
+        "published": "Tue, 01 Dec 2026 23:42:06 GMT",
+        "published_kst": "2026-12-02T08:42:06+09:00",
         "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+        "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence. House passes BAAJA permitting bill sought by energy, tech sectors",
+        "published": "Tue, 01 Dec 2026 23:04:20 GMT",
+        "published_kst": "2026-12-02T08:04:20+09:00",
+        "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,36 +73,38 @@
     ],
     "kr": [
       {
-        "title": "[무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 - 굿모닝베트남미디어",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQ09VMDJxamw0RkVLbWQ5SWVtZUJtWlRfU1M3WngxMTdld3VIc2VXMGpWT3lHSmhUbGN4SUF0MGRUTGQ0Nm12V25SalNCRk5hazU0bi1DZEhpOFNMLU93X01BLTZSU29qR1F3UDRKRQ?oc=5",
-        "summary": "[무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 굿모닝베트남미디어 [무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 - 굿모닝베트남미디어",
-        "published": "Tue, 01 Dec 2026 15:53:08 GMT",
-        "published_kst": "2026-12-02T00:53:08+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "산업단지 인근 분양 '인기몰이' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FWEdPT2tzeWxEbnhNV1VHd0hQZXJsT0xyanhVdnlSclZQR1hNcGtacHUwSkYwMnBacXNfZjItY2xMTjR1MG9FYVE2Z21tWWlVWjllVlFONlU3Zw?oc=5",
-        "summary": "산업단지 인근 분양 '인기몰이' 한국경제 산업단지 인근 분양 '인기몰이' - 한국경제",
-        "published": "Tue, 01 Dec 2026 15:52:00 GMT",
-        "published_kst": "2026-12-02T00:52:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[주요경제지표] 2026년 12월 1일자 - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ3l5QTJxN0RGUEZ5bzZwenFIMHRic2ZURnJ2VFZ4bDg5UzJRUklFMXI5VlZfLW1GUDRGTmtISlRBR1dDMlIzRHc0WkNHclZCMlNZc2NmVDJPTlBrb0c0WVQxZ3hMdVl4MGhkNjY2SFlScUVCaXEyX2VhNlo5WWVyNy1sSGZ1TzlUaTU4?oc=5",
-        "summary": "[주요경제지표] 2026년 12월 1일자 조선일보 [주요경제지표] 2026년 12월 1일자 - 조선일보",
-        "published": "Tue, 01 Dec 2026 15:31:00 GMT",
-        "published_kst": "2026-12-02T00:31:00+09:00",
+        "title": "이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" - 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BcmdldFhCQ3Jqc0M2cXhfdG53cGxuYnFKM0tzaWNpRWx3cEQtTTk3aGg3LW0wQktDeU5jNzJaOXAzNm5TMndXQVJ1WHM3S0V0aEFjUFhyZVFKVzDSAWBBVV95cUxPV1l6Vm1JMnlCM251RGl6VkFWMW1BLTYzWXdaekQ2dVZfbFRaR00wZmMxUDlXQUNJU3BPQ0tMQkJVME1nS1A5R29IaEpUUmp2RFA2bmxmeGRNbmdnbzFzV18?oc=5",
+        "summary": "이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" 연합뉴스 이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" - 연합뉴스",
+        "published": "Wed, 02 Dec 2026 00:18:44 GMT",
+        "published_kst": "2026-12-02T09:18:44+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2026"
+          "5040"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "한국경제TV 출연…연말정산 절세전략 소개 - 세무사신문",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFlYQ1RFUUhncTBCb2ZvWDdVV3RwWXBjQW11U242R05JdFFMcWNkVm0wTWRvdi1PNVZ6Q21IaENvcUdyN0Z0bEljckFITWdMZWRHNE5LaUthaEdwcGVrYTk5b3FCejNjcDdmRA?oc=5",
+        "summary": "한국경제TV 출연…연말정산 절세전략 소개 세무사신문 한국경제TV 출연…연말정산 절세전략 소개 - 세무사신문",
+        "published": "Wed, 02 Dec 2026 00:09:50 GMT",
+        "published_kst": "2026-12-02T09:09:50+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
+        "summary": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 한국경제 미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 - 한국경제",
+        "published": "Wed, 02 Dec 2026 00:04:34 GMT",
+        "published_kst": "2026-12-02T09:04:34+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "5%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -112,42 +112,40 @@
     ],
     "world": [
       {
-        "title": "Expeditors locating logistics and supply chain operations in Marshall County, creating 25 jobs in area - Magnolia Tribune",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXR4N3dGVzNTNTktZE5wQTFJRFc5NkJ4TkVYand3TGQteGkzT0VUSkcwUFNlM1BQVEhXQXI3SktPQ3FkQkE5cGFnS2xtM01TMWtGMGw1MXNDSzBUYy1jRlpMcHdONXJhRktKTFJkN0hrNHNLeHc2MUJLV1JpdEdOdnRmUG5qbWg3Y3RvQ1BWRVFhWlkzSHcwc2YwRHEtYXlsSjZadzlSTHQ1dG4yTXZza3hVZFpPTkZfcWN1bENfcl9ISnBSLXd4RldKUk9uS3RpNDFrWUpoSDM?oc=5",
-        "summary": "Expeditors locating logistics and supply chain operations in Marshall County, creating 25 jobs in area Magnolia Tribune Expeditors locating logistics and supply chain operations in Marshall County, creating 25 jobs in area - Magnolia Tribune",
-        "published": "Tue, 01 Dec 2026 17:10:58 GMT",
-        "published_kst": "2026-12-02T02:10:58+09:00",
+        "title": "NOTED: Supply Chain Highlights - Inbound Logistics",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0c5THJkVVhSYTFUNFgwVWNFd0owNmk5RmljLXZibVQtSFJleDU2UUREWEpNMlJ4b0w4WDA2VmhfUHNwUXl2U05tNzZRYXR1NjFmUWFOaDRWN2MzYm9FVi1qRExMZGF3dVZCRjZPdmszaXlwZC1oSXVqX0hpSG1HTmRlbw?oc=5",
+        "summary": "NOTED: Supply Chain Highlights Inbound Logistics NOTED: Supply Chain Highlights - Inbound Logistics",
+        "published": "Tue, 01 Dec 2026 21:16:34 GMT",
+        "published_kst": "2026-12-02T06:16:34+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "TraceLink Adds Multienterprise Knowledge Base Support for Unstructured Information to the OPUS Agentic Supply Chain Operating System - The Malaysian Reserve",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNc1M4WTJDTEZFX2o2Qi1ZaDVSUGhaQmlIX191Snh4aHk2dWNock95UVFIU1h0eWJ5YjI4S1E4dXBBR1dFUHIwaDJSZndpdXlGY24xMVRmU21VRmlDeFdLWHRLSmxYb1FvN253WHhpZDNuTExWLVJrMHZvWDY3dFRvLWcwejBtRE5pRndaQkZGd0tJcTVlWEd2UnBQRi0zMmJiTENkWlFGZUk3aXhFSlNENExUSlVTd3ZOWXRkUEVpS1cwNG5uU0dua2E1RXJ5OFFuWVBOcm5XTUZ6VUFoaHRzQXFLUC1mWTE5LWphb3FERWdsZHVwb0h1b0JkX1dzb2Z3THFLTzBvSQ?oc=5",
-        "summary": "TraceLink Adds Multienterprise Knowledge Base Support for Unstructured Information to the OPUS Agentic Supply Chain Operating System The Malaysian Reserve TraceLink Adds Multienterprise Knowledge Base Support for Unstructured Information to the OPUS Agentic Supply Chain Operating System - The Malaysian Reserve",
-        "published": "Tue, 01 Dec 2026 15:52:27 GMT",
-        "published_kst": "2026-12-02T00:52:27+09:00",
+        "title": "Bombardier acquires MHI Canada Aerospace, consolidates supply chain - FlightGlobal",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFllcVBDZWFmVUtGTHh4QWQ5QVhpdk5HeExxWTgydXdVOFhzMkNrTU5rZWYxRWdHaWRpaDNNdmZRT2NnVm1GczlOMlo3NUczQVozTHA3bmZWclVnMlRsbk1LOFBhT182aTBTMTh5b3FSQ2ZXNFZKTlJTVnhBem9VVnFmTkIydmlsd19wTFRaN00yQUU0TWpIeTN3LU9GbERBRS1MNmpJZ1VJbnU2czIxUHBSSkw?oc=5",
+        "summary": "Bombardier acquires MHI Canada Aerospace, consolidates supply chain FlightGlobal Bombardier acquires MHI Canada Aerospace, consolidates supply chain - FlightGlobal",
+        "published": "Tue, 01 Dec 2026 20:53:31 GMT",
+        "published_kst": "2026-12-02T05:53:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Augment Raises $100M Series B to Scale Supply Chain’s Leading Agentic AI Platform - FinancialContent",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbDBXd21WekhmZGJjdUVDMC1GZHZRekxkajBJOGQ2RG9MS0J4R0VjVF80dzdsTUlaSUhSZHpZQlRrbTFFbDR1TkRfbmJuVDJvZWVmeG9uOVhxeXZfemk2S3BRUEZqc1E5eVhrcWNaMW1aYXkxdXYydGZWN1FodVJpNWNLM21hYkt6VE1KU3VmLVhFTEdNcG1mR09jT0xGTzVUMTRCSU1kT3F0b0pVMmJrWEVCZTlxY2hPNFUxTE1nbHdWMjAtN1hZN0VSM29sOE8wd2UzSmk5eVNUQnRKYkxRYkFIbw?oc=5",
-        "summary": "Augment Raises $100M Series B to Scale Supply Chain’s Leading Agentic AI Platform FinancialContent Augment Raises $100M Series B to Scale Supply Chain’s Leading Agentic AI Platform - FinancialContent",
-        "published": "Tue, 01 Dec 2026 15:30:00 GMT",
-        "published_kst": "2026-12-02T00:30:00+09:00",
+        "title": "The Limits of “China-Light” Industrial Strategy: Rebuilding Allied Industrial Depth amid Supply Chain Weaponization - The SAIS Review of International Affairs",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1I0dElvMklTWmtaeERweUxSb3E0OVlyZ3RrOEdFX0RUM0NoRm1hSUdNLTFrdnFtWnpENUV6MGExTW1oek1NZFJMd0gzM1l5eHhDMkRVOFdnbkhFN3VsbVpRY2tpN2poOGxKdDNTcklzSmdHa1BWSnlzVHRPZXMyOEJBV3ZnZy1nNnhYQXlBeUdtR1VwSjVaMXZBQUZJYnRqdFVvd01oRE1CUFNpV29vVDRpQ2xLa1huNzFMdEJVVVNTX0s0RzlycF9wdUdENUVXX3QwTkx4Q1BhamNMT1E?oc=5",
+        "summary": "The Limits of “China-Light” Industrial Strategy: Rebuilding Allied Industrial Depth amid Supply Chain Weaponization The SAIS Review of International Affairs The Limits of “China-Light” Industrial Strategy: Rebuilding Allied Industrial Depth amid Supply Chain Weaponization - The SAIS Review of International Affairs",
+        "published": "Tue, 01 Dec 2026 20:21:47 GMT",
+        "published_kst": "2026-12-02T05:21:47+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "$100"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees. Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy / [무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 굿모닝베트남미디어 [무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 - 굿모닝베트남미디어 / Expeditors locating logistics and supply chain operations in Marshall County, creating 25 jobs in area Magnolia Tribune Expeditors locating logistics and supply chain operations in Marshall County, creating 25 jobs in area - Magnolia Tribune",
+  "wrap_summary": "Strong US jobs data keeps gold prices pressured amid rate hike expectations Crypto Briefing Strong US jobs data keeps gold prices pressured amid rate hike expectations - Crypto Briefing / 이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" 연합뉴스 이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" - 연합뉴스 / NOTED: Supply Chain Highlights Inbound Logistics NOTED: Supply Chain Highlights - Inbound Logistics",
   "invest_summary": ""
 }
