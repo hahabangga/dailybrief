@@ -1,70 +1,72 @@
 {
   "date": "2026-12-02",
-  "generated_at_utc": "2026-12-02T00:30:08Z",
-  "cutoff_kst": "2026-12-02T09:30:00+09:00",
+  "generated_at_utc": "2026-12-02T07:44:46Z",
+  "cutoff_kst": "2026-12-02T16:44:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Strong US jobs data keeps gold prices pressured amid rate hike expectations - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZXdPa2ktb1FBTFItS0Y3S0owSVR1aUNESkMxOWFXT1pzUGFpQWtMRTRWOFhBMmp6SWFVNG9XVTdFZ3NrR3loc0lJbTVFdzY2OXQ2M2lLMVNTZFRVYVVyc0tRNHdwZkp5ZnpXaWlWcWR4aS1vNVREeFRmQURwbHR5cXNpcWE4Y3JkNnlFZGVjLTljMEJuWFAzaU83aWhRMmQ4SjQ3MG1n?oc=5",
-        "summary": "Strong US jobs data keeps gold prices pressured amid rate hike expectations Crypto Briefing Strong US jobs data keeps gold prices pressured amid rate hike expectations - Crypto Briefing",
-        "published": "Wed, 02 Dec 2026 00:21:47 GMT",
-        "published_kst": "2026-12-02T09:21:47+09:00",
+        "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTJkcFQwbWVLNVZHZVJTMngxZDZFdkVON1pLX3paYV9JRGoxMzlBTGd2Y1ZHbno3SWhITGpYV3g0SjltZEVfclQzQkpWRnpjTE5STnFXRnFDNjRueEtmQzY0VDJ1MjZHbU5QSC1uUUJjUFdVUDhpR1BzR1VwLVJjaWtfTmptd0JFUG5SZmpzMnJXNzhrRnJ0dk5KZkN1N2FFVE5wZ20tWnRZNEhmU01mVDI5QUw?oc=5",
+        "summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
+        "published": "Wed, 02 Dec 2026 07:41:37 GMT",
+        "published_kst": "2026-12-02T16:41:37+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "$3"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXBoWDA5R2xjZHNmY1VMNUlmYkRaa0dxdXBRbmRscW1GMFh5S3o3emk2cEN3NXQ2TndNVU9nTlZrTG42Yklnb3p4cGpwYUthcjI2VEFEcTRsTTdSU1RXSWV0SWVnR3czNGVHSmVIZHFvU000V05oODE0NHc3UjdyWE9JOWstR3hJQVFXNXpfYUVPdXN6SWQwN0VJNmJKdHVlMF84RXp2Ri1qU1F1RWU4?oc=5",
+        "summary": "Gold price outlook: December Fed hike and US jobs data in focus Equiti Global Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
+        "published": "Wed, 02 Dec 2026 07:32:24 GMT",
+        "published_kst": "2026-12-02T16:32:24+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-        "summary": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High Bloomberg.com Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
-        "published": "Wed, 02 Dec 2026 00:06:00 GMT",
-        "published_kst": "2026-12-02T09:06:00+09:00",
+        "title": "Euro Slides as Strong US Jobs Meet Soft Eurozone CPI - TradingPedia",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzk0aDlWZVBGb1o2dVBBNHl4N0tsWGs5MkJXQ3FIMWYxMGxUQUJCZ1pTOTdGZzItbEhFTnk4ZGlzelFid2FPZGQ2V2dVTjE3T1llWlZROWNleW9rdlNyR1NiSVhMVVNpY3lQWUtTNk9BR1ZWeEF6UmU3cWdBUThISWpqd2o3a0JrMXluRVh4T0xqOFJYRkhZSA?oc=5",
+        "summary": "Euro Slides as Strong US Jobs Meet Soft Eurozone CPI TradingPedia Euro Slides as Strong US Jobs Meet Soft Eurozone CPI - TradingPedia",
+        "published": "Wed, 02 Dec 2026 07:24:19 GMT",
+        "published_kst": "2026-12-02T16:24:19+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-        "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. Warren Buffett, the billionaire sage of investing, dies at age 96",
-        "published": "Wed, 02 Dec 2026 00:04:27 GMT",
-        "published_kst": "2026-12-02T09:04:27+09:00",
+        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+        "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+        "published": "Wed, 02 Dec 2026 06:43:32 GMT",
+        "published_kst": "2026-12-02T15:43:32+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-        "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
-        "summary": "Trump Account 'Invest America Fund' will allow donors to pool funds A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
-        "published": "Tue, 01 Dec 2026 23:49:38 GMT",
-        "published_kst": "2026-12-02T08:49:38+09:00",
+        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+        "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+        "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S.",
+        "published": "Wed, 02 Dec 2026 06:00:01 GMT",
+        "published_kst": "2026-12-02T15:00:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump library foundation eyes historic Red Cross property next to White House - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmdqOEN5ZVU2OWFSazFJeE1aYWxOY3ZjTDVFcWZSbmJ1UnFqVDByc2M2TEhNWXRtTWxpLUlidnAxOTllXzkxSDJuLUJfbnhJQU9zbjYxeFZXUTVjRlRhZVV5WjRfWjJWODJFYm9GZ1haa0VVRnhScGhiLTlIVXlmUzJuQ1VWTU80TVFlM3JtWFRoZ1FXZ1lTU2dadEdGeFU4b2Z2Ui1DMmZnb2pEYnhZNjhPYzN1WDU2eUpLTFEzZ09rMm1IeW9FeDNXVUVYTzhNd1g3T2FR?oc=5",
-        "summary": "Trump library foundation eyes historic Red Cross property next to White House The Washington Post Trump library foundation eyes historic Red Cross property next to White House - The Washington Post",
-        "published": "Tue, 01 Dec 2026 23:42:06 GMT",
-        "published_kst": "2026-12-02T08:42:06+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-        "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-        "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence. House passes BAAJA permitting bill sought by energy, tech sectors",
-        "published": "Tue, 01 Dec 2026 23:04:20 GMT",
-        "published_kst": "2026-12-02T08:04:20+09:00",
+        "title": "MLB begins player lockout after failing to reach new labor deal",
+        "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+        "summary": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.",
+        "published": "Wed, 02 Dec 2026 05:34:20 GMT",
+        "published_kst": "2026-12-02T14:34:20+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -73,72 +75,72 @@
     ],
     "kr": [
       {
-        "title": "이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BcmdldFhCQ3Jqc0M2cXhfdG53cGxuYnFKM0tzaWNpRWx3cEQtTTk3aGg3LW0wQktDeU5jNzJaOXAzNm5TMndXQVJ1WHM3S0V0aEFjUFhyZVFKVzDSAWBBVV95cUxPV1l6Vm1JMnlCM251RGl6VkFWMW1BLTYzWXdaekQ2dVZfbFRaR00wZmMxUDlXQUNJU3BPQ0tMQkJVME1nS1A5R29IaEpUUmp2RFA2bmxmeGRNbmdnbzFzV18?oc=5",
-        "summary": "이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" 연합뉴스 이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" - 연합뉴스",
-        "published": "Wed, 02 Dec 2026 00:18:44 GMT",
-        "published_kst": "2026-12-02T09:18:44+09:00",
+        "title": "일주일 새 61% 급등...미래에셋생명 '미스터리' - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53N2ljNG92Y0UtWXZGcmhNSFR1anhuQUFrWVJpNVhrY005Uzl0Z3dXazFzaWpWejNpdTA0VDd6RldiQ0ZIbGZVT0RqWlZEa1lSV3VMZUt6enZmQQ?oc=5",
+        "summary": "일주일 새 61% 급등...미래에셋생명 '미스터리' 한국경제 일주일 새 61% 급등...미래에셋생명 '미스터리' - 한국경제",
+        "published": "Wed, 02 Dec 2026 07:34:32 GMT",
+        "published_kst": "2026-12-02T16:34:32+09:00",
         "domain": "google.com",
         "key_figures": [
-          "5040"
+          "61%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국경제TV 출연…연말정산 절세전략 소개 - 세무사신문",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFlYQ1RFUUhncTBCb2ZvWDdVV3RwWXBjQW11U242R05JdFFMcWNkVm0wTWRvdi1PNVZ6Q21IaENvcUdyN0Z0bEljckFITWdMZWRHNE5LaUthaEdwcGVrYTk5b3FCejNjcDdmRA?oc=5",
-        "summary": "한국경제TV 출연…연말정산 절세전략 소개 세무사신문 한국경제TV 출연…연말정산 절세전략 소개 - 세무사신문",
-        "published": "Wed, 02 Dec 2026 00:09:50 GMT",
-        "published_kst": "2026-12-02T09:09:50+09:00",
+        "title": "한국경제 체력 UP!…한은, 잠재성장률 2.3→2.4%로 소폭 반등할 듯\" - 금융소비자뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rcUcwb19zM0RsN2F2NUl5SVdPOUxnSG5zTGNaRm1CczhKRVFvVWxSM3F4QmxNWllyQ1dIcXZaN3Q1VUsyb045XzRJQ3N1dlVUeGo0bDNCdTY4aTNITVc1MkxlWEwzTlBtTVE?oc=5",
+        "summary": "한국경제 체력 UP!…한은, 잠재성장률 2.3→2.4%로 소폭 반등할 듯\" 금융소비자뉴스 한국경제 체력 UP!…한은, 잠재성장률 2.3→2.4%로 소폭 반등할 듯\" - 금융소비자뉴스",
+        "published": "Wed, 02 Dec 2026 07:30:00 GMT",
+        "published_kst": "2026-12-02T16:30:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2.4%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일) - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfU290RU1Hb2xkcmNkaGJFendBUFZLR3p4VW93S1BBVGJ5enpyeU9tVXhjRGZlV25VQWxqaHZ3b0JGZ2o2UFB6SEtKMEJaQmFrSkRuNUtMeURCQQ?oc=5",
+        "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일) - 한국경제",
+        "published": "Wed, 02 Dec 2026 07:29:31 GMT",
+        "published_kst": "2026-12-02T16:29:31+09:00",
         "domain": "google.com",
         "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
-        "summary": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 한국경제 미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파 - 한국경제",
-        "published": "Wed, 02 Dec 2026 00:04:34 GMT",
-        "published_kst": "2026-12-02T09:04:34+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "5%"
-        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "NOTED: Supply Chain Highlights - Inbound Logistics",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0c5THJkVVhSYTFUNFgwVWNFd0owNmk5RmljLXZibVQtSFJleDU2UUREWEpNMlJ4b0w4WDA2VmhfUHNwUXl2U05tNzZRYXR1NjFmUWFOaDRWN2MzYm9FVi1qRExMZGF3dVZCRjZPdmszaXlwZC1oSXVqX0hpSG1HTmRlbw?oc=5",
-        "summary": "NOTED: Supply Chain Highlights Inbound Logistics NOTED: Supply Chain Highlights - Inbound Logistics",
-        "published": "Tue, 01 Dec 2026 21:16:34 GMT",
-        "published_kst": "2026-12-02T06:16:34+09:00",
+        "title": "Indonesia seeks bigger role in global automotive supply chain - Australasian Fleet Management Association - AfMA",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzJ2UllVMlFPSlNiNUlMUklEdk1LXzhKdDd0VGRJZFRnMXdFejFjU25lTktnblN4c1RHcEdCTEVrQjQ3Ym5sNVlrRWlFVnNZaExJbEtsaUtWZy03NkV2cDBOaGVyT2J0N3ZZYW9BVS1jNU4wMldhdUxsOFJ6bENpbEpfR0o2NHRoWFE?oc=5",
+        "summary": "Indonesia seeks bigger role in global automotive supply chain Australasian Fleet Management Association - AfMA Indonesia seeks bigger role in global automotive supply chain - Australasian Fleet Management Association - AfMA",
+        "published": "Wed, 02 Dec 2026 05:31:28 GMT",
+        "published_kst": "2026-12-02T14:31:28+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Bombardier acquires MHI Canada Aerospace, consolidates supply chain - FlightGlobal",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFllcVBDZWFmVUtGTHh4QWQ5QVhpdk5HeExxWTgydXdVOFhzMkNrTU5rZWYxRWdHaWRpaDNNdmZRT2NnVm1GczlOMlo3NUczQVozTHA3bmZWclVnMlRsbk1LOFBhT182aTBTMTh5b3FSQ2ZXNFZKTlJTVnhBem9VVnFmTkIydmlsd19wTFRaN00yQUU0TWpIeTN3LU9GbERBRS1MNmpJZ1VJbnU2czIxUHBSSkw?oc=5",
-        "summary": "Bombardier acquires MHI Canada Aerospace, consolidates supply chain FlightGlobal Bombardier acquires MHI Canada Aerospace, consolidates supply chain - FlightGlobal",
-        "published": "Tue, 01 Dec 2026 20:53:31 GMT",
-        "published_kst": "2026-12-02T05:53:31+09:00",
+        "title": "India set to chair key AI supply chain groups under US-led global initiative - India Today",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXQ0UEFodjVOaDY3V0MwNEVmRkF3SHJQZXc4Rm05b3ZVUVhrcDJsUzc4MXNzTEotVHJfOXZzWWdWdTBla19ETEVhMkp3ckpHek5rMF9mMlQyVE5jbnNxNU9FWGNkMFpxb2F6aDl2ZXdBczVLVFlGSUd4WWlqS09oQlFxSndQd3RlQmtma1VOX2NoVWFrQ0RWN2pqWTUzUDlxY2RiVlF3TDJkcGRNa3ZCY2JReVgwY0dBWEFzQ9IBwgFBVV95cUxObXRyTXJMelVSMVRKdHpacGMwc0I5cllhNzRyV01ZYVZOd004eW5PUjJuaUFKZVVhaHpWMl9obG5OXzg2NDIzbUlvNVlWbkRUR0haNDJrbFl5YTNZbmJLWklGV0duN2R0Z0FWdHc1dDJQYjVrZmhmamtucEJfYzJfbU9mdUhhVFpSZ1NaeFlIdkQ1VXZhS01mcUl3NG9OeW52Q3luMjhMWEpmQUlZTkF1eDVsbUtnaFlVODdSWHg3a0tLUQ?oc=5",
+        "summary": "India set to chair key AI supply chain groups under US-led global initiative India Today India set to chair key AI supply chain groups under US-led global initiative - India Today",
+        "published": "Wed, 02 Dec 2026 05:20:25 GMT",
+        "published_kst": "2026-12-02T14:20:25+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "The Limits of “China-Light” Industrial Strategy: Rebuilding Allied Industrial Depth amid Supply Chain Weaponization - The SAIS Review of International Affairs",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1I0dElvMklTWmtaeERweUxSb3E0OVlyZ3RrOEdFX0RUM0NoRm1hSUdNLTFrdnFtWnpENUV6MGExTW1oek1NZFJMd0gzM1l5eHhDMkRVOFdnbkhFN3VsbVpRY2tpN2poOGxKdDNTcklzSmdHa1BWSnlzVHRPZXMyOEJBV3ZnZy1nNnhYQXlBeUdtR1VwSjVaMXZBQUZJYnRqdFVvd01oRE1CUFNpV29vVDRpQ2xLa1huNzFMdEJVVVNTX0s0RzlycF9wdUdENUVXX3QwTkx4Q1BhamNMT1E?oc=5",
-        "summary": "The Limits of “China-Light” Industrial Strategy: Rebuilding Allied Industrial Depth amid Supply Chain Weaponization The SAIS Review of International Affairs The Limits of “China-Light” Industrial Strategy: Rebuilding Allied Industrial Depth amid Supply Chain Weaponization - The SAIS Review of International Affairs",
-        "published": "Tue, 01 Dec 2026 20:21:47 GMT",
-        "published_kst": "2026-12-02T05:21:47+09:00",
+        "title": "Global manufacturing growth eases in November as supply chain pressures persist – J.P. Morgan - Australian Manufacturing",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0pqUTRVOE4xdmo1Y0ZvTDdxVUZhVnB5MW5uTDh1LUlLMkF2dm50SlBwT2hZUE1saEVJNXd4VS1yNG9ndnlqcEJmWjFLN0c3UXlKQ013c1JxSUdqalZudmR6dDhKdmt0LUczTkVaT1BOQzhpc2l3Tkd5ZzJfcDNSS2RHQWkwVW5NbXNTd2VkV3l4N3UzUjdhRXhKYVBzbXB1VVVyVktEMkRSM3M0SXk1elpsdG90STZlcXhvWUh3TmlvWFUyZGd6bnRWNVdsMGc?oc=5",
+        "summary": "Morgan Australian Manufacturing Global manufacturing growth eases in November as supply chain pressures persist – J.P. Morgan - Australian Manufacturing",
+        "published": "Wed, 02 Dec 2026 05:17:49 GMT",
+        "published_kst": "2026-12-02T14:17:49+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -146,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "Strong US jobs data keeps gold prices pressured amid rate hike expectations Crypto Briefing Strong US jobs data keeps gold prices pressured amid rate hike expectations - Crypto Briefing / 이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" 연합뉴스 이형일 \"한국, 수출4강 가능성 커져…세계 6번째 5040클럽 전망\" - 연합뉴스 / NOTED: Supply Chain Highlights Inbound Logistics NOTED: Supply Chain Highlights - Inbound Logistics",
+  "wrap_summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı / 일주일 새 61% 급등...미래에셋생명 '미스터리' 한국경제 일주일 새 61% 급등...미래에셋생명 '미스터리' - 한국경제 / Indonesia seeks bigger role in global automotive supply chain Australasian Fleet Management Association - AfMA Indonesia seeks bigger role in global automotive supply chain - Australasian Fleet Management Association - AfMA",
   "invest_summary": ""
 }
