@@ -1,117 +1,149 @@
 {
-  "date": "2026-12-02",
-  "generated_at_utc": "2026-12-02T11:36:09Z",
-  "cutoff_kst": "2026-12-02T20:36:00+09:00",
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-02T17:03:28Z",
+  "cutoff_kst": "2026-12-03T02:03:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-        "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\" Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-        "published": "Wed, 02 Dec 2026 11:34:16 GMT",
-        "published_kst": "2026-12-02T20:34:16+09:00",
+        "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+        "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+        "summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec.",
+        "published": "Wed, 02 Dec 2026 17:02:54 GMT",
+        "published_kst": "2026-12-03T02:02:54+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-        "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-        "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls. Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-        "published": "Wed, 02 Dec 2026 11:17:47 GMT",
-        "published_kst": "2026-12-02T20:17:47+09:00",
+        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+        "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+        "published": "Wed, 02 Dec 2026 17:02:44 GMT",
+        "published_kst": "2026-12-03T02:02:44+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free - Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObnZDS19uOWlQUzNCN1JvdUlqbUJmSU1KdEs0NFJBZWoya3VGbjRJbmktZmxRSVBqaUNZMmF5aTZtNExael9McXRCQTdqRk9QNTNmRVZiN1lzWjZaeEE4WGhxaDdwZGxjeFdNQ01WanFwWVUxZ2JDa1plMGVGai02NWRLVnNOMDRRM2pEMV9id3J1ZktUYVdlbzRKdTFiOUhCMUhFZlRMXzllYjM4am1jUDNNQ052c2FfNGZONF9tZi12RndveTdpLU1rR05RVEZKRGFXWWpjb24tcW5OZHVKbWplcFN5ZGlMRFdBSUV3?oc=5",
-        "summary": "Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free Los Angeles Times Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free - Los Angeles Times",
-        "published": "Wed, 02 Dec 2026 11:00:00 GMT",
-        "published_kst": "2026-12-02T20:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "10%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump White House Breaks Record for Longest Time Without Press Secretary - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZzZqMWZfYjlUa3YwS0VxY2pOMGhlOGg4WUFVUmRuSUJ6cElXQWM0SThaU0dZN3dIZE5PbmVBMzVWZ0ExbmhwSklYNkhJcmdkbFhDYkF4NXRDN1BXYksyYml2ZjdxNE5yVEVMejBlQXJtcml5NzVjSjFlWTN5UkZYeTR0cDFVWTBHekNRMDBzc0k0ZTBuRUdkZGRrU0NCckdjck1WQjQybE9zUQ?oc=5",
-        "summary": "Trump White House Breaks Record for Longest Time Without Press Secretary Newsweek Trump White House Breaks Record for Longest Time Without Press Secretary - Newsweek",
-        "published": "Wed, 02 Dec 2026 10:00:00 GMT",
-        "published_kst": "2026-12-02T19:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "New fencing surrounds White House, limiting access to nearby parks through Dec. 31 - WJLA",
-        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOaWVHVjRWZzFVcWpVZDZYUnZFaUlDQUFrdDgybVp1MWlQN2hkbUZtcjJHaUdOaDZRR2pwdDdmVWtiT1BWdzZZTFpQSnEtaG1PNnhzeklOdDBGNHVrb2RBbVc3VGxHdld5V2g5c0VrVDNtMzREaUFHSmFrdEZMS2t2bkYwUTA1ejhwbGkzdFA0ZGduaWxhZ0xaY0VkQUpVbVdDcVNxLVRxMWVNOWJWbm9nUkpiYTBtb2VYMC02eXd6UmdBUXlMZWJaX09MYUM3aUFjRThfWExRY0tuX0VvOXd4NzNOWW13Z1lTaUR0SjBFc1ZrUkZiZ0dnTnRPNEluVlJCeldOMEJuczB3bl85UDVBbkNfbkZQRjRpeW9J?oc=5",
-        "summary": "31 WJLA New fencing surrounds White House, limiting access to nearby parks through Dec.",
-        "published": "Wed, 02 Dec 2026 09:58:51 GMT",
-        "published_kst": "2026-12-02T18:58:51+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-        "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-        "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit. North Korea vows to make China ties top foreign policy priority in historic meeting",
-        "published": "Wed, 02 Dec 2026 09:18:21 GMT",
-        "published_kst": "2026-12-02T18:18:21+09:00",
+        "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+        "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill. Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+        "published": "Wed, 02 Dec 2026 16:58:12 GMT",
+        "published_kst": "2026-12-03T01:58:12+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold Climbed After A Cooler US Jobs Print - Finimize",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MRHNPYl96dG4wQnh4emZkZERpWllHMUtZbmR1a2tEVzRjakhjSmxoUlNCbmwtRW1RS09PYS1mUGNvb2ZXdW5JVDNGcW44d2x2Z1FXREI5UWZfN3ZiUTZuMXBhaDNMWnJXMmZJMzBYTUNGWV9udEtpYTln?oc=5",
+        "summary": "Gold Climbed After A Cooler US Jobs Print Finimize Gold Climbed After A Cooler US Jobs Print - Finimize",
+        "published": "Wed, 02 Dec 2026 16:47:06 GMT",
+        "published_kst": "2026-12-03T01:47:06+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
+        "summary": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High Bloomberg.com Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
+        "published": "Wed, 02 Dec 2026 16:32:43 GMT",
+        "published_kst": "2026-12-03T01:32:43+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House - WTOP News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVJRY3NWWHVFT1BsNl9pWFRZNk55Mlh6YlV0dTBBU3JnNnRTNTV5c0VzNW9tcWkzLWp5cGxYbjhhT3JGX09tME1oZWhjTFluOUdxbEgxZURZTEpmSEZ4SDY1LUFialBfdVdOYTJTZ1EwV1E2Skk5SmJ6WDBaQ0JJS1hacm9abkJlZ2lkQ2RUNlh2dnVCTy1uZjU5X2pOSWdhQXhXeV9mQjFwTmdQc1kyckJ5Yw?oc=5",
+        "summary": "Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House WTOP News Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House - WTOP News",
+        "published": "Wed, 02 Dec 2026 16:18:57 GMT",
+        "published_kst": "2026-12-03T01:18:57+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "kr": [],
+    "kr": [
+      {
+        "title": "차기 하나은행장에 강성묵 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04TllLRXVPWDFjcFlHTEZZcDZ1MmxyYTFKUHF2XzJBOHVLckRsazMyR2lBOEdKblVuT1lsbF9mTGhfbGZxWTJjSE1tUUx2NDFBYnRETm50NnVnZw?oc=5",
+        "summary": "차기 하나은행장에 강성묵 한국경제 차기 하나은행장에 강성묵 - 한국경제",
+        "published": "Wed, 02 Dec 2026 16:26:00 GMT",
+        "published_kst": "2026-12-03T01:26:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53OE9hX0hMb0hUYUtIZnl6eTN0MkxDNFc4ekx5LV9UZGNNTFFPcDJ6OEsxSTMzelAzU0FBcnU2NlVtZjJCbjcwbk4wMVA1aGk3UVJHTDhBVjhjQQ?oc=5",
+        "summary": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' 한국경제 코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' - 한국경제",
+        "published": "Wed, 02 Dec 2026 16:15:00 GMT",
+        "published_kst": "2026-12-03T01:15:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "경북 전통주 '안동소주', 기술 더해 글로벌 명주로 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CSXgwMTF0NmM3YzRuTS1TWFFhUm1ZRUh1WXpOOXZuendaQjRyXzV4MFZJZU1BMTNmR2tTY2tOWWpXZDJ0UVFMc0NMbW1LSGRpMXhpVnR5MGNBUQ?oc=5",
+        "summary": "경북 전통주 '안동소주', 기술 더해 글로벌 명주로 한국경제 경북 전통주 '안동소주', 기술 더해 글로벌 명주로 - 한국경제",
+        "published": "Wed, 02 Dec 2026 15:46:00 GMT",
+        "published_kst": "2026-12-03T00:46:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
     "world": [
       {
-        "title": "Grid ambition is outrunning the supply chain - Enlit World",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmZPMEFfSlczY3MxcjNBX3FHNVdfMC1POUFaRDR5dHd1b3VTeS1TQVdQWHd1ckJyMi1MblR1bEZRVlB0bG1XRUxVb0hvUFI2bms2eTdBN2taMnVOQUtZcGF1X0lRemNNdF9PNkpZRjdkMWt2S0dDUDZEN1JaTmxGMFl3?oc=5",
-        "summary": "Grid ambition is outrunning the supply chain Enlit World Grid ambition is outrunning the supply chain - Enlit World",
-        "published": "Wed, 02 Dec 2026 11:14:08 GMT",
-        "published_kst": "2026-12-02T20:14:08+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "How is Lockheed Martin advancing orbital supply chains? - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGdaT21tLVdFQVltYXhGQTVRQXg5X2xfa0M5ZFlEcUVwb2JOcXNSSFdjSjJ2ZDJsWEJUX29sVG1PUjlqVzh2c01tUGczTElyalN3SzRORjVCeWFWUVdVbld4REdnSUpxSE9oclVHRjB0V1RqallHOG96dlAzTTdyaFc1bkZ3R3huLTZpazlJcW1ndDdtTHRhX01xQXFFS1U5ZG1jWnR3dXo?oc=5",
-        "summary": "Supply Chain Digital How is Lockheed Martin advancing orbital supply chains? - Supply Chain Digital",
-        "published": "Wed, 02 Dec 2026 11:03:21 GMT",
-        "published_kst": "2026-12-02T20:03:21+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "What to expect in 2027 - What supply chain disruptions might emerge - Maersk",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXJLRE9BZlM0R182d3JyQVRnZnVQc3hEQVNDVGJ3UHJ5UGNTeHk4ejdYT3U2bUF4YnJYcjh0SDJlUk5sNEFYaVhpbXdLQkNfZGdrcGxxcmhmSlY2UV9qbklCUHZQNzBKUXprbVA1WjNxVGZmUDktNGxqdGRxckZvcVEtZkZ5czhOZFNielBSOU9INFk3UDcwajhnN0pIaFBOSnJ1a1QyT1hsdw?oc=5",
-        "summary": "What to expect in 2027 - What supply chain disruptions might emerge Maersk What to expect in 2027 - What supply chain disruptions might emerge - Maersk",
-        "published": "Wed, 02 Dec 2026 09:50:06 GMT",
-        "published_kst": "2026-12-02T18:50:06+09:00",
+        "title": "E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution - Bergen Record",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVk9TYmRkdlg1ZC1DTTNvU1A2MjYyeG9CTEswZGNWS1FUUC1ZbTBVaHRjbFhxN0VNUnlMTUdUczctVFNhWDd0dThWM25FU1ExZDJSTEJEVzQxcy1VVjNZcGc0SDVGSXM0VUFxVnZBeGZVVjluc05zZGNYT2ZqZzRjbFpuOFZSOUNjRE9zSFpLLVNHcG5fRHZ0ZTBuWFU1dEowNEJTbXhBbWlOT1hOcUc0cE80RmRPd3I5bXJ5MUFtZVdoeml2d1FNZTZ4czVDdm9LYzZ2d01qSHpPTjNjVWx4ZTNDTDlFWldoRmQ5bUJzQnV2WEgxS2pRRUhlVk9Xc1ZoVHc?oc=5",
+        "summary": "E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution Bergen Record E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution - Bergen Record",
+        "published": "Wed, 02 Dec 2026 16:53:13 GMT",
+        "published_kst": "2026-12-03T01:53:13+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2027"
+          "2026"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "From control to influence: new Kearney Supply Chain Institute research finds as supply chain risk is increasingly external in origin, success depends on strategic shift from \"partners\" to \"co-architects\" - TMCnet",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wYVVGWTNUekxfQ294YlhsWGpkZmRoWVU1amw4ZjdveFNtYUlMcXdoMmNYaXh3bV9RMkcxaFJNRmh4R185bGQ3UkNFcW9UODZwMUhQTDEyS0cyVWpJczZaZ2x4eWQ?oc=5",
+        "summary": "From control to influence: new Kearney Supply Chain Institute research finds as supply chain risk is increasingly external in origin, success depends on strategic shift from \"partners\" to \"co-architects\" TMCnet From control to influence: new Kearney Supply Chain Institute research finds as supply chain risk is increasingly external in origin, success depends on strategic shift from \"partners\" to \"co-architects\" - TMCnet",
+        "published": "Wed, 02 Dec 2026 15:03:51 GMT",
+        "published_kst": "2026-12-03T00:03:51+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "707 Cayman Holdings (Nasdaq: JEM) Accelerates AI-Driven Supply Chain Transformation Through Strategic High-Performance Computing Partnership - StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNdU5pOUctUWhTVnJyVGFMRlUyVGFVSVBHME5wVDFjaHlfUDluUVZNb0FVelpYYUd4czNZV2JBSENmLWd0d2tBMTlPTllfT1puZGdNWGRJbUVBQ0psV21raDNfeEVfRUM0SlAxZDFxNU9YQjd3NFA1M3MycXFidmFVMXVJbkRLMlVDTE8wT0VyLTRzNVc3Vzh4TzBPSGVIX3A5MEdva2JjSGFvaFVTV2JmNkpiS0VVY2tiNFZmR1p0Y29CUW96ekF3TFdkdnVLWHVQS1QteUxMYXJncnhnV3JZOVQyOGtjZFlQaWRKYzhOcHBialNURWxhOHBQTTJ2NWFtU1VGdDI3dl9qR1Y1bG5DeU1RV3pibzd2SWdrTVZzZ0g0bWsyRWkyV0RmZU0wb2c?oc=5",
+        "summary": "707 Cayman Holdings (Nasdaq: JEM) Accelerates AI-Driven Supply Chain Transformation Through Strategic High-Performance Computing Partnership StreetInsider 707 Cayman Holdings (Nasdaq: JEM) Accelerates AI-Driven Supply Chain Transformation Through Strategic High-Performance Computing Partnership - StreetInsider",
+        "published": "Wed, 02 Dec 2026 14:11:19 GMT",
+        "published_kst": "2026-12-02T23:11:19+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\" Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say / Grid ambition is outrunning the supply chain Enlit World Grid ambition is outrunning the supply chain - Enlit World",
+  "wrap_summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. / 차기 하나은행장에 강성묵 한국경제 차기 하나은행장에 강성묵 - 한국경제 / E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution Bergen Record E2open Named a Leader in 2026 IDC MarketScapes for Worldwide Supply Chain Planning Overall, Discrete, CPG & Distribution - Bergen Record",
   "invest_summary": ""
 }
