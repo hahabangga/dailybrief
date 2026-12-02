@@ -1,153 +1,117 @@
 {
   "date": "2026-12-02",
-  "generated_at_utc": "2026-12-02T07:44:46Z",
-  "cutoff_kst": "2026-12-02T16:44:00+09:00",
+  "generated_at_utc": "2026-12-02T11:36:09Z",
+  "cutoff_kst": "2026-12-02T20:36:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTJkcFQwbWVLNVZHZVJTMngxZDZFdkVON1pLX3paYV9JRGoxMzlBTGd2Y1ZHbno3SWhITGpYV3g0SjltZEVfclQzQkpWRnpjTE5STnFXRnFDNjRueEtmQzY0VDJ1MjZHbU5QSC1uUUJjUFdVUDhpR1BzR1VwLVJjaWtfTmptd0JFUG5SZmpzMnJXNzhrRnJ0dk5KZkN1N2FFVE5wZ20tWnRZNEhmU01mVDI5QUw?oc=5",
-        "summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
-        "published": "Wed, 02 Dec 2026 07:41:37 GMT",
-        "published_kst": "2026-12-02T16:41:37+09:00",
+        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\" Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+        "published": "Wed, 02 Dec 2026 11:34:16 GMT",
+        "published_kst": "2026-12-02T20:34:16+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+        "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+        "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls. Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+        "published": "Wed, 02 Dec 2026 11:17:47 GMT",
+        "published_kst": "2026-12-02T20:17:47+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObnZDS19uOWlQUzNCN1JvdUlqbUJmSU1KdEs0NFJBZWoya3VGbjRJbmktZmxRSVBqaUNZMmF5aTZtNExael9McXRCQTdqRk9QNTNmRVZiN1lzWjZaeEE4WGhxaDdwZGxjeFdNQ01WanFwWVUxZ2JDa1plMGVGai02NWRLVnNOMDRRM2pEMV9id3J1ZktUYVdlbzRKdTFiOUhCMUhFZlRMXzllYjM4am1jUDNNQ052c2FfNGZONF9tZi12RndveTdpLU1rR05RVEZKRGFXWWpjb24tcW5OZHVKbWplcFN5ZGlMRFdBSUV3?oc=5",
+        "summary": "Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free Los Angeles Times Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free - Los Angeles Times",
+        "published": "Wed, 02 Dec 2026 11:00:00 GMT",
+        "published_kst": "2026-12-02T20:00:00+09:00",
         "domain": "google.com",
         "key_figures": [
-          "$3"
+          "10%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXBoWDA5R2xjZHNmY1VMNUlmYkRaa0dxdXBRbmRscW1GMFh5S3o3emk2cEN3NXQ2TndNVU9nTlZrTG42Yklnb3p4cGpwYUthcjI2VEFEcTRsTTdSU1RXSWV0SWVnR3czNGVHSmVIZHFvU000V05oODE0NHc3UjdyWE9JOWstR3hJQVFXNXpfYUVPdXN6SWQwN0VJNmJKdHVlMF84RXp2Ri1qU1F1RWU4?oc=5",
-        "summary": "Gold price outlook: December Fed hike and US jobs data in focus Equiti Global Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
-        "published": "Wed, 02 Dec 2026 07:32:24 GMT",
-        "published_kst": "2026-12-02T16:32:24+09:00",
+        "title": "Trump White House Breaks Record for Longest Time Without Press Secretary - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZzZqMWZfYjlUa3YwS0VxY2pOMGhlOGg4WUFVUmRuSUJ6cElXQWM0SThaU0dZN3dIZE5PbmVBMzVWZ0ExbmhwSklYNkhJcmdkbFhDYkF4NXRDN1BXYksyYml2ZjdxNE5yVEVMejBlQXJtcml5NzVjSjFlWTN5UkZYeTR0cDFVWTBHekNRMDBzc0k0ZTBuRUdkZGRrU0NCckdjck1WQjQybE9zUQ?oc=5",
+        "summary": "Trump White House Breaks Record for Longest Time Without Press Secretary Newsweek Trump White House Breaks Record for Longest Time Without Press Secretary - Newsweek",
+        "published": "Wed, 02 Dec 2026 10:00:00 GMT",
+        "published_kst": "2026-12-02T19:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Euro Slides as Strong US Jobs Meet Soft Eurozone CPI - TradingPedia",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzk0aDlWZVBGb1o2dVBBNHl4N0tsWGs5MkJXQ3FIMWYxMGxUQUJCZ1pTOTdGZzItbEhFTnk4ZGlzelFid2FPZGQ2V2dVTjE3T1llWlZROWNleW9rdlNyR1NiSVhMVVNpY3lQWUtTNk9BR1ZWeEF6UmU3cWdBUThISWpqd2o3a0JrMXluRVh4T0xqOFJYRkhZSA?oc=5",
-        "summary": "Euro Slides as Strong US Jobs Meet Soft Eurozone CPI TradingPedia Euro Slides as Strong US Jobs Meet Soft Eurozone CPI - TradingPedia",
-        "published": "Wed, 02 Dec 2026 07:24:19 GMT",
-        "published_kst": "2026-12-02T16:24:19+09:00",
+        "title": "New fencing surrounds White House, limiting access to nearby parks through Dec. 31 - WJLA",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOaWVHVjRWZzFVcWpVZDZYUnZFaUlDQUFrdDgybVp1MWlQN2hkbUZtcjJHaUdOaDZRR2pwdDdmVWtiT1BWdzZZTFpQSnEtaG1PNnhzeklOdDBGNHVrb2RBbVc3VGxHdld5V2g5c0VrVDNtMzREaUFHSmFrdEZMS2t2bkYwUTA1ejhwbGkzdFA0ZGduaWxhZ0xaY0VkQUpVbVdDcVNxLVRxMWVNOWJWbm9nUkpiYTBtb2VYMC02eXd6UmdBUXlMZWJaX09MYUM3aUFjRThfWExRY0tuX0VvOXd4NzNOWW13Z1lTaUR0SjBFc1ZrUkZiZ0dnTnRPNEluVlJCeldOMEJuczB3bl85UDVBbkNfbkZQRjRpeW9J?oc=5",
+        "summary": "31 WJLA New fencing surrounds White House, limiting access to nearby parks through Dec.",
+        "published": "Wed, 02 Dec 2026 09:58:51 GMT",
+        "published_kst": "2026-12-02T18:58:51+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-        "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-        "published": "Wed, 02 Dec 2026 06:43:32 GMT",
-        "published_kst": "2026-12-02T15:43:32+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-        "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-        "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S.",
-        "published": "Wed, 02 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-02T15:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "MLB begins player lockout after failing to reach new labor deal",
-        "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
-        "summary": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.",
-        "published": "Wed, 02 Dec 2026 05:34:20 GMT",
-        "published_kst": "2026-12-02T14:34:20+09:00",
+        "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+        "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+        "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit. North Korea vows to make China ties top foreign policy priority in historic meeting",
+        "published": "Wed, 02 Dec 2026 09:18:21 GMT",
+        "published_kst": "2026-12-02T18:18:21+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "kr": [
-      {
-        "title": "일주일 새 61% 급등...미래에셋생명 '미스터리' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53N2ljNG92Y0UtWXZGcmhNSFR1anhuQUFrWVJpNVhrY005Uzl0Z3dXazFzaWpWejNpdTA0VDd6RldiQ0ZIbGZVT0RqWlZEa1lSV3VMZUt6enZmQQ?oc=5",
-        "summary": "일주일 새 61% 급등...미래에셋생명 '미스터리' 한국경제 일주일 새 61% 급등...미래에셋생명 '미스터리' - 한국경제",
-        "published": "Wed, 02 Dec 2026 07:34:32 GMT",
-        "published_kst": "2026-12-02T16:34:32+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "61%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "한국경제 체력 UP!…한은, 잠재성장률 2.3→2.4%로 소폭 반등할 듯\" - 금융소비자뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rcUcwb19zM0RsN2F2NUl5SVdPOUxnSG5zTGNaRm1CczhKRVFvVWxSM3F4QmxNWllyQ1dIcXZaN3Q1VUsyb045XzRJQ3N1dlVUeGo0bDNCdTY4aTNITVc1MkxlWEwzTlBtTVE?oc=5",
-        "summary": "한국경제 체력 UP!…한은, 잠재성장률 2.3→2.4%로 소폭 반등할 듯\" 금융소비자뉴스 한국경제 체력 UP!…한은, 잠재성장률 2.3→2.4%로 소폭 반등할 듯\" - 금융소비자뉴스",
-        "published": "Wed, 02 Dec 2026 07:30:00 GMT",
-        "published_kst": "2026-12-02T16:30:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2.4%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일) - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfU290RU1Hb2xkcmNkaGJFendBUFZLR3p4VW93S1BBVGJ5enpyeU9tVXhjRGZlV25VQWxqaHZ3b0JGZ2o2UFB6SEtKMEJaQmFrSkRuNUtMeURCQQ?oc=5",
-        "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일) - 한국경제",
-        "published": "Wed, 02 Dec 2026 07:29:31 GMT",
-        "published_kst": "2026-12-02T16:29:31+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
+    "kr": [],
     "world": [
       {
-        "title": "Indonesia seeks bigger role in global automotive supply chain - Australasian Fleet Management Association - AfMA",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzJ2UllVMlFPSlNiNUlMUklEdk1LXzhKdDd0VGRJZFRnMXdFejFjU25lTktnblN4c1RHcEdCTEVrQjQ3Ym5sNVlrRWlFVnNZaExJbEtsaUtWZy03NkV2cDBOaGVyT2J0N3ZZYW9BVS1jNU4wMldhdUxsOFJ6bENpbEpfR0o2NHRoWFE?oc=5",
-        "summary": "Indonesia seeks bigger role in global automotive supply chain Australasian Fleet Management Association - AfMA Indonesia seeks bigger role in global automotive supply chain - Australasian Fleet Management Association - AfMA",
-        "published": "Wed, 02 Dec 2026 05:31:28 GMT",
-        "published_kst": "2026-12-02T14:31:28+09:00",
+        "title": "Grid ambition is outrunning the supply chain - Enlit World",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmZPMEFfSlczY3MxcjNBX3FHNVdfMC1POUFaRDR5dHd1b3VTeS1TQVdQWHd1ckJyMi1MblR1bEZRVlB0bG1XRUxVb0hvUFI2bms2eTdBN2taMnVOQUtZcGF1X0lRemNNdF9PNkpZRjdkMWt2S0dDUDZEN1JaTmxGMFl3?oc=5",
+        "summary": "Grid ambition is outrunning the supply chain Enlit World Grid ambition is outrunning the supply chain - Enlit World",
+        "published": "Wed, 02 Dec 2026 11:14:08 GMT",
+        "published_kst": "2026-12-02T20:14:08+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "India set to chair key AI supply chain groups under US-led global initiative - India Today",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXQ0UEFodjVOaDY3V0MwNEVmRkF3SHJQZXc4Rm05b3ZVUVhrcDJsUzc4MXNzTEotVHJfOXZzWWdWdTBla19ETEVhMkp3ckpHek5rMF9mMlQyVE5jbnNxNU9FWGNkMFpxb2F6aDl2ZXdBczVLVFlGSUd4WWlqS09oQlFxSndQd3RlQmtma1VOX2NoVWFrQ0RWN2pqWTUzUDlxY2RiVlF3TDJkcGRNa3ZCY2JReVgwY0dBWEFzQ9IBwgFBVV95cUxObXRyTXJMelVSMVRKdHpacGMwc0I5cllhNzRyV01ZYVZOd004eW5PUjJuaUFKZVVhaHpWMl9obG5OXzg2NDIzbUlvNVlWbkRUR0haNDJrbFl5YTNZbmJLWklGV0duN2R0Z0FWdHc1dDJQYjVrZmhmamtucEJfYzJfbU9mdUhhVFpSZ1NaeFlIdkQ1VXZhS01mcUl3NG9OeW52Q3luMjhMWEpmQUlZTkF1eDVsbUtnaFlVODdSWHg3a0tLUQ?oc=5",
-        "summary": "India set to chair key AI supply chain groups under US-led global initiative India Today India set to chair key AI supply chain groups under US-led global initiative - India Today",
-        "published": "Wed, 02 Dec 2026 05:20:25 GMT",
-        "published_kst": "2026-12-02T14:20:25+09:00",
+        "title": "How is Lockheed Martin advancing orbital supply chains? - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGdaT21tLVdFQVltYXhGQTVRQXg5X2xfa0M5ZFlEcUVwb2JOcXNSSFdjSjJ2ZDJsWEJUX29sVG1PUjlqVzh2c01tUGczTElyalN3SzRORjVCeWFWUVdVbld4REdnSUpxSE9oclVHRjB0V1RqallHOG96dlAzTTdyaFc1bkZ3R3huLTZpazlJcW1ndDdtTHRhX01xQXFFS1U5ZG1jWnR3dXo?oc=5",
+        "summary": "Supply Chain Digital How is Lockheed Martin advancing orbital supply chains? - Supply Chain Digital",
+        "published": "Wed, 02 Dec 2026 11:03:21 GMT",
+        "published_kst": "2026-12-02T20:03:21+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Global manufacturing growth eases in November as supply chain pressures persist – J.P. Morgan - Australian Manufacturing",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0pqUTRVOE4xdmo1Y0ZvTDdxVUZhVnB5MW5uTDh1LUlLMkF2dm50SlBwT2hZUE1saEVJNXd4VS1yNG9ndnlqcEJmWjFLN0c3UXlKQ013c1JxSUdqalZudmR6dDhKdmt0LUczTkVaT1BOQzhpc2l3Tkd5ZzJfcDNSS2RHQWkwVW5NbXNTd2VkV3l4N3UzUjdhRXhKYVBzbXB1VVVyVktEMkRSM3M0SXk1elpsdG90STZlcXhvWUh3TmlvWFUyZGd6bnRWNVdsMGc?oc=5",
-        "summary": "Morgan Australian Manufacturing Global manufacturing growth eases in November as supply chain pressures persist – J.P. Morgan - Australian Manufacturing",
-        "published": "Wed, 02 Dec 2026 05:17:49 GMT",
-        "published_kst": "2026-12-02T14:17:49+09:00",
+        "title": "What to expect in 2027 - What supply chain disruptions might emerge - Maersk",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXJLRE9BZlM0R182d3JyQVRnZnVQc3hEQVNDVGJ3UHJ5UGNTeHk4ejdYT3U2bUF4YnJYcjh0SDJlUk5sNEFYaVhpbXdLQkNfZGdrcGxxcmhmSlY2UV9qbklCUHZQNzBKUXprbVA1WjNxVGZmUDktNGxqdGRxckZvcVEtZkZ5czhOZFNielBSOU9INFk3UDcwajhnN0pIaFBOSnJ1a1QyT1hsdw?oc=5",
+        "summary": "What to expect in 2027 - What supply chain disruptions might emerge Maersk What to expect in 2027 - What supply chain disruptions might emerge - Maersk",
+        "published": "Wed, 02 Dec 2026 09:50:06 GMT",
+        "published_kst": "2026-12-02T18:50:06+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı / 일주일 새 61% 급등...미래에셋생명 '미스터리' 한국경제 일주일 새 61% 급등...미래에셋생명 '미스터리' - 한국경제 / Indonesia seeks bigger role in global automotive supply chain Australasian Fleet Management Association - AfMA Indonesia seeks bigger role in global automotive supply chain - Australasian Fleet Management Association - AfMA",
+  "wrap_summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\" Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say / Grid ambition is outrunning the supply chain Enlit World Grid ambition is outrunning the supply chain - Enlit World",
   "invest_summary": ""
 }
