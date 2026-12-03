@@ -1,75 +1,76 @@
 {
   "date": "2026-12-03",
-  "generated_at_utc": "2026-12-02T23:28:27Z",
-  "cutoff_kst": "2026-12-03T08:28:00+09:00",
+  "generated_at_utc": "2026-12-03T05:41:03Z",
+  "cutoff_kst": "2026-12-03T14:41:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-        "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-        "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. Lutnick says he’s OK with public Senate hearing on Dec.",
-        "published": "Wed, 02 Dec 2026 23:16:08 GMT",
-        "published_kst": "2026-12-03T08:16:08+09:00",
-        "domain": "cnbc.com",
+        "title": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQnFIeTZ3SnJmUWV6ZXVIbFppVi02V2JxaDJGbkJJTl9rZEI1RDdiMVlPN3lYS2hFMzRNRG1hRFNib0ZpVUJSTDNqbjRmdTUyZ1RtN2RYNXZRajIxdjN3SFhmdkY3SWxxS1A5OGh2azhvUS1hY043eGdRWW40NlI5WTlKYVFrckRKOHpCa3RjbDNHRzNTSUF6cmR2OFJvSFkzTTNFNGFNZ3duaGNhZ0FqYjJ0MmdHRmQwdTY0VWt3eGpsVnc4cFg1M1N3?oc=5",
+        "summary": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows Bloomberg.com Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com",
+        "published": "Thu, 03 Dec 2026 04:47:00 GMT",
+        "published_kst": "2026-12-03T13:47:00+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-        "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-        "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter. Salesforce stock sinks 10% on weak earnings and revenue forecast",
-        "published": "Wed, 02 Dec 2026 23:09:21 GMT",
-        "published_kst": "2026-12-03T08:09:21+09:00",
-        "domain": "cnbc.com",
+        "title": "Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms - investingLive",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc0l2a1FQX1BFU3R6Q3lncnlPY2d6dDJRaWJ6NWtpS3ltVnVIeHVyOG9CSHpOSE8wNEswYldFR1c2a09MZ2dsbTZPekc5NUhuNVV1Z1NHM2t4eGV1WVdEeGpaS0RjWERMSXpWdzdlZjBEWDhwMG0zV2xUaEtNLTM3LWVQajFSMlp2eVA0TTEtXzdSOXJmZUhpcmRGbG0xS0xLTFRvenpUVlBwSXdMaFlOYQ?oc=5",
+        "summary": "Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms investingLive Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms - investingLive",
+        "published": "Thu, 03 Dec 2026 04:30:14 GMT",
+        "published_kst": "2026-12-03T13:30:14+09:00",
+        "domain": "google.com",
         "key_figures": [
-          "10%"
+          "$3"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "President Donald J. Trump tours The People’s House, December 2, 2026 - The White House (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0pjQ19PWU9td3liZHFhSE9RY3BDN1hZTUN2WGNheWJKb1g4cWJtXzNnQXc2SmhrNlRlU0wwaHhQRXBOQU5ocWV4V200WUhVZ0lqRzhtNlJzNi1xOXJaZmZ5VFJfZ29VX0NzVVM2Z3Y1SGk5QTVKUjFwTkpsaWo4UXg4ZTFHOGlycVFQb2JpR1F5TURtYkl2R080akZsM2dxc3c?oc=5",
-        "summary": "Trump tours The People’s House, December 2, 2026 The White House (.gov) President Donald J.",
-        "published": "Wed, 02 Dec 2026 22:57:28 GMT",
-        "published_kst": "2026-12-03T07:57:28+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-        "summary": "and if the administration turned a blind eye,\" said Rep. \"We need to know if Nvidia broke export control laws ...",
-        "published": "Wed, 02 Dec 2026 22:46:46 GMT",
-        "published_kst": "2026-12-03T07:46:46+09:00",
+        "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+        "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang. 'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+        "published": "Thu, 03 Dec 2026 03:51:36 GMT",
+        "published_kst": "2026-12-03T12:51:36+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump touts White House historical group after its silence on his changes - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEZnNGxBd0pONUlLOUwwdEJTTzd1ZURyelJJLUg3NnNIZTkwRkJRR3NDZHhzNUh1SkdlVHRzcU1xUFd1bWVMN0haLTNaY2txVTRuRkRrNFd1d2p0czMwOElhNzFpLXQ3SUFsUlY4XzRMM0JnbmZhck1WNVpVbVZGTTl6ODdHMGFIVzdEWmM3OEpMNzFlSTZ3bzR1UDJKU05nRF9CZC04WUVPRnV3V29vTW80X19YSTdjd19GR3J2UQ?oc=5",
-        "summary": "Trump touts White House historical group after its silence on his changes The Washington Post Trump touts White House historical group after its silence on his changes - The Washington Post",
-        "published": "Wed, 02 Dec 2026 22:18:58 GMT",
-        "published_kst": "2026-12-03T07:18:58+09:00",
+        "title": "US dollar gains as GDP growth and inflation rise, rate cut odds decrease - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblFtZ093R3o0emMxbGkzU0Z5ME9NWXlwOU1kREZtZl9neTBjQTY5MGQ1S05oanNlblhtXzZrMjRwUnBDci13bXZsLUt1QXVmMUFOY0lKTEVqbkRocmFhU1ZrN3dscldFQUxDd3NaSW9HUWNfcUdDNjVZaE15NkRnZjV5MFZXUG1leWxZanllbm4xUEUxODhVTzhhSVJGbHF5?oc=5",
+        "summary": "US dollar gains as GDP growth and inflation rise, rate cut odds decrease Crypto Briefing US dollar gains as GDP growth and inflation rise, rate cut odds decrease - Crypto Briefing",
+        "published": "Thu, 03 Dec 2026 03:33:57 GMT",
+        "published_kst": "2026-12-03T12:33:57+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "List: See road closures in downtown DC for Thursday's National Christmas Tree Lighting - NBC4 Washington",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzFlOXBWT2pHb1NzMjJiMUF6Tmt2dEY1SGFxMlRRbGQzNTJBU3NZcjRlNjBJQkIwNWZ4eGI0MUs2VXMyY3VCc3JfTnlROS1EeWxlR0N6aEtEenMtY2NkU3NSdGVVdEdERkhiUUtoaWtWNTlMVkM0ZlZxcE81QWJMQkFmSEtMSUNzVDNlODc4WW9PdzlZc1UyYXZ2RHpjZU5LOXBpNm9zZHZhWU5JdG0tcUg1Qy1oY05nUkx1ckZHMGNuRjNPN19vcXAxc2ZUQUJXQndTRHliTmQxZ9IB4gFBVV95cUxPVzFMN1NsUGNBaVJ2NzVyRExEejlTVVR3SzBla0p1ZklWX29yc2x0LWZsLTRoWEdTYVRzN1RxbTFaa3NMSVRNS1pqNkdERVRZakJ4Q0hqeEZ1cUhmRWswV0NDR01KQzkyUHJrNndqamlvQmcyZEowejUxSVZQQ2N5VW4tcHN5YmlSZ25HNDRxcGEtalVRS2NVSlJERlpGdERKZlZUWWw3MUpjWEcxQk1JWlhOeWhkRnoyUFJqdllVbU5EVm1PYjRoSlFzY2FfZkEyQ3NqLTdZWlBhVm9hYlZpMTZn?oc=5",
-        "summary": "List: See road closures in downtown DC for Thursday's National Christmas Tree Lighting NBC4 Washington List: See road closures in downtown DC for Thursday's National Christmas Tree Lighting - NBC4 Washington",
-        "published": "Wed, 02 Dec 2026 22:15:55 GMT",
-        "published_kst": "2026-12-03T07:15:55+09:00",
-        "domain": "google.com",
+        "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+        "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+        "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands. Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+        "published": "Thu, 03 Dec 2026 02:44:30 GMT",
+        "published_kst": "2026-12-03T11:44:30+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2032",
+          "64%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+        "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+        "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise. lawmakers set to vote on shutting Chinese automakers out of American market",
+        "published": "Thu, 03 Dec 2026 02:09:52 GMT",
+        "published_kst": "2026-12-03T11:09:52+09:00",
+        "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -77,79 +78,45 @@
     ],
     "kr": [
       {
-        "title": "5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEQVU2bFdWX2RtYmFpeDIxaUo0MERKQ042S1RRa2dhOHRLbnZwU2ItMXBpUUxVbGFJNVFZdGlwdnp1Z1VoTVRCV3Y5VURrOHZDTUZlaU1FV2Rndw?oc=5",
-        "summary": "5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] 한국경제 5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] - 한국경제",
-        "published": "Wed, 02 Dec 2026 23:24:13 GMT",
-        "published_kst": "2026-12-03T08:24:13+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wOXhIOHBoSjJRU0RPOEE4UDR3Vm1BUU9XT2V4Mm1hNXAzMkhxd2sxbzB3YU5wU1hmbFRlR1kyTTNXSmMwU1JUQVdPMkdVZ2w0Si03a0ptdXE1QQ?oc=5",
-        "summary": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우] 한국경제 이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우] - 한국경제",
-        "published": "Wed, 02 Dec 2026 23:23:38 GMT",
-        "published_kst": "2026-12-03T08:23:38+09:00",
+        "title": "기업가치 제고 계획 공시 809사…시총 비중 82.5% - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jelp2aVpjZFZ6TDUyVVl0LXJDdjNDdUJ0UTRwU0xTNDRGQjVFQm9RTzZiTWlzcWtXWWdXU0psSUhvSF9BdkI0cmRXMjJKUTh3TTNMMWZlU1J1UQ?oc=5",
+        "summary": "기업가치 제고 계획 공시 809사…시총 비중 82.5% 한국경제 기업가치 제고 계획 공시 809사…시총 비중 82.5% - 한국경제",
+        "published": "Thu, 03 Dec 2026 05:38:11 GMT",
+        "published_kst": "2026-12-03T14:38:11+09:00",
         "domain": "google.com",
         "key_figures": [
-          "7500"
+          "82.5%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[마켓라이브]12월 3일 증시 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tWTZjY1VaOENEUXN5alhjWHExdTBuMG1sTXZwNWpBWVJxbWtjMGVVVUcyLU9sVlRVRkpqX0Q2Sjh5TXJobXA4VTZpai1ickkzX2FVc3FfOHhOQQ?oc=5",
-        "summary": "[마켓라이브]12월 3일 증시 한국경제 [마켓라이브]12월 3일 증시 - 한국경제",
-        "published": "Wed, 02 Dec 2026 23:20:55 GMT",
-        "published_kst": "2026-12-03T08:20:55+09:00",
+        "title": "한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxamhGTTRjcHBqSE0yOGk2MDNNVVhpWktBLXY5Yl9iYXZLMy03V0l3YUxuYWw0Vm9WdlRCTTg4Y1NhYkpZSm1RSm9XZktWaVdJZlRmNGJkM2JtUQ?oc=5",
+        "summary": "한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램 한국경제 한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램 - 한국경제",
+        "published": "Thu, 03 Dec 2026 05:23:15 GMT",
+        "published_kst": "2026-12-03T14:23:15+09:00",
         "domain": "google.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FMFNJNGlnb0tsOW9XNWM1R3g1TUdtZUNGcVlMQ1Y5dWU0SUtvUVBQOC1MSlFiRXFUSzBmV2s3dWhoTWVOeWE5NEVqV0RlR25tX2F3RTlhVHpRUQ?oc=5",
+        "summary": "[오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등 한국경제 [오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등 - 한국경제",
+        "published": "Thu, 03 Dec 2026 05:15:19 GMT",
+        "published_kst": "2026-12-03T14:15:19+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "5500"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": [
-      {
-        "title": "Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global - Axios",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjFSYm5PaUVPYlhpVzZWazV5T0FhTUl3WGZqUE4zM1NZWmM1VDdtb2htQVNSWlF4RUd6WUhwT0FkR25uMEdXSTU3WWRtd0hINEh0bHc0cFVTMkZETWNBUkVRLUN4Vkd5eGdFWk1QakFERldfSTZlejhTOVFVR3BadUpBQ2hVaS1NUThqRHhyeEZwWXNIbFFwOHlHaXM5ZURVVGk1NmM0NUNTaTA4eG9VXw?oc=5",
-        "summary": "Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global Axios Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global - Axios",
-        "published": "Wed, 02 Dec 2026 22:03:21 GMT",
-        "published_kst": "2026-12-03T07:03:21+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Supply Chain Maturity Drops at $1B Revenue - Supply & Demand Chain Executive",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQemNGbmZDNUJycXYtVFRHd3NuVWVrTXF2ck9xRm1oT0RReXF0YmVyTUtyX081Y0VxRU9RRmVYWF9qZ3RNbUJkbzhCQTJjc1RvM0JJVkpSOWQzRUpkSHVnZHlYdVFPYzR1SWpCSER0Q0NrS05oRXZJdW9EZlF5S1pPLXdBWkZDLUQ4dWVSU0xCY3ZOcGJjQUFuWkRwanZBamtacE9VYUNRUnVCM3hhdWRTaVgwQ3M3VWUzUDcxLWdiY3lNQ0E2ZlQzZ29pRTlEaGRGWC1KOGowVUVPdng3WVU4c1dvazgyX0hRRGhXQw?oc=5",
-        "summary": "Supply Chain Maturity Drops at $1B Revenue Supply & Demand Chain Executive Supply Chain Maturity Drops at $1B Revenue - Supply & Demand Chain Executive",
-        "published": "Wed, 02 Dec 2026 21:33:25 GMT",
-        "published_kst": "2026-12-03T06:33:25+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "$1"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Your Next Supply Chain May Be The Products You've Already Sold - Investing News Network",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2pTWmI5bkRkX1YwUzFmeS1PVWtaQWxCSHM0eWhZd0Y0QTlvLTNSbjVPM1BQdjZXNnpnMXUtT0pBME1NZkk3VkwzcDhrUktUYXQ2RjlKSWl6WUluT2REc0RkLXVsNXp4X2ZySzlqMW5tMDE3UW1UeDZScjd1aTVWUkxXZ2s5MlVtbWFEOG9tWFVQbkU?oc=5",
-        "summary": "Your Next Supply Chain May Be The Products You've Already Sold Investing News Network Your Next Supply Chain May Be The Products You've Already Sold - Investing News Network",
-        "published": "Wed, 02 Dec 2026 19:02:28 GMT",
-        "published_kst": "2026-12-03T04:02:28+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ]
+    "world": []
   },
-  "wrap_summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. Lutnick says he’s OK with public Senate hearing on Dec. / 5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] 한국경제 5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+] - 한국경제 / Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global Axios Scoop: Great Hill Partners selling supply chain tech provider Blue Ridge Global - Axios",
+  "wrap_summary": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows Bloomberg.com Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com / 기업가치 제고 계획 공시 809사…시총 비중 82.5% 한국경제 기업가치 제고 계획 공시 809사…시총 비중 82.5% - 한국경제",
   "invest_summary": ""
 }
