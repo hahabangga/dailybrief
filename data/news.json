@@ -1,116 +1,155 @@
 {
   "date": "2026-12-04",
-  "generated_at_utc": "2026-12-03T15:39:20Z",
-  "cutoff_kst": "2026-12-04T00:39:00+09:00",
+  "generated_at_utc": "2026-12-03T21:12:29Z",
+  "cutoff_kst": "2026-12-04T06:12:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "White House won’t say whether Trump will sign the new Epstein bill - ABC17NEWS",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdVU0WW5VRHk4Vm10eEp5a2hkb1lTQkxkYXl4OVg0Ml9PSkwtczk3UGVNVDNQNngwR1pOYXAwaWJXNEJjSTFWZWgwSnZaaTg1ZkVlTEp4NWtRRTJvaktKVHkyU1Q3YmJXUkc3ZE1QMnJKUDQ1TXh6Ry1lY1BqLXM5dkRWZ0JjZWZaX0R4VmJNX09LYXZlOEx0elBGZmxBLU1KU3NLX3dLQzhHYXhGZHNfc2tYZjdxZEhVZDNuTERpcHJ5TnRzY3QyMWZ1TVp3UHlpWER4WGI0TS1TQQ?oc=5",
-        "summary": "White House won’t say whether Trump will sign the new Epstein bill ABC17NEWS White House won’t say whether Trump will sign the new Epstein bill - ABC17NEWS",
-        "published": "Thu, 03 Dec 2026 15:33:19 GMT",
-        "published_kst": "2026-12-04T00:33:19+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Foreign Worker Fast-Track Processing Changes Clear White House - Bloomberg Law News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY19XdXFzcllZQzRqaHZKWFlEbl92aWZwQUU4dGlQQ1IxdC11ZFhwQ2RYekRrMGt4NlNqOHA4UlBwLXBuUVdCb2tUdVpmdVNEWGsyZzEwOW5nejdGOUpfQWxmRTJTZDNqaFFHZnJHM1JCMl83RzZYUGdVX1BqX01tbGR1VGlON085S2xBbDk2MUdJU2xrOFNhRU5yRElVTGx0OHIwRTFkck5jbmJDMFRmMw?oc=5",
-        "summary": "Foreign Worker Fast-Track Processing Changes Clear White House Bloomberg Law News Foreign Worker Fast-Track Processing Changes Clear White House - Bloomberg Law News",
-        "published": "Thu, 03 Dec 2026 15:14:00 GMT",
-        "published_kst": "2026-12-04T00:14:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-        "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries. 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "published": "Thu, 03 Dec 2026 15:00:11 GMT",
-        "published_kst": "2026-12-04T00:00:11+09:00",
+        "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+        "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+        "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone. Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+        "published": "Thu, 03 Dec 2026 21:09:30 GMT",
+        "published_kst": "2026-12-04T06:09:30+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House rips Democratic governors opting out of scholarship tax credit program - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUowRE9RcmVfUTdZZ3lXQ2l2ZmRqOG0tWmtRWTBBb1RtelNIZVlPdGlzWEduQU5ZVlRFU2I1dEtkaEZYVEdmQkktc3RjQTl0OWR4NFdwU3ZtVTluVmw1UEtMRllwUmRGT0JMcVBoNklUajVPU2R6Vnk5Yl9XLUF3VzN0YjRpRnRaVVFUdnVDSzVhcURwenA1Vi1Ba3gySE9NcDBjUll0MTd6ZXpQRTRtMW5DV3Z5TXF5TEEtRzJUQjctcWsycV9FdXotU1ZEUmc?oc=5",
-        "summary": "White House rips Democratic governors opting out of scholarship tax credit program The Hill White House rips Democratic governors opting out of scholarship tax credit program - The Hill",
-        "published": "Thu, 03 Dec 2026 14:59:00 GMT",
-        "published_kst": "2026-12-03T23:59:00+09:00",
+        "title": "Bitcoin drops 12% as quantum security worries grow",
+        "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+        "summary": "Cryptocurrencies are built on cryptography. Bitcoin drops 12% as quantum security worries grow",
+        "published": "Thu, 03 Dec 2026 21:06:53 GMT",
+        "published_kst": "2026-12-04T06:06:53+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "12%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump grants pardons, commutations to 63 individuals - ABC7 New York",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXY2MTNMX01SSDRqQVVncDVVSElnZ2R5UFUtM29lU1ZfSjkxVFNBOFNPdWFaUjdlSS0yTXBaMkZKV0hXRFJRcGxrV2REUGdEcXVOV2Jmck0yS1hFam54XzJoYjcwc0hYU3dKNklSX2c4M1hVaC1sdlU5ZklDcUVkeXdmRXhGbXV4NDBB?oc=5",
+        "summary": "Trump grants pardons, commutations to 63 individuals ABC7 New York Trump grants pardons, commutations to 63 individuals - ABC7 New York",
+        "published": "Thu, 03 Dec 2026 21:05:27 GMT",
+        "published_kst": "2026-12-04T06:05:27+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Warren Buffett mourned as far more than a great investor",
-        "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
-        "summary": "The world is sharing its love and admiration for Warren Buffett, who died \"peacefully\" yesterday at the age of 96. Warren Buffett mourned as far more than a great investor",
-        "published": "Thu, 03 Dec 2026 14:58:49 GMT",
-        "published_kst": "2026-12-03T23:58:49+09:00",
+        "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+        "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+        "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers. Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+        "published": "Thu, 03 Dec 2026 20:59:41 GMT",
+        "published_kst": "2026-12-04T05:59:41+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "AI and quantum computing raise encryption risks: What you need to know",
-        "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-        "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. AI and quantum computing raise encryption risks: What you need to know",
-        "published": "Thu, 03 Dec 2026 14:45:31 GMT",
-        "published_kst": "2026-12-03T23:45:31+09:00",
-        "domain": "cnbc.com",
+        "title": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2dpNWtWSHo0Q0tOVzZxeVNXdERtWlFCclkxYlc3YlZSVjhLY29YU2dLcjk2MGFrc2hxbUFsQmFmV0JoV01XNFZvekdBMGVPbndwSUhHSWxuVTlmUF9JaFNJNUhoNms2Y3VNWkI4NDExOTdNaE5iVEl6TWZiMVZHUGNQQmI1Q1dJdkROcVp1MmVHR09IM1JpT1Q4VENEUQ?oc=5",
+        "summary": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report CoinGape Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
+        "published": "Thu, 03 Dec 2026 20:48:49 GMT",
+        "published_kst": "2026-12-04T05:48:49+09:00",
+        "domain": "google.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US President Trump signs the Bipartisan American Affordability and Jobs Act of 2026, in Washington - The Lufkin Daily News",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQc1B1TDc5Nm9tNHg4M0tFMDd6VWFmMXU1OFJnNzdTM3dnTllQU0gybVZlNWp5TnBLVWFqUmZYcDlXM0JVX2hCYkxzLVNibkt6WjRzWFNjRVhCd2VLWEJwVWV0MHp0OHZLRldmRUctcFZKNW16dVpoa05GaUprY0xIZGxYeE1lUEVBcV9oNUpUTi1rU0dlLUtuQm5zQTVyWVZENHkxUGt1Uy1OaEhSVUJKLXA3RzAwdlFlRU92RUIwV3J6VGxZdFN4OHhDNkN6RlgwU1FMOWQ5Wk93UWk5YXlzTlBlbVJxVkpyUU1LQ3RRNGp1M0JWbWY2ZWtidFFLa25sZTk1ajZrY1ZHdTFLNzRtRkhUWTU0MmxoUzMzdjR6Zjk?oc=5",
+        "summary": "US President Trump signs the Bipartisan American Affordability and Jobs Act of 2026, in Washington The Lufkin Daily News US President Trump signs the Bipartisan American Affordability and Jobs Act of 2026, in Washington - The Lufkin Daily News",
+        "published": "Thu, 03 Dec 2026 20:35:36 GMT",
+        "published_kst": "2026-12-04T05:35:36+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] - 동아일보",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sQ3ZhbGppU2lMYmxTWWRLb29nZkNyOXpUM0JFVGs5X09xZ2I1N2Z1UzUxa3JtR1UwOExVR1dTcXFLN1hkSzd5N05uTUFfUEdzTVRiTHFadXhIeng5T1VXYzZXbHQ5NnJCZzJUNVVxcEJzNjJPVmfSAWZBVV95cUxNNFZmdHNEeW1KMVdMWTZ1czA2dUM2Z0NMMGZCZEVtU1V5bWZabWRvVHNrQVQwMnhrbXdxYnludkZYWU13Y0V3MFZ5U3lvd0hnQ1Q2ME5yM1VVLUhELUdLRmhmWjdiVXc?oc=5",
-        "summary": "세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] 동아일보 세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] - 동아일보",
-        "published": "Thu, 03 Dec 2026 15:30:00 GMT",
-        "published_kst": "2026-12-04T00:30:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[한경에세이] 낯선 땅에서 창업 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHRFQ4bUk5YlpOeFVQcF9rN3pjc1RicXhtdG1hTDZvVXdvRW9YWmVoZWNGWktDejhXR2gxSjBDZkNyVlJBWVpDMEthaE96NEtHQzVvRzlvRE5Qdw?oc=5",
-        "summary": "[한경에세이] 낯선 땅에서 창업 한국경제 [한경에세이] 낯선 땅에서 창업 - 한국경제",
-        "published": "Thu, 03 Dec 2026 15:11:00 GMT",
-        "published_kst": "2026-12-04T00:11:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "수출 1조 달러 돌파·성장률 3.9% 반등… 대한민국 경제 '세계 4대 수출 강국·5040 클럽' 도약 - www.sisaworld.kr",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83WHFRdFF0N1VhYXFWN3hfQUNXc3IxZThGcnZmZnJfaXRaWVl2S0hjSUFEUUtWUHNIeHlKMWFweGRRMUdxbzVGNEZmMW92MEpjN0tUU0RueUN1bG92enhKZnhfbktkSWVSYmc?oc=5",
-        "summary": "수출 1조 달러 돌파·성장률 3.9% 반등… 대한민국 경제 '세계 4대 수출 강국·5040 클럽' 도약 www.sisaworld.kr 수출 1조 달러 돌파·성장률 3.9% 반등… 대한민국 경제 '세계 4대 수출 강국·5040 클럽' 도약 - www.sisaworld.kr",
-        "published": "Thu, 03 Dec 2026 15:07:19 GMT",
-        "published_kst": "2026-12-04T00:07:19+09:00",
+        "title": "증권사 3분기 순익 2조…전분기비 60% 급감 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RTW14VTdWQlNLZGRZS0dldU1HVVNsVXpaSGtxQUgyY0o0Z2p1Rm51SlBFeGpZRDhYb3dNdmtrWHZ5d3ZBN1lDV095bWRZaXoxQTgwcFFQZEE5UQ?oc=5",
+        "summary": "증권사 3분기 순익 2조…전분기비 60% 급감 한국경제 증권사 3분기 순익 2조…전분기비 60% 급감 - 한국경제",
+        "published": "Thu, 03 Dec 2026 21:00:01 GMT",
+        "published_kst": "2026-12-04T06:00:01+09:00",
         "domain": "google.com",
         "key_figures": [
-          "3.9%",
-          "5040"
+          "60%"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "유가 급등은 예고편? 유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상 - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbUlkOGwwODFuY1NRa0l2Skt1YUJwUndlY0lmbU5ZQjdqQ0g5S3FXblRIR1lPLVIyeTdOaWFPUWhjWDFsMDlZbktyem1keTNrV095YlF4OFlGbzYwNlQ2anhqQ3VMSmU5SjRKN0tDem9UdUNQSnF6TkJIY1RZb1VBQw?oc=5",
+        "summary": "유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상 조선일보 유가 급등은 예고편?",
+        "published": "Thu, 03 Dec 2026 20:37:52 GMT",
+        "published_kst": "2026-12-04T05:37:52+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "미 국무부 “비민감 무기기술, 한국 수출규제 완화”…다음달 시행 거론 - KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQUZfSHlTbDdzczhfWHNYaVRlSHBUdzYyUUZLYmNOZG1IZFAzcGVyVC1wZnkwZXRBY0sxbWhfcXp0bk9VQUZTNHJWbERVTEFoRzZ1U1ZiMHcyY1U?oc=5",
+        "summary": "미 국무부 “비민감 무기기술, 한국 수출규제 완화”…다음달 시행 거론 KBS 뉴스 미 국무부 “비민감 무기기술, 한국 수출규제 완화”…다음달 시행 거론 - KBS 뉴스",
+        "published": "Thu, 03 Dec 2026 19:25:00 GMT",
+        "published_kst": "2026-12-04T04:25:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": []
+    "world": [
+      {
+        "title": "NextGen 2026: NextGen brings supply chain transformation into focus - Supply Chain Management Review",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkE0SXRfRGtkZEhfNzlHVEx1eDVNU2xUb0tTdVU0UEJqbDE4S2Q2cTZIMGxrRmNwZnJHeU9qblk4U0hUa1l4dkpsY1dRVnlvMmVhV2t2OW9uOTJZN2hqTlRSeWlaOGo5M0dGLUVSaFVJekZTY21VWlo0SjZLLV8tNFBZVjluLU5ZZU5yYkxxSDByOE1rSGhSb0wxbw?oc=5",
+        "summary": "NextGen 2026: NextGen brings supply chain transformation into focus Supply Chain Management Review NextGen 2026: NextGen brings supply chain transformation into focus - Supply Chain Management Review",
+        "published": "Thu, 03 Dec 2026 19:51:37 GMT",
+        "published_kst": "2026-12-04T04:51:37+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Don’t pave the cow paths - Supply Chain Management Review",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxanE5TkRwNHIxdVBmV192RXZyLU1Ud2JWcUU0R0loeW84U2xGNHBDbEUwUG10WlV2aEMtc18zRnNWb2dYTXVZc2tJUmQzazFqd3F0MXg4dTQwXzJ6MWdmU3VB?oc=5",
+        "summary": "Don’t pave the cow paths Supply Chain Management Review Don’t pave the cow paths - Supply Chain Management Review",
+        "published": "Thu, 03 Dec 2026 19:41:32 GMT",
+        "published_kst": "2026-12-04T04:41:32+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Canada trade war drives change in cranberry supply chain - SupplySide Supplement Journal",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0FkRTlHNk0zekgtSURrY3FIYVhTYUw4enZqaE9aWUQzdVR6S0x6c3R0SzMwa1RXNU9DLWV2X0d6UjY4VDJMS3h2X0FqTk9tbWExdkpCUFlVRlJlQ3dNdUpwZzVMLVY1LVBEVE5jRk8tMElfbjIzMmYtQXpJbkxGdTZ2Nldxa0NfeVIwSkRsOF8yUW5nZVJmU1hhSUVJLUM4X1c3OUtpeXdVcDkwODkwamhqb3k2ZlVUR1drSDhadEliQm1u?oc=5",
+        "summary": "Canada trade war drives change in cranberry supply chain SupplySide Supplement Journal Canada trade war drives change in cranberry supply chain - SupplySide Supplement Journal",
+        "published": "Thu, 03 Dec 2026 19:36:07 GMT",
+        "published_kst": "2026-12-04T04:36:07+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ]
   },
-  "wrap_summary": "White House won’t say whether Trump will sign the new Epstein bill ABC17NEWS White House won’t say whether Trump will sign the new Epstein bill - ABC17NEWS / 세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] 동아일보 세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] - 동아일보",
+  "wrap_summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone. Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels / 증권사 3분기 순익 2조…전분기비 60% 급감 한국경제 증권사 3분기 순익 2조…전분기비 60% 급감 - 한국경제 / NextGen 2026: NextGen brings supply chain transformation into focus Supply Chain Management Review NextGen 2026: NextGen brings supply chain transformation into focus - Supply Chain Management Review",
   "invest_summary": ""
 }
