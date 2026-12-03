@@ -1,73 +1,71 @@
 {
-  "date": "2026-12-03",
-  "generated_at_utc": "2026-12-03T12:24:01Z",
-  "cutoff_kst": "2026-12-03T21:24:00+09:00",
+  "date": "2026-12-04",
+  "generated_at_utc": "2026-12-03T15:39:20Z",
+  "cutoff_kst": "2026-12-04T00:39:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Bitcoin plunges 13% as quantum security worries grow",
-        "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-        "summary": "Cryptocurrencies are built on cryptography. Bitcoin plunges 13% as quantum security worries grow",
-        "published": "Thu, 03 Dec 2026 12:17:50 GMT",
-        "published_kst": "2026-12-03T21:17:50+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "13%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-        "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-        "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support. Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-        "published": "Thu, 03 Dec 2026 12:13:24 GMT",
-        "published_kst": "2026-12-03T21:13:24+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
-        "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
-        "summary": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move. Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
-        "published": "Thu, 03 Dec 2026 12:09:32 GMT",
-        "published_kst": "2026-12-03T21:09:32+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead - Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdlk0eUJTZExUQkpKQVhpNkhJdVAzR3pjRmNlekcwcVU3dkVQX2dmeHpNM2Z2Y0JnbnBMMmNjc041d0h6bmJNS3NqMGRJcWNTQ1Rzci03ZktuWjIxZ2RqVDNadHZaWFpzVFVCSUItd24tdi1vRnRJS1RmZGU1Nkk1OWd3azRpYWdZVzAtd0lheEt3R3BCNE9fdnhPXy1kbUhJcVlIcWdhMVFRVTA1V0YwZ2dVQndUZER3amRURF9xMEFFRV90VndGNFZudVhhZw?oc=5",
-        "summary": "jobs data ahead Investing.com Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead - Investing.com",
-        "published": "Thu, 03 Dec 2026 11:48:03 GMT",
-        "published_kst": "2026-12-03T20:48:03+09:00",
+        "title": "White House won’t say whether Trump will sign the new Epstein bill - ABC17NEWS",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdVU0WW5VRHk4Vm10eEp5a2hkb1lTQkxkYXl4OVg0Ml9PSkwtczk3UGVNVDNQNngwR1pOYXAwaWJXNEJjSTFWZWgwSnZaaTg1ZkVlTEp4NWtRRTJvaktKVHkyU1Q3YmJXUkc3ZE1QMnJKUDQ1TXh6Ry1lY1BqLXM5dkRWZ0JjZWZaX0R4VmJNX09LYXZlOEx0elBGZmxBLU1KU3NLX3dLQzhHYXhGZHNfc2tYZjdxZEhVZDNuTERpcHJ5TnRzY3QyMWZ1TVp3UHlpWER4WGI0TS1TQQ?oc=5",
+        "summary": "White House won’t say whether Trump will sign the new Epstein bill ABC17NEWS White House won’t say whether Trump will sign the new Epstein bill - ABC17NEWS",
+        "published": "Thu, 03 Dec 2026 15:33:19 GMT",
+        "published_kst": "2026-12-04T00:33:19+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmhQTFk3Mlp2WDd1TVdwOVphaHRTYldsQW1lcFZjazJudm40djZaa1Q5ZkREXzR2dXFNbmtwdW1mM1NHZFdOLWVOYk56LXppaU5mZ3d6WlVzWjhMUi1nczUxQkxZYVNNRTZBOWpLMTQzMV80emFCNUlKRzBoQ2Q4VWtkVnRRWUVlNDEtSEFKZDAtdVpkbElDZmVvZEFQcURIQlFYVHZwTlNWS3BoemxmYUNIMlA?oc=5",
-        "summary": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure Bloomberg.com Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure - Bloomberg.com",
-        "published": "Thu, 03 Dec 2026 11:01:50 GMT",
-        "published_kst": "2026-12-03T20:01:50+09:00",
+        "title": "Foreign Worker Fast-Track Processing Changes Clear White House - Bloomberg Law News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY19XdXFzcllZQzRqaHZKWFlEbl92aWZwQUU4dGlQQ1IxdC11ZFhwQ2RYekRrMGt4NlNqOHA4UlBwLXBuUVdCb2tUdVpmdVNEWGsyZzEwOW5nejdGOUpfQWxmRTJTZDNqaFFHZnJHM1JCMl83RzZYUGdVX1BqX01tbGR1VGlON085S2xBbDk2MUdJU2xrOFNhRU5yRElVTGx0OHIwRTFkck5jbmJDMFRmMw?oc=5",
+        "summary": "Foreign Worker Fast-Track Processing Changes Clear White House Bloomberg Law News Foreign Worker Fast-Track Processing Changes Clear White House - Bloomberg Law News",
+        "published": "Thu, 03 Dec 2026 15:14:00 GMT",
+        "published_kst": "2026-12-04T00:14:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Commentary: Melania's hologram tree blacks out, exposing another White House illusion - Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2FiUTR1bmQxVWd0aW0taFMta0RJNy1yX2xhc3pkeFhabWpqNDlkZkhnTWVoSmhSTGg0T293dF9CNkRSMW5Halo3WlJyZ3VTZzNUT3VUazRlaTFQVy1UMGpabXVmNHpYYnZ3Y21fUXRVWVc4OFdScG1TcXlDZ3g1MU1GMjNJNm5KcElkRV85Z2VqSmh4Q0tHNzR0VDFNSnJTc2Z4OXRaQ3FUbWpVaWNnVk5YeTdoc2Q0UWNmWkZtQ3NmdVVyNUhj?oc=5",
-        "summary": "Commentary: Melania's hologram tree blacks out, exposing another White House illusion Los Angeles Times Commentary: Melania's hologram tree blacks out, exposing another White House illusion - Los Angeles Times",
-        "published": "Thu, 03 Dec 2026 11:00:00 GMT",
-        "published_kst": "2026-12-03T20:00:00+09:00",
+        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+        "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+        "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries. 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+        "published": "Thu, 03 Dec 2026 15:00:11 GMT",
+        "published_kst": "2026-12-04T00:00:11+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House rips Democratic governors opting out of scholarship tax credit program - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUowRE9RcmVfUTdZZ3lXQ2l2ZmRqOG0tWmtRWTBBb1RtelNIZVlPdGlzWEduQU5ZVlRFU2I1dEtkaEZYVEdmQkktc3RjQTl0OWR4NFdwU3ZtVTluVmw1UEtMRllwUmRGT0JMcVBoNklUajVPU2R6Vnk5Yl9XLUF3VzN0YjRpRnRaVVFUdnVDSzVhcURwenA1Vi1Ba3gySE9NcDBjUll0MTd6ZXpQRTRtMW5DV3Z5TXF5TEEtRzJUQjctcWsycV9FdXotU1ZEUmc?oc=5",
+        "summary": "White House rips Democratic governors opting out of scholarship tax credit program The Hill White House rips Democratic governors opting out of scholarship tax credit program - The Hill",
+        "published": "Thu, 03 Dec 2026 14:59:00 GMT",
+        "published_kst": "2026-12-03T23:59:00+09:00",
         "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Warren Buffett mourned as far more than a great investor",
+        "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+        "summary": "The world is sharing its love and admiration for Warren Buffett, who died \"peacefully\" yesterday at the age of 96. Warren Buffett mourned as far more than a great investor",
+        "published": "Thu, 03 Dec 2026 14:58:49 GMT",
+        "published_kst": "2026-12-03T23:58:49+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "AI and quantum computing raise encryption risks: What you need to know",
+        "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+        "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. AI and quantum computing raise encryption risks: What you need to know",
+        "published": "Thu, 03 Dec 2026 14:45:31 GMT",
+        "published_kst": "2026-12-03T23:45:31+09:00",
+        "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,80 +73,44 @@
     ],
     "kr": [
       {
-        "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBZUNGUFN4N3R3SkJicE8xTVpfQ3VJc3gtMTRhSHIwOW1aNmhDcVJENjNUbWlhTlFZQ3dVaHRPSnhabFJEZjJIaVZWMnNGYU1Ec3RhTWxOQW1tZw?oc=5",
-        "summary": "금융위원회 신임 사무처장에 전요섭 금융정책국장 한국경제 금융위원회 신임 사무처장에 전요섭 금융정책국장 - 한국경제",
-        "published": "Thu, 03 Dec 2026 12:08:59 GMT",
-        "published_kst": "2026-12-03T21:08:59+09:00",
+        "title": "세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] - 동아일보",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sQ3ZhbGppU2lMYmxTWWRLb29nZkNyOXpUM0JFVGs5X09xZ2I1N2Z1UzUxa3JtR1UwOExVR1dTcXFLN1hkSzd5N05uTUFfUEdzTVRiTHFadXhIeng5T1VXYzZXbHQ5NnJCZzJUNVVxcEJzNjJPVmfSAWZBVV95cUxNNFZmdHNEeW1KMVdMWTZ1czA2dUM2Z0NMMGZCZEVtU1V5bWZabWRvVHNrQVQwMnhrbXdxYnludkZYWU13Y0V3MFZ5U3lvd0hnQ1Q2ME5yM1VVLUhELUdLRmhmWjdiVXc?oc=5",
+        "summary": "세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] 동아일보 세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] - 동아일보",
+        "published": "Thu, 03 Dec 2026 15:30:00 GMT",
+        "published_kst": "2026-12-04T00:30:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XeFQycEhzYThYNTNvbmwwR0FSdktMeC1FVWVzQ2ZEWW1tREZjSUR3TzBZWTJHUmV2MnFXbVpFVmp4MHhRYUVSb3JDZFVMUXhOU0RacEdwelRKZw?oc=5",
-        "summary": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\" 한국경제 [속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\" - 한국경제",
-        "published": "Thu, 03 Dec 2026 11:11:55 GMT",
-        "published_kst": "2026-12-03T20:11:55+09:00",
+        "title": "[한경에세이] 낯선 땅에서 창업 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHRFQ4bUk5YlpOeFVQcF9rN3pjc1RicXhtdG1hTDZvVXdvRW9YWmVoZWNGWktDejhXR2gxSjBDZkNyVlJBWVpDMEthaE96NEtHQzVvRzlvRE5Qdw?oc=5",
+        "summary": "[한경에세이] 낯선 땅에서 창업 한국경제 [한경에세이] 낯선 땅에서 창업 - 한국경제",
+        "published": "Thu, 03 Dec 2026 15:11:00 GMT",
+        "published_kst": "2026-12-04T00:11:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "경북도·영천시, 국회 포럼서 한국마사회 본사 영천 이전 촉구 - 경상매일신문",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DWWNPRnNhU0V3YVJsMm5OZ0hqeG85S19lYlBVTUhFaHNWNWhTTFBkeTRQQU5sODVicWNsRVhHdm1XcUFzV1JMbDNVTmNmV0ppTkJZblVUbnNkNW0zSmxR?oc=5",
-        "summary": "경북도·영천시, 국회 포럼서 한국마사회 본사 영천 이전 촉구 경상매일신문 경북도·영천시, 국회 포럼서 한국마사회 본사 영천 이전 촉구 - 경상매일신문",
-        "published": "Thu, 03 Dec 2026 11:11:09 GMT",
-        "published_kst": "2026-12-03T20:11:09+09:00",
+        "title": "수출 1조 달러 돌파·성장률 3.9% 반등… 대한민국 경제 '세계 4대 수출 강국·5040 클럽' 도약 - www.sisaworld.kr",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83WHFRdFF0N1VhYXFWN3hfQUNXc3IxZThGcnZmZnJfaXRaWVl2S0hjSUFEUUtWUHNIeHlKMWFweGRRMUdxbzVGNEZmMW92MEpjN0tUU0RueUN1bG92enhKZnhfbktkSWVSYmc?oc=5",
+        "summary": "수출 1조 달러 돌파·성장률 3.9% 반등… 대한민국 경제 '세계 4대 수출 강국·5040 클럽' 도약 www.sisaworld.kr 수출 1조 달러 돌파·성장률 3.9% 반등… 대한민국 경제 '세계 4대 수출 강국·5040 클럽' 도약 - www.sisaworld.kr",
+        "published": "Thu, 03 Dec 2026 15:07:19 GMT",
+        "published_kst": "2026-12-04T00:07:19+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "3.9%",
+          "5040"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": [
-      {
-        "title": "Augment Grows Supply Chain AI Capacity With $100m Funding - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnNpZmJua3YzWTNVaUl1ZTBaR1VkbUxHcjlpZi1hbUFUX2t6aldfTWFGcXFTZ1lNZVJFR3lDSU5HRUwxZkk2bllRdWJIZW9FclJzRzN1aXdZTmpiU3dWeDJrMXNMQ29DS3pxdFN2VzVnc1dEZ0FXQjJuc3lyc25VWG1VbmgtcmlqVHAtT0lPeUw1cmw3VEZIdHlfdGVHajBIUXZqeXh5eUVlckZxNTFVZGh3SUQ4UQ?oc=5",
-        "summary": "Augment Grows Supply Chain AI Capacity With $100m Funding Supply Chain Digital Augment Grows Supply Chain AI Capacity With $100m Funding - Supply Chain Digital",
-        "published": "Thu, 03 Dec 2026 11:22:50 GMT",
-        "published_kst": "2026-12-03T20:22:50+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "$100"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Global aviation supply chain crisis expected to cost $104B by 2030 - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV09aMVVsWVpfQzNOT1Jib05vbTNZTEFtLW5jTWRKVWk4eGd1dF9NMjdjT1lhY3VqbklUeDU3dE1Fa05jdW03b3Q4VF9TQ21iU3JlZ2poMjVtNE1pdEEzSmlGY1FuZU0tRkV2SEwzeXFSU2M3Wm1UOVRFOF8tbVJLUG96Nzc4NHVLbG1CWDE2d0x0MEp4LUl1TFVlQWJDMmxIN1I1OQ?oc=5",
-        "summary": "Global aviation supply chain crisis expected to cost $104B by 2030 Anadolu Ajansı Global aviation supply chain crisis expected to cost $104B by 2030 - Anadolu Ajansı",
-        "published": "Thu, 03 Dec 2026 10:32:32 GMT",
-        "published_kst": "2026-12-03T19:32:32+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "$104",
-          "2030"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Supply chain partnerships key to sustainability for BMW Group - Automotive Logistics",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUmZ0cUVwV0pWZUF4RE5oNmxqaFNmVWVtS2F6TTVIWGU2WXFrZnpYbzZOeFNJWFZ2U1NZQVREdTFybktMVHR0Tzg2UGZUQkRoX1dKa3NTSDdCTHlhLVBxdXhBVkk5bUZnX2tabnZ2cGRGOVozWV9RZkp0d3V2eFJFS19RZF91QmxqelpMcjduSzJmQ1ZGWjI0N2JIbGZUbXMxX1M5cXlmTmNIX0I4b0VpWS1Ickt5X2Q1bTU4ZGNhVmJ4TF90LXdlaG54SHRaNm0xbUsya1NHbHNOVGlMQTdJ?oc=5",
-        "summary": "Supply chain partnerships key to sustainability for BMW Group Automotive Logistics Supply chain partnerships key to sustainability for BMW Group - Automotive Logistics",
-        "published": "Thu, 03 Dec 2026 10:20:03 GMT",
-        "published_kst": "2026-12-03T19:20:03+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ]
+    "world": []
   },
-  "wrap_summary": "Cryptocurrencies are built on cryptography. Bitcoin plunges 13% as quantum security worries grow / 금융위원회 신임 사무처장에 전요섭 금융정책국장 한국경제 금융위원회 신임 사무처장에 전요섭 금융정책국장 - 한국경제 / Augment Grows Supply Chain AI Capacity With $100m Funding Supply Chain Digital Augment Grows Supply Chain AI Capacity With $100m Funding - Supply Chain Digital",
+  "wrap_summary": "White House won’t say whether Trump will sign the new Epstein bill ABC17NEWS White House won’t say whether Trump will sign the new Epstein bill - ABC17NEWS / 세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] 동아일보 세계 4번째 수출 1조 달러 달성 뒷받침한 한국해운[기고/전준수] - 동아일보",
   "invest_summary": ""
 }
