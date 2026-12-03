@@ -1,76 +1,73 @@
 {
   "date": "2026-12-03",
-  "generated_at_utc": "2026-12-03T05:41:03Z",
-  "cutoff_kst": "2026-12-03T14:41:00+09:00",
+  "generated_at_utc": "2026-12-03T12:24:01Z",
+  "cutoff_kst": "2026-12-03T21:24:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQnFIeTZ3SnJmUWV6ZXVIbFppVi02V2JxaDJGbkJJTl9rZEI1RDdiMVlPN3lYS2hFMzRNRG1hRFNib0ZpVUJSTDNqbjRmdTUyZ1RtN2RYNXZRajIxdjN3SFhmdkY3SWxxS1A5OGh2azhvUS1hY043eGdRWW40NlI5WTlKYVFrckRKOHpCa3RjbDNHRzNTSUF6cmR2OFJvSFkzTTNFNGFNZ3duaGNhZ0FqYjJ0MmdHRmQwdTY0VWt3eGpsVnc4cFg1M1N3?oc=5",
-        "summary": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows Bloomberg.com Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com",
-        "published": "Thu, 03 Dec 2026 04:47:00 GMT",
-        "published_kst": "2026-12-03T13:47:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms - investingLive",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc0l2a1FQX1BFU3R6Q3lncnlPY2d6dDJRaWJ6NWtpS3ltVnVIeHVyOG9CSHpOSE8wNEswYldFR1c2a09MZ2dsbTZPekc5NUhuNVV1Z1NHM2t4eGV1WVdEeGpaS0RjWERMSXpWdzdlZjBEWDhwMG0zV2xUaEtNLTM3LWVQajFSMlp2eVA0TTEtXzdSOXJmZUhpcmRGbG0xS0xLTFRvenpUVlBwSXdMaFlOYQ?oc=5",
-        "summary": "Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms investingLive Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms - investingLive",
-        "published": "Thu, 03 Dec 2026 04:30:14 GMT",
-        "published_kst": "2026-12-03T13:30:14+09:00",
-        "domain": "google.com",
+        "title": "Bitcoin plunges 13% as quantum security worries grow",
+        "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+        "summary": "Cryptocurrencies are built on cryptography. Bitcoin plunges 13% as quantum security worries grow",
+        "published": "Thu, 03 Dec 2026 12:17:50 GMT",
+        "published_kst": "2026-12-03T21:17:50+09:00",
+        "domain": "cnbc.com",
         "key_figures": [
-          "$3"
+          "13%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-        "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang. 'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-        "published": "Thu, 03 Dec 2026 03:51:36 GMT",
-        "published_kst": "2026-12-03T12:51:36+09:00",
+        "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+        "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+        "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support. Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+        "published": "Thu, 03 Dec 2026 12:13:24 GMT",
+        "published_kst": "2026-12-03T21:13:24+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US dollar gains as GDP growth and inflation rise, rate cut odds decrease - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblFtZ093R3o0emMxbGkzU0Z5ME9NWXlwOU1kREZtZl9neTBjQTY5MGQ1S05oanNlblhtXzZrMjRwUnBDci13bXZsLUt1QXVmMUFOY0lKTEVqbkRocmFhU1ZrN3dscldFQUxDd3NaSW9HUWNfcUdDNjVZaE15NkRnZjV5MFZXUG1leWxZanllbm4xUEUxODhVTzhhSVJGbHF5?oc=5",
-        "summary": "US dollar gains as GDP growth and inflation rise, rate cut odds decrease Crypto Briefing US dollar gains as GDP growth and inflation rise, rate cut odds decrease - Crypto Briefing",
-        "published": "Thu, 03 Dec 2026 03:33:57 GMT",
-        "published_kst": "2026-12-03T12:33:57+09:00",
+        "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+        "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+        "summary": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move. Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+        "published": "Thu, 03 Dec 2026 12:09:32 GMT",
+        "published_kst": "2026-12-03T21:09:32+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead - Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdlk0eUJTZExUQkpKQVhpNkhJdVAzR3pjRmNlekcwcVU3dkVQX2dmeHpNM2Z2Y0JnbnBMMmNjc041d0h6bmJNS3NqMGRJcWNTQ1Rzci03ZktuWjIxZ2RqVDNadHZaWFpzVFVCSUItd24tdi1vRnRJS1RmZGU1Nkk1OWd3azRpYWdZVzAtd0lheEt3R3BCNE9fdnhPXy1kbUhJcVlIcWdhMVFRVTA1V0YwZ2dVQndUZER3amRURF9xMEFFRV90VndGNFZudVhhZw?oc=5",
+        "summary": "jobs data ahead Investing.com Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead - Investing.com",
+        "published": "Thu, 03 Dec 2026 11:48:03 GMT",
+        "published_kst": "2026-12-03T20:48:03+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-        "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-        "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands. Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-        "published": "Thu, 03 Dec 2026 02:44:30 GMT",
-        "published_kst": "2026-12-03T11:44:30+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2032",
-          "64%"
-        ],
+        "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmhQTFk3Mlp2WDd1TVdwOVphaHRTYldsQW1lcFZjazJudm40djZaa1Q5ZkREXzR2dXFNbmtwdW1mM1NHZFdOLWVOYk56LXppaU5mZ3d6WlVzWjhMUi1nczUxQkxZYVNNRTZBOWpLMTQzMV80emFCNUlKRzBoQ2Q4VWtkVnRRWUVlNDEtSEFKZDAtdVpkbElDZmVvZEFQcURIQlFYVHZwTlNWS3BoemxmYUNIMlA?oc=5",
+        "summary": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure Bloomberg.com Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure - Bloomberg.com",
+        "published": "Thu, 03 Dec 2026 11:01:50 GMT",
+        "published_kst": "2026-12-03T20:01:50+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-        "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-        "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise. lawmakers set to vote on shutting Chinese automakers out of American market",
-        "published": "Thu, 03 Dec 2026 02:09:52 GMT",
-        "published_kst": "2026-12-03T11:09:52+09:00",
-        "domain": "cnbc.com",
+        "title": "Commentary: Melania's hologram tree blacks out, exposing another White House illusion - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2FiUTR1bmQxVWd0aW0taFMta0RJNy1yX2xhc3pkeFhabWpqNDlkZkhnTWVoSmhSTGg0T293dF9CNkRSMW5Halo3WlJyZ3VTZzNUT3VUazRlaTFQVy1UMGpabXVmNHpYYnZ3Y21fUXRVWVc4OFdScG1TcXlDZ3g1MU1GMjNJNm5KcElkRV85Z2VqSmh4Q0tHNzR0VDFNSnJTc2Z4OXRaQ3FUbWpVaWNnVk5YeTdoc2Q0UWNmWkZtQ3NmdVVyNUhj?oc=5",
+        "summary": "Commentary: Melania's hologram tree blacks out, exposing another White House illusion Los Angeles Times Commentary: Melania's hologram tree blacks out, exposing another White House illusion - Los Angeles Times",
+        "published": "Thu, 03 Dec 2026 11:00:00 GMT",
+        "published_kst": "2026-12-03T20:00:00+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -78,45 +75,80 @@
     ],
     "kr": [
       {
-        "title": "기업가치 제고 계획 공시 809사…시총 비중 82.5% - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jelp2aVpjZFZ6TDUyVVl0LXJDdjNDdUJ0UTRwU0xTNDRGQjVFQm9RTzZiTWlzcWtXWWdXU0psSUhvSF9BdkI0cmRXMjJKUTh3TTNMMWZlU1J1UQ?oc=5",
-        "summary": "기업가치 제고 계획 공시 809사…시총 비중 82.5% 한국경제 기업가치 제고 계획 공시 809사…시총 비중 82.5% - 한국경제",
-        "published": "Thu, 03 Dec 2026 05:38:11 GMT",
-        "published_kst": "2026-12-03T14:38:11+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "82.5%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxamhGTTRjcHBqSE0yOGk2MDNNVVhpWktBLXY5Yl9iYXZLMy03V0l3YUxuYWw0Vm9WdlRCTTg4Y1NhYkpZSm1RSm9XZktWaVdJZlRmNGJkM2JtUQ?oc=5",
-        "summary": "한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램 한국경제 한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램 - 한국경제",
-        "published": "Thu, 03 Dec 2026 05:23:15 GMT",
-        "published_kst": "2026-12-03T14:23:15+09:00",
+        "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBZUNGUFN4N3R3SkJicE8xTVpfQ3VJc3gtMTRhSHIwOW1aNmhDcVJENjNUbWlhTlFZQ3dVaHRPSnhabFJEZjJIaVZWMnNGYU1Ec3RhTWxOQW1tZw?oc=5",
+        "summary": "금융위원회 신임 사무처장에 전요섭 금융정책국장 한국경제 금융위원회 신임 사무처장에 전요섭 금융정책국장 - 한국경제",
+        "published": "Thu, 03 Dec 2026 12:08:59 GMT",
+        "published_kst": "2026-12-03T21:08:59+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FMFNJNGlnb0tsOW9XNWM1R3g1TUdtZUNGcVlMQ1Y5dWU0SUtvUVBQOC1MSlFiRXFUSzBmV2s3dWhoTWVOeWE5NEVqV0RlR25tX2F3RTlhVHpRUQ?oc=5",
-        "summary": "[오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등 한국경제 [오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등 - 한국경제",
-        "published": "Thu, 03 Dec 2026 05:15:19 GMT",
-        "published_kst": "2026-12-03T14:15:19+09:00",
+        "title": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XeFQycEhzYThYNTNvbmwwR0FSdktMeC1FVWVzQ2ZEWW1tREZjSUR3TzBZWTJHUmV2MnFXbVpFVmp4MHhRYUVSb3JDZFVMUXhOU0RacEdwelRKZw?oc=5",
+        "summary": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\" 한국경제 [속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\" - 한국경제",
+        "published": "Thu, 03 Dec 2026 11:11:55 GMT",
+        "published_kst": "2026-12-03T20:11:55+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "5500"
-        ],
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "경북도·영천시, 국회 포럼서 한국마사회 본사 영천 이전 촉구 - 경상매일신문",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DWWNPRnNhU0V3YVJsMm5OZ0hqeG85S19lYlBVTUhFaHNWNWhTTFBkeTRQQU5sODVicWNsRVhHdm1XcUFzV1JMbDNVTmNmV0ppTkJZblVUbnNkNW0zSmxR?oc=5",
+        "summary": "경북도·영천시, 국회 포럼서 한국마사회 본사 영천 이전 촉구 경상매일신문 경북도·영천시, 국회 포럼서 한국마사회 본사 영천 이전 촉구 - 경상매일신문",
+        "published": "Thu, 03 Dec 2026 11:11:09 GMT",
+        "published_kst": "2026-12-03T20:11:09+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": []
+    "world": [
+      {
+        "title": "Augment Grows Supply Chain AI Capacity With $100m Funding - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnNpZmJua3YzWTNVaUl1ZTBaR1VkbUxHcjlpZi1hbUFUX2t6aldfTWFGcXFTZ1lNZVJFR3lDSU5HRUwxZkk2bllRdWJIZW9FclJzRzN1aXdZTmpiU3dWeDJrMXNMQ29DS3pxdFN2VzVnc1dEZ0FXQjJuc3lyc25VWG1VbmgtcmlqVHAtT0lPeUw1cmw3VEZIdHlfdGVHajBIUXZqeXh5eUVlckZxNTFVZGh3SUQ4UQ?oc=5",
+        "summary": "Augment Grows Supply Chain AI Capacity With $100m Funding Supply Chain Digital Augment Grows Supply Chain AI Capacity With $100m Funding - Supply Chain Digital",
+        "published": "Thu, 03 Dec 2026 11:22:50 GMT",
+        "published_kst": "2026-12-03T20:22:50+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "$100"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Global aviation supply chain crisis expected to cost $104B by 2030 - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV09aMVVsWVpfQzNOT1Jib05vbTNZTEFtLW5jTWRKVWk4eGd1dF9NMjdjT1lhY3VqbklUeDU3dE1Fa05jdW03b3Q4VF9TQ21iU3JlZ2poMjVtNE1pdEEzSmlGY1FuZU0tRkV2SEwzeXFSU2M3Wm1UOVRFOF8tbVJLUG96Nzc4NHVLbG1CWDE2d0x0MEp4LUl1TFVlQWJDMmxIN1I1OQ?oc=5",
+        "summary": "Global aviation supply chain crisis expected to cost $104B by 2030 Anadolu Ajansı Global aviation supply chain crisis expected to cost $104B by 2030 - Anadolu Ajansı",
+        "published": "Thu, 03 Dec 2026 10:32:32 GMT",
+        "published_kst": "2026-12-03T19:32:32+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "$104",
+          "2030"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Supply chain partnerships key to sustainability for BMW Group - Automotive Logistics",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUmZ0cUVwV0pWZUF4RE5oNmxqaFNmVWVtS2F6TTVIWGU2WXFrZnpYbzZOeFNJWFZ2U1NZQVREdTFybktMVHR0Tzg2UGZUQkRoX1dKa3NTSDdCTHlhLVBxdXhBVkk5bUZnX2tabnZ2cGRGOVozWV9RZkp0d3V2eFJFS19RZF91QmxqelpMcjduSzJmQ1ZGWjI0N2JIbGZUbXMxX1M5cXlmTmNIX0I4b0VpWS1Ickt5X2Q1bTU4ZGNhVmJ4TF90LXdlaG54SHRaNm0xbUsya1NHbHNOVGlMQTdJ?oc=5",
+        "summary": "Supply chain partnerships key to sustainability for BMW Group Automotive Logistics Supply chain partnerships key to sustainability for BMW Group - Automotive Logistics",
+        "published": "Thu, 03 Dec 2026 10:20:03 GMT",
+        "published_kst": "2026-12-03T19:20:03+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ]
   },
-  "wrap_summary": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows Bloomberg.com Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com / 기업가치 제고 계획 공시 809사…시총 비중 82.5% 한국경제 기업가치 제고 계획 공시 809사…시총 비중 82.5% - 한국경제",
+  "wrap_summary": "Cryptocurrencies are built on cryptography. Bitcoin plunges 13% as quantum security worries grow / 금융위원회 신임 사무처장에 전요섭 금융정책국장 한국경제 금융위원회 신임 사무처장에 전요섭 금융정책국장 - 한국경제 / Augment Grows Supply Chain AI Capacity With $100m Funding Supply Chain Digital Augment Grows Supply Chain AI Capacity With $100m Funding - Supply Chain Digital",
   "invest_summary": ""
 }
