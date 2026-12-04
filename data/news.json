@@ -1,72 +1,77 @@
 {
   "date": "2026-12-04",
-  "generated_at_utc": "2026-12-04T02:37:25Z",
-  "cutoff_kst": "2026-12-04T11:37:00+09:00",
+  "generated_at_utc": "2026-12-04T06:24:39Z",
+  "cutoff_kst": "2026-12-04T15:24:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-        "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC. Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-        "published": "Fri, 04 Dec 2026 02:13:48 GMT",
-        "published_kst": "2026-12-04T11:13:48+09:00",
+        "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+        "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+        "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years. A piracy ring nabbed nearly $13 million in crypto from streaming ads.",
+        "published": "Fri, 04 Dec 2026 06:19:31 GMT",
+        "published_kst": "2026-12-04T15:19:31+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "$4.6"
+          "$13"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-        "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-        "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. Jensen Huang testimony shows national security commitment, Nvidia says",
-        "published": "Fri, 04 Dec 2026 01:57:58 GMT",
-        "published_kst": "2026-12-04T10:57:58+09:00",
+        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027. India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "published": "Fri, 04 Dec 2026 06:03:37 GMT",
+        "published_kst": "2026-12-04T15:03:37+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
+        "key_figures": [
+          "6.09%",
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Hong Kong Stocks Open Lower Ahead of US Jobs Report - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXZNam5fMm5jSjJVRkVFc1N6bEd2clUtemFFMTV6Y1Rvb3JSVEt3VzI5Z2g2QjdJTGFTUzRXcWpoNGtlbHZZTDRjSnJUWExlYVRWMmNJeFJ5OUFwWVFzenZjX1V6V0VBM2s2c2lvZS1PSkxxSUNhWjN1VjY3dmZjWWxKdXg0UWJnSUxULVRDaEE2VUd6ZEpqYktodEExcTNrSjdSRERYYw?oc=5",
-        "summary": "Hong Kong Stocks Open Lower Ahead of US Jobs Report marketscreener.com Hong Kong Stocks Open Lower Ahead of US Jobs Report - marketscreener.com",
-        "published": "Fri, 04 Dec 2026 01:56:13 GMT",
-        "published_kst": "2026-12-04T10:56:13+09:00",
+        "title": "Global Salon: AI Reshapes Jobs, Growth and US Economy - Global Finance Magazine",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUJ0WWJma29PS3JLUjhIeEJpbkUtLUZ1WEZ1aTg3SEdVQktFMVg3Z1htZ3kzejZfRTFUdjNVb1g5enRoT3Rqb0QtV2NidDhRTnZMSENZMlpOSXhpMGw4Z0VGTjRaVzI3TFdaa3I5NGhFaW5nTHZGMEpxa3JJQXBoZkNaVlhnYmlCWWM1UV9hUVFwckVCVDVfaUF5OGQyc2Vsc3B5bTN3?oc=5",
+        "summary": "Global Salon: AI Reshapes Jobs, Growth and US Economy Global Finance Magazine Global Salon: AI Reshapes Jobs, Growth and US Economy - Global Finance Magazine",
+        "published": "Fri, 04 Dec 2026 06:00:00 GMT",
+        "published_kst": "2026-12-04T15:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-        "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said. Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-        "published": "Fri, 04 Dec 2026 01:49:17 GMT",
-        "published_kst": "2026-12-04T10:49:17+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again - The White House (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUTZDVk1TWlhrU09ERWZmS2ZOelVpd2ZvNEt5QjBTU0lHM0RnTHJHaU1acXQwMWdyR3dRNllsMGl2Q1RKOTF1RjM3WTBQLUJudy1KT29wQ213TXFTTU1NVWJINDJHb3V2bDQ5OWhiSjUybW81Z2tKM3JSbnp0b25PTFBndVVUWHVWWlNkcFZpRXBTb2E3Wnk0cnlQanY3SU1QZ0RLZVhtblFBZ0hwZ0RZOW51dzEyeFdncDFLVF9RTFNTV2Z2V1VaU054VjVzZ3h5eVJVQkNxVjJMdFB0?oc=5",
-        "summary": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again The White House (.gov) President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again - The White House (.gov)",
-        "published": "Fri, 04 Dec 2026 01:39:15 GMT",
-        "published_kst": "2026-12-04T10:39:15+09:00",
+        "title": "US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work - The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2NLNUpjTVRVWHY1enJGWkRnRDh5dENmWWtPTm5yUDFkVmhwMTVzelJ3eFRYYy0zUEFZaERMT1dJN001YWdJTFplR3ZhZGdubFRDRXlwTUVfb2xOeDlfWFZPQlZ0bDJ5emdUVGdHbTNpenhkZGtoN2dwa3RGVUtXaE1IR0NkLTlkQW5TOHZ0VlFOOGxnRE9sUGJ4dzVWUVRaQ1N3eGU2Qm5xNHZrVloyaThjYjhidm9EUUp3X3JfRTZINjM3VXlUWVRfS05LcWpPOGNJNVR0MmdTLVRU?oc=5",
+        "summary": "US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work The Straits Times US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work - The Straits Times",
+        "published": "Fri, 04 Dec 2026 05:55:00 GMT",
+        "published_kst": "2026-12-04T14:55:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House confirms Sec. Lutnick will testify about Nvidia - KKTV",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEV5RUJJMk44aFROQzltZTA1dXNZYjQ4ZTVmQ2JRXzlIZFZ1el9ScV9VazFLdlpPNEJaZmJPRjNjekstU0hFRTNEZmhnYXRPelZTS3Q2UU1GUnRUckd2cWpDYzRFYUJXYlNhLW5pdzZhSUwxdlpkQUk1Vi0zSWcyT3VnTzRjazY2QzFITlA2ZVJKeWU2RWpPY2U2Wjdfcmc2S1cyNHVEcWR0YmZTcFE?oc=5",
-        "summary": "Lutnick will testify about Nvidia KKTV White House confirms Sec. White House confirms Sec.",
-        "published": "Fri, 04 Dec 2026 01:38:30 GMT",
-        "published_kst": "2026-12-04T10:38:30+09:00",
+        "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+        "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+        "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions. Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+        "published": "Fri, 04 Dec 2026 05:50:43 GMT",
+        "published_kst": "2026-12-04T14:50:43+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$200"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "European Shares Seen Tad Higher At Open Ahead Of US Jobs Data - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk1fRi1PMnhPMjR0N0FVNG1fRnRnWl9sVF9Vc2dIMEJlS0NQQjlGUTUyV0RCMW1GN3hRelBuakR3ZndVTjFPeHh6YUFaemliMk9EZ01TXzhGZ2c0ejhTelZqdm42bXpKT1NoWkVFNkV5ZFUtbVFUOVlkMVZEWmgwV0lfaHc0blgyanRSdkdvUUo?oc=5",
+        "summary": "European Shares Seen Tad Higher At Open Ahead Of US Jobs Data Nasdaq European Shares Seen Tad Higher At Open Ahead Of US Jobs Data - Nasdaq",
+        "published": "Fri, 04 Dec 2026 05:35:00 GMT",
+        "published_kst": "2026-12-04T14:35:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -75,38 +80,36 @@
     ],
     "kr": [
       {
-        "title": "초고수들, 삼전닉스 급등하는데…가장 많이 사들였다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETVVmb1VENjNZU3hFelNqMkRuTlRuRmlnNUV6WkM5VTluNS1ETkVuUzBkZXZ5MG1iVkRnQTdDQXBrTGFXM0lISU91bzFDSEhaS254RzJabnJaZw?oc=5",
-        "summary": "초고수들, 삼전닉스 급등하는데…가장 많이 사들였다 한국경제 초고수들, 삼전닉스 급등하는데…가장 많이 사들였다 - 한국경제",
-        "published": "Fri, 04 Dec 2026 01:58:01 GMT",
-        "published_kst": "2026-12-04T10:58:01+09:00",
+        "title": "한경협·KEY, 유럽 정치·통상환경 변화 대응 세미나 개최 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ISjlJSnF4RkFDZlpGclJZOVZKYWhXSzNZVm9BM3NWYVBiT1ZHTVJZa0VkWFlZSmNENUlia2FRMXY5aVBBWVJzR1VPY3ltZ0pobFZkYUJDWjNxdw?oc=5",
+        "summary": "한경협·KEY, 유럽 정치·통상환경 변화 대응 세미나 개최 한국경제 한경협·KEY, 유럽 정치·통상환경 변화 대응 세미나 개최 - 한국경제",
+        "published": "Fri, 04 Dec 2026 06:07:47 GMT",
+        "published_kst": "2026-12-04T15:07:47+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "\"한국, 미국·중국보다 AI 규제 안해…안전 고민하는 컨트롤타워 세워야\" - 프레시안",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb3QyQVNUMnZ4U1FHcFVTejVWR3ZyX0Y3T1RJZDJmekthN2oyNW05UWdNOXE3ek9jdFV6eVpnQlphdlUwc1pmV3NtWTNxd2RSSThKcnZaTHlGNWZRcEIzMEJtc3lNb0lvdDYw?oc=5",
-        "summary": "\"한국, 미국·중국보다 AI 규제 안해…안전 고민하는 컨트롤타워 세워야\" 프레시안 \"한국, 미국·중국보다 AI 규제 안해…안전 고민하는 컨트롤타워 세워야\" - 프레시안",
-        "published": "Fri, 04 Dec 2026 01:57:25 GMT",
-        "published_kst": "2026-12-04T10:57:25+09:00",
+        "title": "자본시장 대전환위 “공매도·증안펀드 논의 대상 아냐” - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00TVlGdXlkZi1yc19WcXhDZ0tWcVVNdWN5UmEyOEJOX1ZfaEdqajRFQWtIQzRTOHZkeGxEaWNOR1Q1TGY2eE1RazRCaEFtNjlCN1NHZk9ZUU5fdw?oc=5",
+        "summary": "자본시장 대전환위 “공매도·증안펀드 논의 대상 아냐” 한국경제 자본시장 대전환위 “공매도·증안펀드 논의 대상 아냐” - 한국경제",
+        "published": "Fri, 04 Dec 2026 06:06:14 GMT",
+        "published_kst": "2026-12-04T15:06:14+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스 한민족센터",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5QTJnR3hrX0w3d1hDYXBmUVhaVWVzVlBtbUlFYnN2WWlqZjBtVkxMaFhUQllDUzR3TGtsWkpjSUp5enJGX0J2VHNBb3Z5ZVdTVHktZThYS0Q1ZmNYMGZKQWgwWDRQb2pQY2JSRmhNNGExQ0Zw?oc=5",
-        "summary": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] 연합뉴스 한민족센터 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스 한민족센터",
-        "published": "Fri, 04 Dec 2026 01:54:55 GMT",
-        "published_kst": "2026-12-04T10:54:55+09:00",
+        "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xSVkxdGY1a2syWUxZZFpMUDE0QkJ2Q2E0dGxOZ196RVEtWFItMndUbDc5NEJFS1JDeU9XVkJZQ2Z2YkphXzFMMjAxcUNFVUp1b2t2Vzk3M3d3QQ?oc=5",
+        "summary": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 한국경제 [속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 - 한국경제",
+        "published": "Fri, 04 Dec 2026 05:46:25 GMT",
+        "published_kst": "2026-12-04T14:46:25+09:00",
         "domain": "google.com",
         "key_figures": [
-          "10%",
-          "8%",
-          "6%"
+          "4%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -114,22 +117,22 @@
     ],
     "world": [
       {
-        "title": "Jensen Huang defends Nvidia’s chip exports in contentious hearing - Northeastern Global News",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92UWlreVUzdGRQRTZnVkVOMWN2aVUweEN6U2FfRVFic2x6bUprTEtieVREVHpUaU94TUpyRHRmWmU4SlY4dnlvRk1EeWJSYXluN2hTbjcxSFFXTGtjU2w3SUZzcGpuWEFabjRxYUM1cWpoVVBuOXA4YVJxOA?oc=5",
-        "summary": "Jensen Huang defends Nvidia’s chip exports in contentious hearing Northeastern Global News Jensen Huang defends Nvidia’s chip exports in contentious hearing - Northeastern Global News",
-        "published": "Thu, 03 Dec 2026 22:18:31 GMT",
-        "published_kst": "2026-12-04T07:18:31+09:00",
+        "title": "Railway supply industry news round-up - Railway Gazette International",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzBXZTlPeDh0aWJVWWR0WXRSMTd0a3V4d0FiMWdGRmRzcmRVT3h6aW9icjBWVHJERFZzb0pHU0tlZGRQaTQwVkl1UmxROHVDQUs2bHBMTTJpYzRKNjFTa1JXbWVvbVJWYUZscXBmVXpLZWJFdGltTnFaeVJrdGRRUVB5c0RWdzFxaFJQLW95V0I0NXVZU3NZ?oc=5",
+        "summary": "Railway supply industry news round-up Railway Gazette International Railway supply industry news round-up - Railway Gazette International",
+        "published": "Fri, 04 Dec 2026 04:03:57 GMT",
+        "published_kst": "2026-12-04T13:03:57+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Kering to Boost Product Investment, Focus on Quality and Supply Chain - Global Banking & Finance Review",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTRiNzFlejMtM182UFF6RWt2dGtNMXpBQk5McUZuNGI3VS1ISW5RS0ZUUWpZbV90TzRQbGpoUFBNQkJ1MThiS3hqZC1LX3J3T2thNFhjczI1eXQ5Y0lQUjN5Vmc1MkdZbE1zYmZUajZ4MjB6YXk4dHZscWxiT2JGcnBxRDJ1SkZNcUdrT1B1d3BSVV93ZlBJaQ?oc=5",
-        "summary": "Kering to Boost Product Investment, Focus on Quality and Supply Chain Global Banking & Finance Review Kering to Boost Product Investment, Focus on Quality and Supply Chain - Global Banking & Finance Review",
-        "published": "Thu, 03 Dec 2026 21:54:20 GMT",
-        "published_kst": "2026-12-04T06:54:20+09:00",
+        "title": "Jensen Huang defends Nvidia’s chip exports in contentious hearing - Northeastern Global News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92UWlreVUzdGRQRTZnVkVOMWN2aVUweEN6U2FfRVFic2x6bUprTEtieVREVHpUaU94TUpyRHRmWmU4SlY4dnlvRk1EeWJSYXluN2hTbjcxSFFXTGtjU2w3SUZzcGpuWEFabjRxYUM1cWpoVVBuOXA4YVJxOA?oc=5",
+        "summary": "Jensen Huang defends Nvidia’s chip exports in contentious hearing Northeastern Global News Jensen Huang defends Nvidia’s chip exports in contentious hearing - Northeastern Global News",
+        "published": "Thu, 03 Dec 2026 22:18:31 GMT",
+        "published_kst": "2026-12-04T07:18:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -150,6 +153,6 @@
       }
     ]
   },
-  "wrap_summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC. Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan / 초고수들, 삼전닉스 급등하는데…가장 많이 사들였다 한국경제 초고수들, 삼전닉스 급등하는데…가장 많이 사들였다 - 한국경제 / Jensen Huang defends Nvidia’s chip exports in contentious hearing Northeastern Global News Jensen Huang defends Nvidia’s chip exports in contentious hearing - Northeastern Global News",
+  "wrap_summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years. A piracy ring nabbed nearly $13 million in crypto from streaming ads. / 한경협·KEY, 유럽 정치·통상환경 변화 대응 세미나 개최 한국경제 한경협·KEY, 유럽 정치·통상환경 변화 대응 세미나 개최 - 한국경제 / Railway supply industry news round-up Railway Gazette International Railway supply industry news round-up - Railway Gazette International",
   "invest_summary": ""
 }
