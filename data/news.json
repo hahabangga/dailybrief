@@ -1,39 +1,15 @@
 {
   "date": "2026-12-05",
-  "generated_at_utc": "2026-12-05T09:54:54Z",
-  "cutoff_kst": "2026-12-05T18:54:00+09:00",
+  "generated_at_utc": "2026-12-05T14:45:26Z",
+  "cutoff_kst": "2026-12-05T23:45:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdWJiRnVScC1fZkZpeU1UT1NiY016RTR4czJiWmtoVFF3dlZhcXdYWHpRZXJnUlhaSWNDNjhUNGdCWjNyMGsybjBJWnFVS3k4U0VvMHdKRkxvWnVwOFJzeVc3dDI4SmNHM2tnektqR0N1U2dOMHlTVC1zWk5yVVJUSnN3bXl6TEdqTUpMY3ZjTkQ4ZHMyLXdPZDdhdkNvZk9Mc1AzT3dKWm1TRzNhZC1LbHRuZkNyVUxwcmNGRm5xTVRuNzJpOXRCd1Nwa1N2UEpNWG5INUNpcTF2ZHZzUExxNXh0WFpqU3lDUUxzME1YclpoTjRVeS1SRg?oc=5",
-        "summary": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary Haaretz Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
-        "published": "Sat, 05 Dec 2026 08:08:00 GMT",
-        "published_kst": "2026-12-05T17:08:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US Economy Unexpectedly Shed 6,000 Jobs in November But Unemployment Rate Falls to 4.0% - ASHARQ AL-AWSAT English",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGtMa004eDl4UHRqT2Z4blE0OXBiYlE1UXRPYXl3MXlkMXZEX0pSc1FsOUhMQ0lOQUJlenVDXzdfMV9KWk5yZGthY2RTZnJGMVp3TFNValNuX1o5Z1MtTHM4Wk5jT1ZPT3Bnd013dkpqSmNxMEtfcmtCRk9qWW0tUzJmYmg1bDlVZDFEMmJxTmszdzd5Ri1xdGotRjRCXzhKcDIxSnUxSWlCemtXUUdwekdpbGtlcjVacWc?oc=5",
-        "summary": "US Economy Unexpectedly Shed 6,000 Jobs in November But Unemployment Rate Falls to 4.0% ASHARQ AL-AWSAT English US Economy Unexpectedly Shed 6,000 Jobs in November But Unemployment Rate Falls to 4.0% - ASHARQ AL-AWSAT English",
-        "published": "Sat, 05 Dec 2026 07:25:45 GMT",
-        "published_kst": "2026-12-05T16:25:45+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "4.0%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhVQzBWeElGblotUTdZYmc4RC0tWHhZck4wY3U1dGNEZzJwUGpHcU1uNE1HY0lRZ2xMX3FDUEZ5dnlPRmhYVi02TW1lOFl2VzJZWVJJTUprdDMyNnFEV1RYODZSLUkzY09UbnI2QWU2aXRreEhncTNIbDVCeEljR0hla0lTQVRTbjA2LVU3WUprTnVsQmIwc25KYUNoQ3RscmFud2lndFExTUZu0gGyAUFVX3lxTE4zenBZd3VHQmwxSzhOUFVUQkg0dGZ6aHZlb25DTTdrekhHSTFIQWt0S2otOVFQX3Bwb3R6RzNHUDVLRWc4WlBzUGNzZmp6SWowUnJhUm5JSHowQ2MxbUxzTTZpX29IZE9sYzdIZlRVTFJhOTZzbUJTRmNBbVNYbHZuRDRMQkx1NmF5czlVdDFjWjNfNUdPajRRYzU0RTUzYUtXUUloSnMzLUstbW9zRmJLR3c?oc=5",
-        "summary": "Trump names UN envoy Mike Waltz as White House press secretary Al Jazeera Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera",
-        "published": "Sat, 05 Dec 2026 07:10:08 GMT",
-        "published_kst": "2026-12-05T16:10:08+09:00",
+        "title": "Video: Trump Appoints Michael Waltz as White House Press Secretary - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTE5XMGxBUndCOGxLM0N6RDNVWS1MaWFVWlFZcTNNRzEza1JFUC1ZYXpJNWtrcGlNRFNNWHBWNm9WN1lHWnlxRGNBYTZVQUc1T2xsYXpjbmF0NzJObkJ1a183V21Hd3ZCNWZkNDhKZTJqVUJCMU45TGtBYTNKQW9KNFd5UXIwRkNIdXRKcy03ZXNENWdBVWFUTmtJbnl4a3c?oc=5",
+        "summary": "Video: Trump Appoints Michael Waltz as White House Press Secretary The New York Times Video: Trump Appoints Michael Waltz as White House Press Secretary - The New York Times",
+        "published": "Sat, 05 Dec 2026 14:14:45 GMT",
+        "published_kst": "2026-12-05T23:14:45+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -43,31 +19,55 @@
         "title": "Trump names Michael Waltz as White House press secretary",
         "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
         "summary": "Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary. Trump names Michael Waltz as White House press secretary",
-        "published": "Sat, 05 Dec 2026 06:23:33 GMT",
-        "published_kst": "2026-12-05T15:23:33+09:00",
+        "published": "Sat, 05 Dec 2026 14:05:32 GMT",
+        "published_kst": "2026-12-05T23:05:32+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-        "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-        "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture. China has the world’s highest carbon emissions.",
-        "published": "Sat, 05 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-05T15:00:01+09:00",
+        "title": "AI notetakers are spreading at work. The legal risks are growing",
+        "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+        "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. AI notetakers are spreading at work.",
+        "published": "Sat, 05 Dec 2026 14:00:01 GMT",
+        "published_kst": "2026-12-05T23:00:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-        "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
-        "summary": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants. 'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-        "published": "Sat, 05 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-05T15:00:01+09:00",
+        "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. Trump just signed a law to speed up energy projects.",
+        "published": "Sat, 05 Dec 2026 13:54:33 GMT",
+        "published_kst": "2026-12-05T22:54:33+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US Economy Unexpectedly Shed 6,000 Jobs in November But Unemployment Rate Falls to 4.0% - ASHARQ AL-AWSAT English",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGtMa004eDl4UHRqT2Z4blE0OXBiYlE1UXRPYXl3MXlkMXZEX0pSc1FsOUhMQ0lOQUJlenVDXzdfMV9KWk5yZGthY2RTZnJGMVp3TFNValNuX1o5Z1MtTHM4Wk5jT1ZPT3Bnd013dkpqSmNxMEtfcmtCRk9qWW0tUzJmYmg1bDlVZDFEMmJxTmszdzd5Ri1xdGotRjRCXzhKcDIxSnUxSWlCemtXUUdwekdpbGtlcjVacWc?oc=5",
+        "summary": "US Economy Unexpectedly Shed 6,000 Jobs in November But Unemployment Rate Falls to 4.0% ASHARQ AL-AWSAT English US Economy Unexpectedly Shed 6,000 Jobs in November But Unemployment Rate Falls to 4.0% - ASHARQ AL-AWSAT English",
+        "published": "Sat, 05 Dec 2026 13:14:56 GMT",
+        "published_kst": "2026-12-05T22:14:56+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "4.0%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump Names Michael Waltz as Next White House Press Secretary - Time Magazine",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pNeGYtYVhyaDNaWXItakk5WURhMlhjZGdTVUhDRkQwTkl0enJHTC1QVnBnejJreFExbTg5MFNhRzdNN2NycW5kWW56S3Y4amFoSlZpb3J2OVF1TGYxUjQ3aTJKc1B4ZVR5MTRvSVJNRWVRNUVWVjVQa2kwZWdrSlRIQ25uTVlhMG5wcVN0MUVJMC1LQ3ZITkJwS1N0bGc?oc=5",
+        "summary": "Trump Names Michael Waltz as Next White House Press Secretary Time Magazine Trump Names Michael Waltz as Next White House Press Secretary - Time Magazine",
+        "published": "Sat, 05 Dec 2026 13:00:54 GMT",
+        "published_kst": "2026-12-05T22:00:54+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,38 +75,33 @@
     ],
     "kr": [
       {
-        "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Ump5RHpaRGtCdkFjV2dfd1JhVzM4dENreWd3ampvUFZfM3EzaWhBcTNVTXlDYWkySjNjZjhxemg2VEZoSDR4VFdvVHNxUUFsQ2pacEt1cjFvUQ?oc=5",
-        "summary": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자 한국경제 11번가 개인정보 7485명분 유출…피해자 대부분 판매자 - 한국경제",
-        "published": "Sat, 05 Dec 2026 09:15:54 GMT",
-        "published_kst": "2026-12-05T18:15:54+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "7485"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향 - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtMlFrZVNHXzl4WExJSHBEN3AtOUVvWFY2ZlVnd3ctR3pZbGtUbF9ROTJ0bklBQVhTaUphME1RT3ZFdTJSX3J5TDY3V3JtTXVaZ2Y2TnJVczhONExYRTllYkx2MkI1Y01lazBFU3VSaEJXUQ?oc=5",
-        "summary": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향 한겨레 OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향 - 한겨레",
-        "published": "Sat, 05 Dec 2026 07:07:00 GMT",
-        "published_kst": "2026-12-05T16:07:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "3.8%",
-          "3.1%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
         "title": "소규모 개방경제의 경이 ‘수출 1조달러’ - 한겨레",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yaHFlVlhzWk9SRTJmV2M2YUx1Y2ltcTdYY2xFUFFzMUp1Nkx3Qmc5OGxoWWxWUFpMb25TR1dCc3R5dG9qUmE3cDBGTUhtY3F6aV95a3hMcTlhS1JtVmsxa2VTU3lPSGlOX3MydDhMcGZFZw?oc=5",
         "summary": "소규모 개방경제의 경이 ‘수출 1조달러’ 한겨레 소규모 개방경제의 경이 ‘수출 1조달러’ - 한겨레",
-        "published": "Sat, 05 Dec 2026 07:03:00 GMT",
-        "published_kst": "2026-12-05T16:03:00+09:00",
+        "published": "Sat, 05 Dec 2026 13:07:00 GMT",
+        "published_kst": "2026-12-05T22:07:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "지붕 날아가고 빗길 사고…겨울 폭우·강풍에 피해 속출 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nYkw2amhtYlVaclZJeWZjSF9xZ0FVak5oTHAtMGN6QmdYUTNnQVdHWGRYd1hjd1J1SFc1WW5MSEJBejZhY0tSWXdFV3AyQWRzSEFiODlfemVpUQ?oc=5",
+        "summary": "지붕 날아가고 빗길 사고…겨울 폭우·강풍에 피해 속출 한국경제 지붕 날아가고 빗길 사고…겨울 폭우·강풍에 피해 속출 - 한국경제",
+        "published": "Sat, 05 Dec 2026 12:52:43 GMT",
+        "published_kst": "2026-12-05T21:52:43+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "中 옌청서 한중 경제무역협력 교류회, 기업인 400여 명 참석 - 뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nNFNTRGZXX0djSzYtTkpBNEJBa3N0SS03X1NtelM3YjdsOHU5V3FtRmRxeEQzNUFmbzJxZDVwSG1UdFVoNGpRdUZRZUlwUUlqVUYtZ0JWVUo0c2J4?oc=5",
+        "summary": "中 옌청서 한중 경제무역협력 교류회, 기업인 400여 명 참석 뉴스핌 中 옌청서 한중 경제무역협력 교류회, 기업인 400여 명 참석 - 뉴스핌",
+        "published": "Sat, 05 Dec 2026 12:28:00 GMT",
+        "published_kst": "2026-12-05T21:28:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -114,6 +109,28 @@
       }
     ],
     "world": [
+      {
+        "title": "WiseTech tests the waters, private equity plans exits ahead - Axios",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzF5eDYwdFpCdE5hWG9PR3RVRGc3Q1AzeEtqUTZIME1mdzBFeXo3Z0JGZmpFT1V1Qm5rS3lDZ3djN1lpZHRWYVluSThBRkdRbGduRUZDWmVDOFo0WlBhMlVDWXY3Rm41c3FpNUdZcEJDNWtEbExLQUVqVnc5a0lZRWpzejRoWDhXaEt4NFhKeU41M0tsTUJiM3NkVVNMNG9LUy05UG0zUVI?oc=5",
+        "summary": "WiseTech tests the waters, private equity plans exits ahead Axios WiseTech tests the waters, private equity plans exits ahead - Axios",
+        "published": "Sat, 05 Dec 2026 13:05:20 GMT",
+        "published_kst": "2026-12-05T22:05:20+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Javier Huerta Appointed Chief Supply Chain Officer at The Wella Company - hrtoday.in",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2g5NDR1T3dnY0RmY2s0UkgtS01QSm9ZSEYycWQ0VzBRMGxQRUkxbkxBLVkwVWxfVU1XcE00akpFVk8tZ0hBMjBmbWVqVHNGZHR0RjdMb3o2Y1NjRzB4TlBsMk00SlhmMTk2UTc3dDd2andzVFNCcnRqWXI0alpOckZOQ3pXRWxyLU1rOXBCVDNBMVBxQ2c?oc=5",
+        "summary": "Javier Huerta Appointed Chief Supply Chain Officer at The Wella Company hrtoday.in Javier Huerta Appointed Chief Supply Chain Officer at The Wella Company - hrtoday.in",
+        "published": "Sat, 05 Dec 2026 10:57:24 GMT",
+        "published_kst": "2026-12-05T19:57:24+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "FedEx, P&G & Medtronic: Top 5 Supply Chain Stories - Supply Chain Digital",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNDVGbGdva3R0NVVuNTN2bXB1bVZlNDZyZS1Va2hMY2FXQzdCQ2o0a3lVa1hQODc4Q0JaYWIxSk53YmFFcldqQVVtOGQwaE9qUXNyd3NtbGZVSDlQRHowbmV3N2tkMExRVzVzdW9fNVRvc29PUUQ0bUVzOW1Rbk9CT0lyaXBLV2UyX1ZzUG9DMnd3dVZGRFNJOXdBUDFRQQ?oc=5",
@@ -124,31 +141,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "YSU team places third at ASCM Pittsburgh Supply Chain Case competition - Tribune Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmJfcW44SzVDSXdFWWlubHNBYXFtanRRUExzVkFBdTdObjZodmtfQjJGaUdGcHBxRUo4NTZrM2lpdVdQR3d4UDB5QXN6b2dyRWRfci1ibWFLM3V0MkxNTUJ5WG9lcVNHVVpRSHRlNXpoQVRGVnI4YmMyTWQ0RlF3TXN6S25RY0YtQVl1cGIzZkFHMXo5T3pQWnpMODN1WkswMnYwcVF6RmVnSHRkNGotQXhlTVFSMEtaX3Fv?oc=5",
-        "summary": "YSU team places third at ASCM Pittsburgh Supply Chain Case competition Tribune Chronicle YSU team places third at ASCM Pittsburgh Supply Chain Case competition - Tribune Chronicle",
-        "published": "Sat, 05 Dec 2026 08:26:15 GMT",
-        "published_kst": "2026-12-05T17:26:15+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "The New York Times. . Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Cecilia Kang, our reporter who covers technology and regulatory policy, explains why lawmakers questioned that defense. - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaEFvUUk3bm55b010M1hpbUxPMVVwUlRuR3pzRzVkUzhvMjQxY01HTndKRUV6anFsbU5jZEdiLWZOVUZ6c0x5eUZTWkRoVzB2WkczMXJOejhDalVLOVE4a053OEVVMUxMclJoOUtrUFBTRWlWRG9wc0cxeWVUcnItczFLUjlmRTNTRklKel9wU3pwVWtFOTJjZjFnZ2xGUWVZQW8xY0dEVWhkU3V4LXp4d1RFeWt6TjlrWWR6bGxpdERZUllGQnloS0dHT0tkS3hwMjFJYQ?oc=5",
-        "summary": "Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Facebook The New York Times.",
-        "published": "Fri, 04 Dec 2026 23:18:41 GMT",
-        "published_kst": "2026-12-05T08:18:41+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary Haaretz Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz / 11번가 개인정보 7485명분 유출…피해자 대부분 판매자 한국경제 11번가 개인정보 7485명분 유출…피해자 대부분 판매자 - 한국경제 / FedEx, P&G & Medtronic: Top 5 Supply Chain Stories Supply Chain Digital FedEx, P&G & Medtronic: Top 5 Supply Chain Stories - Supply Chain Digital",
+  "wrap_summary": "Video: Trump Appoints Michael Waltz as White House Press Secretary The New York Times Video: Trump Appoints Michael Waltz as White House Press Secretary - The New York Times / 소규모 개방경제의 경이 ‘수출 1조달러’ 한겨레 소규모 개방경제의 경이 ‘수출 1조달러’ - 한겨레 / WiseTech tests the waters, private equity plans exits ahead Axios WiseTech tests the waters, private equity plans exits ahead - Axios",
   "invest_summary": ""
 }
