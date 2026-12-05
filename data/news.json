@@ -1,15 +1,59 @@
 {
   "date": "2026-12-05",
-  "generated_at_utc": "2026-12-04T21:23:17Z",
-  "cutoff_kst": "2026-12-05T06:23:00+09:00",
+  "generated_at_utc": "2026-12-05T03:09:58Z",
+  "cutoff_kst": "2026-12-05T12:09:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-        "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-        "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November. 10-year Treasury yield slides after unexpected November decline in jobs",
-        "published": "Fri, 04 Dec 2026 21:11:46 GMT",
-        "published_kst": "2026-12-05T06:11:46+09:00",
+        "title": "White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance - Politico",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSzlfU19xODhkcDR3UUpmQkExeXFzLW4yLU5hX0tjVFhtTllEakp0aEktbkxCa0NtMGo2UEtLbzVGOXlsS0FjRjVCLTlXVV9XcU9TVUFQWnc4LXdjQlp4U2x1UnB0RkRubEJNMGdrV1ltSmxjaGNXUHRQYlR4andiLWllcnVEeXNieTZhSjlTem1kVXg0VERsT2hkNm5JYkVGUkw1WWFXS3RfcVFDTDhoUzdHcWlkMFVfYUZaRFZjSHFfX2tMMkE?oc=5",
+        "summary": "White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance Politico White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance - Politico",
+        "published": "Sat, 05 Dec 2026 02:11:00 GMT",
+        "published_kst": "2026-12-05T11:11:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlZmaVRCTUpoYVRPd1RGeHJkZFRCSjZoR1JRWmo0Q2dsQlNjMlBQUUE3WkJWYUswcVZvVHA4cjJ4N1lJWWNxSEFMblRJVUZfUlVLSDVEQU9ZekJ6Z1pZam8zcDJFQnZpNUJndTI3Sjk5ZWI3Q1N6MllrYnpNaHlnaVB6WTZlSUU3ZXFfUUlaVXpobnpveWI3aXB1Mm00ZHU5N0d2N0xDV0lYa1JpQU5tdTlNMWU?oc=5",
+        "summary": "Nvidia CEO Says Lutnick One of His Primary White House Contacts Bloomberg.com Nvidia CEO Says Lutnick One of His Primary White House Contacts - Bloomberg.com",
+        "published": "Sat, 05 Dec 2026 01:48:00 GMT",
+        "published_kst": "2026-12-05T10:48:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Read: Huang’s over 250-page testimony from his closed-door House hearing - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3kxWVFCVWlwX1oxSHB5TG4waVFMSTA2MFEzYXFUZEY1cWVqUFYxN01nQTdkT2toaTRvVXpRUVRjR1Ziek10UVFDdzBKQVJPdkxqVkpBbGFPZURaMVVkWG51OTROTTk5d3dUUWU5WGF3ZUFZNFJjQW1rSmlheWxNOVNLdVpBNkNTUklBSXIxSFNWQUliUVQ2RDZVOWk3cGJUbXdwbmw4eTFsX0VwQ25KX1hnMknSAboBQVVfeXFMTVNNMG8wLWhoWnVtYUYxQ18xME9VM280eUpNcUJwaHl2V3JVUmVyaFZDYVlLR3hMTlRzUXBIeU1GM2daeGZ2bTBvVWxuRWpJa3ozVXNQei1ybl9fbk5EUGlUU08za1huRDh6ZVEzS3VBazlKVjJaYzJlaW1xc1RmZkkwV2JIUEotS2xNOUg3MnY2X2tHZy0tVW1ncjh2Vy02MGk4NW5ZSmFKRFBwSXE5M0Vaajg3anhqcXB3?oc=5",
+        "summary": "Read: Huang’s over 250-page testimony from his closed-door House hearing The Hill Read: Huang’s over 250-page testimony from his closed-door House hearing - The Hill",
+        "published": "Sat, 05 Dec 2026 01:47:00 GMT",
+        "published_kst": "2026-12-05T10:47:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+        "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+        "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity. Vanguard developing target-date fund with private assets for 401(k) savers",
+        "published": "Fri, 04 Dec 2026 23:34:48 GMT",
+        "published_kst": "2026-12-05T08:34:48+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+        "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+        "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer. Jensen Huang to testify at closed-door House Intelligence hearing Dec.",
+        "published": "Fri, 04 Dec 2026 22:49:55 GMT",
+        "published_kst": "2026-12-05T07:49:55+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -18,95 +62,47 @@
       {
         "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
         "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-        "summary": "Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $365 billion TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech President Donald Trump and U.S.",
-        "published": "Fri, 04 Dec 2026 21:08:17 GMT",
-        "published_kst": "2026-12-05T06:08:17+09:00",
+        "summary": "Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech President Donald Trump and U.S.",
+        "published": "Fri, 04 Dec 2026 22:03:36 GMT",
+        "published_kst": "2026-12-05T07:03:36+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "$100",
-          "$365"
+          "$265"
         ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-        "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-        "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest. CFTC finalizes rules for reviewing prediction-market event contracts",
-        "published": "Fri, 04 Dec 2026 21:05:59 GMT",
-        "published_kst": "2026-12-05T06:05:59+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US jobs report shows cracks, but Fed still set to hike in December; market focus shifts to 2027 policy room - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYYzBuN3NYVG1POWJJdEU5NEdaRlNnaUgxNGpwbXAyYVBtY1AwZHFhbXhzbTE0QUhkTFM2Uzh2TTYxaHo5b09kZUZwNWFxWFdkLV9DR0p0Nnp5TW4wOEtxRTNUblltMWVRMkZISTF1azZSMU1vcmc?oc=5",
-        "summary": "US jobs report shows cracks, but Fed still set to hike in December; market focus shifts to 2027 policy room BigGo Finance US jobs report shows cracks, but Fed still set to hike in December; market focus shifts to 2027 policy room - BigGo Finance",
-        "published": "Fri, 04 Dec 2026 21:05:00 GMT",
-        "published_kst": "2026-12-05T06:05:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
-        "summary": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets Bloomberg.com Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com",
-        "published": "Fri, 04 Dec 2026 20:49:58 GMT",
-        "published_kst": "2026-12-05T05:49:58+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Copper price pares losses after US jobs data, set for weekly gain - Kitco",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWVuMGtFMm4tY21JN3N2SmFLbVpXYXhmSk5vMEY5S1o4c1JkdVBVNmJzTnB6RHZpRUN2eG9ZSW9JWUhRc1plZHhKeEFXaWZUVGlBN3ZmWHpXQ2FiSlpJLUdIUXhzOG40Vzd1OWljNmlnenNBdUhhY1Q4RXlnWWt3RWUtbjdRVkZ4RkE3bDB4ZVEwdXQxRGQ1S2tUenAtV0hOV1FEMVNJRXlLRE9YNFRUcA?oc=5",
-        "summary": "Copper price pares losses after US jobs data, set for weekly gain Kitco Copper price pares losses after US jobs data, set for weekly gain - Kitco",
-        "published": "Fri, 04 Dec 2026 20:43:05 GMT",
-        "published_kst": "2026-12-05T05:43:05+09:00",
-        "domain": "google.com",
-        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "[한국은 지금] 법원장회의 \"재판 이유 탄핵 반대\" 한 목소리…OECD, 반도체 호황에 한국 경제성장률 상향조정 - VOA 한국어 홈페이지",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Nb3JPV2Vsa19Na3lVTVotTnN3bXFOVHVqTlphV1dkNDhjazZGdW5JWENDbzVSc0kyenhXZG9nRWdRUW5Iai1aNUdnYlo5TnYy0gFTQVVfeXFMT3gzdUZTZ0UyNFpOZjc0QTJiMFFrdVV3MDIzVnl0TFZKVl81WGxFa2c1SmZ0TDJPTmdRZVE3aVltNXYzbzl1d0xCb21DUV9ucGFoenc?oc=5",
-        "summary": "[한국은 지금] 법원장회의 \"재판 이유 탄핵 반대\" 한 목소리…OECD, 반도체 호황에 한국 경제성장률 상향조정 VOA 한국어 홈페이지 [한국은 지금] 법원장회의 \"재판 이유 탄핵 반대\" 한 목소리…OECD, 반도체 호황에 한국 경제성장률 상향조정 - VOA 한국어 홈페이지",
-        "published": "Fri, 04 Dec 2026 21:06:58 GMT",
-        "published_kst": "2026-12-05T06:06:58+09:00",
+        "title": "No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVXl4eHJfdXZ3QlAtSndIdGxHM0pueVVCc1k2NmpaSm1ZRmhGTnJtNGxPV1ViN0xVbDBGTDRaSzN6eFRobGlOa0x2MGdFZ2VfOTgtOUw1WGZfLVU5U3p4M3ZOalltSElHSXUyd0MyWE9ES0VCMjF6cjF4U1V6ZS1CNXY1MTQxcEhNNlUtd3g4SzVFQ0NDUDBLVXZmT2lFV2pQRTJn?oc=5",
+        "summary": "No.1 경제·증권 채널 : @HKWOWTV 한국경제TV No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
+        "published": "Sat, 05 Dec 2026 03:03:13 GMT",
+        "published_kst": "2026-12-05T12:03:13+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "제니·수지도 푹 빠졌다…2030 꽂힌 '귀족 사우나' 정체 [프라이스&] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00OUJqWFpKOTFGUDY2UEN4ZFZTcHJVRHg4SnZmNU5SMUNJVWk1SnJ4YzBCYXM3a1p6ZXFuVmI5QjN4YlVob2dfSFpVWEJCZi02c1NhMnF4dUo4dw?oc=5",
-        "summary": "제니·수지도 푹 빠졌다…2030 꽂힌 '귀족 사우나' 정체 [프라이스&] 한국경제 제니·수지도 푹 빠졌다…2030 꽂힌 '귀족 사우나' 정체 [프라이스&] - 한국경제",
-        "published": "Fri, 04 Dec 2026 21:05:40 GMT",
-        "published_kst": "2026-12-05T06:05:40+09:00",
+        "title": "한국우편사업진흥원, 준법감시 최우수기관상 수상 - BBS 불교방송",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JUkM0LTlFWG9XUzUtdGJwaGFXTE5TcTFzajNCY01yZEJ6VHZfcnNyb1BJYlNEZlRtbXlZMFF6MG12OUNRcnA4TzZyT1RPYjg2UUdhYzR1b0JKZTVyeTdQT2NhcWNNVTlFQU93?oc=5",
+        "summary": "한국우편사업진흥원, 준법감시 최우수기관상 수상 BBS 불교방송 한국우편사업진흥원, 준법감시 최우수기관상 수상 - BBS 불교방송",
+        "published": "Sat, 05 Dec 2026 02:28:40 GMT",
+        "published_kst": "2026-12-05T11:28:40+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2030"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "출생 반등, 인구 전망 바꿀까…ADB는 韓성장률 손볼까 - 마켓인",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ieFFleVdwUjJ3ano5SEg0OWpRSW0tUVdEYTF4cXdYWW15X1BJeEQtaFk4VHYzLUdmT3VSZ1BvNnYzQjJ5RlVZN1h3ZHk5WjZqMmVxSGZBbjhCM1ZFNFkwRjdqM0NXdVp5MGZkT25zVkYzMUU?oc=5",
-        "summary": "출생 반등, 인구 전망 바꿀까…ADB는 韓성장률 손볼까 마켓인 출생 반등, 인구 전망 바꿀까…ADB는 韓성장률 손볼까 - 마켓인",
-        "published": "Fri, 04 Dec 2026 21:00:04 GMT",
-        "published_kst": "2026-12-05T06:00:04+09:00",
+        "title": "美 인프라 규제 완화…한국 전력·반도체 투자 분수령 - 스페셜경제",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00b0stTENNNW9vLWFlbnp2T3E4NVZGcmMzZnNMRl9jSFhZYy0tbUhlNHBjajlIcDIySlNVTWhrTTNIVENJVDRUSzlUUHdscGtJNUptbU9GODEzdFBrUWd0RVJzWUx3ZDZ6VFFBZQ?oc=5",
+        "summary": "美 인프라 규제 완화…한국 전력·반도체 투자 분수령 스페셜경제 美 인프라 규제 완화…한국 전력·반도체 투자 분수령 - 스페셜경제",
+        "published": "Sat, 05 Dec 2026 01:52:16 GMT",
+        "published_kst": "2026-12-05T10:52:16+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -114,6 +110,31 @@
       }
     ],
     "world": [
+      {
+        "title": "The New York Times. . Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Cecilia Kang, our reporter who covers technology and regulatory policy, explains why lawmakers questioned that defense. - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaEFvUUk3bm55b010M1hpbUxPMVVwUlRuR3pzRzVkUzhvMjQxY01HTndKRUV6anFsbU5jZEdiLWZOVUZ6c0x5eUZTWkRoVzB2WkczMXJOejhDalVLOVE4a053OEVVMUxMclJoOUtrUFBTRWlWRG9wc0cxeWVUcnItczFLUjlmRTNTRklKel9wU3pwVWtFOTJjZjFnZ2xGUWVZQW8xY0dEVWhkU3V4LXp4d1RFeWt6TjlrWWR6bGxpdERZUllGQnloS0dHT0tkS3hwMjFJYQ?oc=5",
+        "summary": "Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Facebook The New York Times.",
+        "published": "Fri, 04 Dec 2026 23:18:41 GMT",
+        "published_kst": "2026-12-05T08:18:41+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "High Carbon Ferrochrome Market Size to Reach USD 28.31 Billion by 2033, Growing at a 5% CAGR as Rising Stainless Steel Production Drives Global Demand – Verified Market Research - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ybWYwQS1nZzNGUnlCNnMzMVVnZnY2d0o4LU5UVHdqc0lBTFFsazBFXzNHRmxLSXh1YUZHcE1nbk1QckV5QkgyRmI3YTFYY19PVFRROHpxR0hfSGs5QmVFVlhn?oc=5",
+        "summary": "High Carbon Ferrochrome Market Size to Reach USD 28.31 Billion by 2033, Growing at a 5% CAGR as Rising Stainless Steel Production Drives Global Demand – Verified Market Research Supply Chain Digital High Carbon Ferrochrome Market Size to Reach USD 28.31 Billion by 2033, Growing at a 5% CAGR as Rising Stainless Steel Production Drives Global Demand – Verified Market Research - Supply Chain Digital",
+        "published": "Fri, 04 Dec 2026 22:24:00 GMT",
+        "published_kst": "2026-12-05T07:24:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2033",
+          "5%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Trump’s plan to revive U.S. manufacturing hits a supply-chain snag - Los Angeles Times",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN1RBT0l0MGtRdDVLaDBfRkZJT0l4OEZtRWVKd0otcEpYYWd0QUc4b2FDZFJFQm55NHJvd3RzOUtlaWFKWFdaTjNBS3ZNUnZxbG9xa0YwU0Z2UnFocHVmQWlENHZ3R184WHUwN3lTQVU4UW4wa1JwSXU4REprX3BFekhPVDgteF9QRjdsSFNDQWI0bk9pZmo2NUNKSTUxRk53Q0MzVGZ2WEZrdk45QVhGNmRn?oc=5",
@@ -124,35 +145,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Mars inks California solar deal to cut supply chain emissions - ESG Dive",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNalE0aG9pT3N4UDgyc19vYkliWHU5eGhUdWVZNVg0Qjk4dVUwZFQxSm5RZkU0RFlPNWRYZWlRWWlhTDgxUnBCQk1FV3Rydm14YThkN1E4cGlxc1JZVWVkOERVRThWNjRKUVhuYzdUbll3dk43WUhtN1VBQnFqZzF0Q3dhMURLeTRGeFBzaEZwdlZGbE5EYXRnOTRfYWRERGdoMXpYWE1wV0V3a0tXSHFyd2JfTUh2enFsMVIxX3k0VUU0ZTVzd1lLbkdR?oc=5",
-        "summary": "Mars inks California solar deal to cut supply chain emissions ESG Dive Mars inks California solar deal to cut supply chain emissions - ESG Dive",
-        "published": "Fri, 04 Dec 2026 18:02:28 GMT",
-        "published_kst": "2026-12-05T03:02:28+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Global Nursing Education Market Size, Competitive Landscape and Forecast to 2033 | AI and Hybrid Learning Drive 7.2% CAGR Toward $49 Billion - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yY2R2d0l1RGNSZzg0dlVWcmZXemJDdmlxNk95Y2Z5YzBkcnJnSTlCa3ctZXBRY29aX3pOVUtERTZpMTJ3eV9wVERRcnh4MDlCbDREMC1jbXFxVV9TdmRLV1V3?oc=5",
-        "summary": "Global Nursing Education Market Size, Competitive Landscape and Forecast to 2033 | AI and Hybrid Learning Drive 7.2% CAGR Toward $49 Billion Supply Chain Digital Global Nursing Education Market Size, Competitive Landscape and Forecast to 2033 | AI and Hybrid Learning Drive 7.2% CAGR Toward $49 Billion - Supply Chain Digital",
-        "published": "Fri, 04 Dec 2026 16:39:43 GMT",
-        "published_kst": "2026-12-05T01:39:43+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2033",
-          "7.2%",
-          "$49"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November. 10-year Treasury yield slides after unexpected November decline in jobs / [한국은 지금] 법원장회의 \"재판 이유 탄핵 반대\" 한 목소리…OECD, 반도체 호황에 한국 경제성장률 상향조정 VOA 한국어 홈페이지 [한국은 지금] 법원장회의 \"재판 이유 탄핵 반대\" 한 목소리…OECD, 반도체 호황에 한국 경제성장률 상향조정 - VOA 한국어 홈페이지 / manufacturing hits a supply-chain snag Los Angeles Times Trump’s plan to revive U.S. manufacturing hits a supply-chain snag - Los Angeles Times",
+  "wrap_summary": "White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance Politico White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance - Politico / No.1 경제·증권 채널 : @HKWOWTV 한국경제TV No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV / Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China, contradicting his earlier assurances. Facebook The New York Times.",
   "invest_summary": ""
 }
