@@ -1,9 +1,53 @@
 {
   "date": "2026-12-07",
-  "generated_at_utc": "2026-12-06T18:37:04Z",
-  "cutoff_kst": "2026-12-07T03:37:00+09:00",
+  "generated_at_utc": "2026-12-06T21:06:29Z",
+  "cutoff_kst": "2026-12-07T06:06:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+        "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+        "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors. Jensen Huang’s congressional testimony deepens the Nvidia quandary.",
+        "published": "Sun, 06 Dec 2026 20:36:32 GMT",
+        "published_kst": "2026-12-07T05:36:32+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+        "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+        "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said. No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+        "published": "Sun, 06 Dec 2026 20:23:06 GMT",
+        "published_kst": "2026-12-07T05:23:06+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Bracing for impact: Residents report flooding issues in White House - WSMV",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzJGUWh0Y1Bxb09Yc3pKZHRQclVvMXl0aDB1TnVDMmZIeVRhVmtEWjA2SFpZTURyM29ZdWZpQ1BCSmhZSnJMcXBWSFZMT29EUXh4VE41ZExFX2t2dmNxSlZjakJ6N1JwY3VnOUh3U3lSa1htZUpnLTRVT21OalIwbW9kQ1dqcWhlMGktVjRUUUtxRkhIdF8xYkNiQWFqZTA?oc=5",
+        "summary": "Bracing for impact: Residents report flooding issues in White House WSMV Bracing for impact: Residents report flooding issues in White House - WSMV",
+        "published": "Sun, 06 Dec 2026 19:45:00 GMT",
+        "published_kst": "2026-12-07T04:45:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House warns Venezuelan opposition leader Machado against interfering with oil deals: Report - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3VmNlhZQ3QxVHlrWW4teTh4TVI3SzlCb2RpTmNOWkkzZkF5SGRkaEJtRUx4Y3pVT24zSlgxOXF1NlVnZ054enJvaUVMSE4wWmVxUjhRWnpPUkNDQ2tfaTROeE90M3o4WFN3MEMzSVdCbEpRQ2Jjcy12U2x2MDlwbkNDLWt1cXlBOTJFTzM0cDg1WkVFbWVxOEM1VDdMUUQyTGl2cUU4d3hFbkFYcFd5SWdNTkRtYUxZVFNVSkFTTFo0NmRsUTMwVXJZQzJVaXZFbVhVdw?oc=5",
+        "summary": "White House warns Venezuelan opposition leader Machado against interfering with oil deals: Report Anadolu Ajansı White House warns Venezuelan opposition leader Machado against interfering with oil deals: Report - Anadolu Ajansı",
+        "published": "Sun, 06 Dec 2026 19:15:04 GMT",
+        "published_kst": "2026-12-07T04:15:04+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
         "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
@@ -27,55 +71,34 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
+      }
+    ],
+    "kr": [
       {
-        "title": "5 big things we're watching in the stock market in the week ahead",
-        "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-        "summary": "Eli Lilly and J&J hold investor days. Plus, the Fed's last rate decision of 2026.",
-        "published": "Sun, 06 Dec 2026 16:09:14 GMT",
-        "published_kst": "2026-12-07T01:09:14+09:00",
-        "domain": "cnbc.com",
+        "title": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 - 매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zUzFfbEIxODE0Sk15MkE3M3czQlFiT3A2X3o3NGRRZWlNbGZPR0RGUVhqd2FGeGVWOE12czUydURNMVRGOE5XOHY4eTNEaDBEV0E?oc=5",
+        "summary": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 매일경제 마켓 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 - 매일경제 마켓",
+        "published": "Sun, 06 Dec 2026 20:57:05 GMT",
+        "published_kst": "2026-12-07T05:57:05+09:00",
+        "domain": "google.com",
         "key_figures": [
-          "2026"
+          "4.1%",
+          "2.9%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Mike Waltz Vows Vigorous Briefing Room Defense of Trump - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2tTcmF4RkI0VzE2RUpoeGtuakt4N1F1b1ZONUNmbl9TamlRTkJnVlJhMTdKYVZzYm9KcjA5Smt3WXg4UDczenBzWWNWdGIxMFdLUWMtc3BJZFFxX2R6SGNFZUNTSE1Ka0Nrc0NHeVA1R2JheWFxcVFiZEhUeHhRNHlMY0VZSmhLWFBTaXF4dU5ianVOelJ1ZUFFN1NNLV84cVdnVGU4VExrdw?oc=5",
-        "summary": "Mike Waltz Vows Vigorous Briefing Room Defense of Trump Bloomberg.com Mike Waltz Vows Vigorous Briefing Room Defense of Trump - Bloomberg.com",
-        "published": "Sun, 06 Dec 2026 15:19:07 GMT",
-        "published_kst": "2026-12-07T00:19:07+09:00",
+        "title": "STOP CSAM 법안, 국방예산에 얹혀 암호화 설계를 흔든다 - 한국공공정책신문",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE16SUZTLUg0S1J6YWNyZjEwSW0zWnR5TVM0WkxzaUthVmVaWE1RTHRsRk03Y3dsTEQwc2U2eHN2ZVhCMEE?oc=5",
+        "summary": "STOP CSAM 법안, 국방예산에 얹혀 암호화 설계를 흔든다 한국공공정책신문 STOP CSAM 법안, 국방예산에 얹혀 암호화 설계를 흔든다 - 한국공공정책신문",
+        "published": "Sun, 06 Dec 2026 18:35:46 GMT",
+        "published_kst": "2026-12-07T03:35:46+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
-      {
-        "title": "White House Christmas trees bloom with flora and technology - U.S. Embassy & Consulates in Russia (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWthSmNVanhfenBDQ0FILUF6NjBVa2JjbjFkTTdrVUFKNUJ1R0FzbnFyMENZMDVJYXhNdTVVd2RxZUxxdElRYmlMWm1hakJiNXFMQWhhWkktQ0VCQjAyZ2JXcVFUSkxKcUxQcFd2ckJ6S0dITGNXZVItZktyOENxLXNYV19OemFxbFN2bk5B?oc=5",
-        "summary": "Embassy & Consulates in Russia (.gov) White House Christmas trees bloom with flora and technology - U.S. Embassy & Consulates in Russia (.gov)",
-        "published": "Sun, 06 Dec 2026 15:14:45 GMT",
-        "published_kst": "2026-12-07T00:14:45+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "AI is changing the labor market — even if it’s not killing jobs",
-        "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-        "summary": "job losses, but data shows it is changing hiring, job hunting and how employees spend their time. AI has not caused massive U.S.",
-        "published": "Sun, 06 Dec 2026 15:06:45 GMT",
-        "published_kst": "2026-12-07T00:06:45+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "kr": [
       {
         "title": "2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서 - 한국공공정책신문",
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YdExtMjBVY1ZpU01YSHhrbHcyTnZJWkdxYmVzaXZmOFZBSzZzNTVHdk5qZE9oa2c4TWVseHBlUTNiOUk?oc=5",
@@ -85,30 +108,6 @@
         "domain": "google.com",
         "key_figures": [
           "2029"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "규제 대신 접근권을 택한 영국 AI 전략, 한국 입법의 선택지는 - 뉴스N연합",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaRTFUWno2aUVOUjJicUNOOTdlZ1Y4bTJZUWh2Y2tYb1FXNDc3TVhud0Q2NmExbTMteUFENWJmeVpudGFXdVVDX3RpUncyN1U?oc=5",
-        "summary": "규제 대신 접근권을 택한 영국 AI 전략, 한국 입법의 선택지는 뉴스N연합 규제 대신 접근권을 택한 영국 AI 전략, 한국 입법의 선택지는 - 뉴스N연합",
-        "published": "Sun, 06 Dec 2026 16:59:48 GMT",
-        "published_kst": "2026-12-07T01:59:48+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "부채율 244% 경고등…\"대한민국, 언제든 외환위기 올 수 있는 나라\" - 뉴시스",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aT1B6eTM2dFJJMF9sMEJnV1RRSjVTb1k0OTZYZm5BNzFmWlhvbFpoUzExNWVlN05OYTF5NzMtSEExanlKNTJ0OWRBZUF3dXZsU3NTTUxidENBVGdJREtncNIBeEFVX3lxTFBTS1dLMFk4Q2dSaVZQem10Tm5SOVh0eWxFa2IzbnJDeEsyQjZUeDVGd2RTcHFrVERYVGNKTDhOLVlQTmdZTkUxUy1wUzRpUTFRRHQxLWlnZWtOOE83bTE5OGFzM2l6Tml5bjcyWkdPWks4ZW5VWnRvXw?oc=5",
-        "summary": "부채율 244% 경고등…\"대한민국, 언제든 외환위기 올 수 있는 나라\" 뉴시스 부채율 244% 경고등…\"대한민국, 언제든 외환위기 올 수 있는 나라\" - 뉴시스",
-        "published": "Sun, 06 Dec 2026 15:00:00 GMT",
-        "published_kst": "2026-12-07T00:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "244%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -150,6 +149,6 @@
       }
     ]
   },
-  "wrap_summary": "Schumer's retirement will set off a rare open primary to replace him in New York. Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms / 2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서 한국공공정책신문 2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서 - 한국공공정책신문 / China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk Logistics Viewpoints China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
+  "wrap_summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors. Jensen Huang’s congressional testimony deepens the Nvidia quandary. / 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 매일경제 마켓 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 - 매일경제 마켓 / China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk Logistics Viewpoints China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
   "invest_summary": ""
 }
