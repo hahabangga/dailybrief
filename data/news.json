@@ -1,72 +1,74 @@
 {
   "date": "2026-12-07",
-  "generated_at_utc": "2026-12-06T21:06:29Z",
-  "cutoff_kst": "2026-12-07T06:06:00+09:00",
+  "generated_at_utc": "2026-12-07T02:54:47Z",
+  "cutoff_kst": "2026-12-07T11:54:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-        "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-        "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors. Jensen Huang’s congressional testimony deepens the Nvidia quandary.",
-        "published": "Sun, 06 Dec 2026 20:36:32 GMT",
-        "published_kst": "2026-12-07T05:36:32+09:00",
+        "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+        "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+        "summary": "disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+        "published": "Mon, 07 Dec 2026 02:47:29 GMT",
+        "published_kst": "2026-12-07T11:47:29+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-        "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-        "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said. No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-        "published": "Sun, 06 Dec 2026 20:23:06 GMT",
-        "published_kst": "2026-12-07T05:23:06+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Bracing for impact: Residents report flooding issues in White House - WSMV",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzJGUWh0Y1Bxb09Yc3pKZHRQclVvMXl0aDB1TnVDMmZIeVRhVmtEWjA2SFpZTURyM29ZdWZpQ1BCSmhZSnJMcXBWSFZMT29EUXh4VE41ZExFX2t2dmNxSlZjakJ6N1JwY3VnOUh3U3lSa1htZUpnLTRVT21OalIwbW9kQ1dqcWhlMGktVjRUUUtxRkhIdF8xYkNiQWFqZTA?oc=5",
-        "summary": "Bracing for impact: Residents report flooding issues in White House WSMV Bracing for impact: Residents report flooding issues in White House - WSMV",
-        "published": "Sun, 06 Dec 2026 19:45:00 GMT",
-        "published_kst": "2026-12-07T04:45:00+09:00",
+        "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
+        "summary": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs FXEmpire Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
+        "published": "Mon, 07 Dec 2026 02:36:05 GMT",
+        "published_kst": "2026-12-07T11:36:05+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House warns Venezuelan opposition leader Machado against interfering with oil deals: Report - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3VmNlhZQ3QxVHlrWW4teTh4TVI3SzlCb2RpTmNOWkkzZkF5SGRkaEJtRUx4Y3pVT24zSlgxOXF1NlVnZ054enJvaUVMSE4wWmVxUjhRWnpPUkNDQ2tfaTROeE90M3o4WFN3MEMzSVdCbEpRQ2Jjcy12U2x2MDlwbkNDLWt1cXlBOTJFTzM0cDg1WkVFbWVxOEM1VDdMUUQyTGl2cUU4d3hFbkFYcFd5SWdNTkRtYUxZVFNVSkFTTFo0NmRsUTMwVXJZQzJVaXZFbVhVdw?oc=5",
-        "summary": "White House warns Venezuelan opposition leader Machado against interfering with oil deals: Report Anadolu Ajansı White House warns Venezuelan opposition leader Machado against interfering with oil deals: Report - Anadolu Ajansı",
-        "published": "Sun, 06 Dec 2026 19:15:04 GMT",
-        "published_kst": "2026-12-07T04:15:04+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-        "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-        "summary": "Schumer's retirement will set off a rare open primary to replace him in New York. Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-        "published": "Sun, 06 Dec 2026 17:21:36 GMT",
-        "published_kst": "2026-12-07T02:21:36+09:00",
+        "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+        "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+        "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week. Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+        "published": "Mon, 07 Dec 2026 02:30:31 GMT",
+        "published_kst": "2026-12-07T11:30:31+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "2028"
+          "$46"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Week Ahead: Fed Decides, US Inflation and UK GDP Follow - AskTraders.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnY5SWJwSTZYUHFhY3AyUm1hWk1ZX2FjVWp0aDREblNPZXpNVW1ibkFQUUg3TXFqcjRJZUxma0E3YWhMWEN2T0tqZmZsUHhEM0E1TUQzNzk5UHF6TUhyREEyYXpWclZteGpIR3JCN2hLaW03X2FtOUZyNlNJZERfM0VfQ0FSR1ZWWngwR3lBdzJMUjNY?oc=5",
-        "summary": "Week Ahead: Fed Decides, US Inflation and UK GDP Follow AskTraders.com Week Ahead: Fed Decides, US Inflation and UK GDP Follow - AskTraders.com",
-        "published": "Sun, 06 Dec 2026 16:37:23 GMT",
-        "published_kst": "2026-12-07T01:37:23+09:00",
+        "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+        "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+        "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday. Musk says SpaceX shares could reach Trump Accounts within a week",
+        "published": "Mon, 07 Dec 2026 02:20:00 GMT",
+        "published_kst": "2026-12-07T11:20:00+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4% - investingLive",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1RGU3I4RWNLR1Vpa2U3TUN0TmVRQ1l4S29vOVJKQXJSVTdTREc3MjBJTlN2YnRPZUdySFhsRWhRZTNQakdORTl5UWVpT0tfc0J6SHU0TFVXRkpvVDZYelZfd0dtVWZYMWhNaVoxRXZSUkI5WTRKUmhPRUR4cHlGZ3JIVU52aWRGckVwM25HUER4MFgwSFlRTVBLRlZpZW5QT0t6THdsbXZSWW9FZ00tLTRXTDlJdG54MTFmNFJzODkyTHNKRm0tUmhrWGhCRVhxT0E?oc=5",
+        "summary": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4% investingLive Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4% - investingLive",
+        "published": "Mon, 07 Dec 2026 01:26:37 GMT",
+        "published_kst": "2026-12-07T10:26:37+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "4%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "How Mike Waltz Fought His Way Back Into Trump’s White House - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWllTjFiM1JtN3Rad1VYVHNFUXR6VUc0ZWtGdHlxXzJSc1R3akxnVWg0VDFTaVJqeTd6YTlyUXdKVDBEamFhUUY2TkQ4V3B1ZEVtYnB6QlJKM0pWQjRycTloWjZkR0xVTFVYa01NVEhTLWt0RzJFa0xyWlliVmF1ZlR4dzdtVEFPdVRySXQ0UWluUXRXVENlblQ3TnR5ZEVTOWZ6eUl3?oc=5",
+        "summary": "How Mike Waltz Fought His Way Back Into Trump’s White House WSJ How Mike Waltz Fought His Way Back Into Trump’s White House - WSJ",
+        "published": "Mon, 07 Dec 2026 00:00:00 GMT",
+        "published_kst": "2026-12-07T09:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -75,45 +77,73 @@
     ],
     "kr": [
       {
-        "title": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 - 매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zUzFfbEIxODE0Sk15MkE3M3czQlFiT3A2X3o3NGRRZWlNbGZPR0RGUVhqd2FGeGVWOE12czUydURNMVRGOE5XOHY4eTNEaDBEV0E?oc=5",
-        "summary": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 매일경제 마켓 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 - 매일경제 마켓",
-        "published": "Sun, 06 Dec 2026 20:57:05 GMT",
-        "published_kst": "2026-12-07T05:57:05+09:00",
+        "title": "OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 - 한국세정신문",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43Q0xjZXI5a2liZUlNck1aXzFoUHJpX2c1cEJpM3ljbWpnc05GLVdEbVhNZ1gtMGNTa0NaLXIwQlA1aHJ2QTUxTXJIZ3BpSEVlRWVDNDdhdDBXLTM4Tk5NSl9zRlZvNUk?oc=5",
+        "summary": "OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 한국세정신문 OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 - 한국세정신문",
+        "published": "Mon, 07 Dec 2026 02:48:17 GMT",
+        "published_kst": "2026-12-07T11:48:17+09:00",
         "domain": "google.com",
         "key_figures": [
-          "4.1%",
-          "2.9%"
+          "3.8%",
+          "3.1%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "STOP CSAM 법안, 국방예산에 얹혀 암호화 설계를 흔든다 - 한국공공정책신문",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE16SUZTLUg0S1J6YWNyZjEwSW0zWnR5TVM0WkxzaUthVmVaWE1RTHRsRk03Y3dsTEQwc2U2eHN2ZVhCMEE?oc=5",
-        "summary": "STOP CSAM 법안, 국방예산에 얹혀 암호화 설계를 흔든다 한국공공정책신문 STOP CSAM 법안, 국방예산에 얹혀 암호화 설계를 흔든다 - 한국공공정책신문",
-        "published": "Sun, 06 Dec 2026 18:35:46 GMT",
-        "published_kst": "2026-12-07T03:35:46+09:00",
+        "title": "한국 기업 구조조정 제도 나아갈 길 모색…'2026 KFT 국회정책포럼' 성료 [2026 KFT 국회정책포럼] - 한국금융신문",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYkxpa1lHd1l4U3RDdjUyVGh1ZDk3NllsNUhySGFtcGRETEJaM0tMVjh3SGk4MTNBdmJPWVhPcmJLYVhWVU9pbnBPM1Z3dkQ1UWl5ZW5LMUl6TXVLZjhvRF9CQTVmN0E3OEFseF84WVhPd1g5UWprSUtNNA?oc=5",
+        "summary": "한국 기업 구조조정 제도 나아갈 길 모색…'2026 KFT 국회정책포럼' 성료 [2026 KFT 국회정책포럼] 한국금융신문 한국 기업 구조조정 제도 나아갈 길 모색…'2026 KFT 국회정책포럼' 성료 [2026 KFT 국회정책포럼] - 한국금융신문",
+        "published": "Mon, 07 Dec 2026 02:45:00 GMT",
+        "published_kst": "2026-12-07T11:45:00+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서 - 한국공공정책신문",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YdExtMjBVY1ZpU01YSHhrbHcyTnZJWkdxYmVzaXZmOFZBSzZzNTVHdk5qZE9oa2c4TWVseHBlUTNiOUk?oc=5",
-        "summary": "2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서 한국공공정책신문 2029년 발효 IMO 온실가스 규제, 한국 해운·조선에 보내는 계산서 - 한국공공정책신문",
-        "published": "Sun, 06 Dec 2026 17:26:15 GMT",
-        "published_kst": "2026-12-07T02:26:15+09:00",
+        "title": "OECD, 한국 경제 3.8% 성장… 2027년 3.1% 예상 - 오늘의한국",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTVUktcmpQTzhDWHhrQzI4a3ZBZXJoY1k5dV93dEw2ZzZuZEFiaHJTcVRPUGZ5VHEyZThic05meUhwTGItbmgtV3BlbGVjbHFQTk83Y0daNnIyTXlIb01oZWs1ZmwyZDVT?oc=5",
+        "summary": "OECD, 한국 경제 3.8% 성장… 2027년 3.1% 예상 오늘의한국 OECD, 한국 경제 3.8% 성장… 2027년 3.1% 예상 - 오늘의한국",
+        "published": "Mon, 07 Dec 2026 02:38:48 GMT",
+        "published_kst": "2026-12-07T11:38:48+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2029"
+          "3.8%",
+          "2027",
+          "3.1%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
+      {
+        "title": "PSA transforms supply chain operations with technology-led solutions - Asian Business Review",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVA3VzJ5SXRValFfTk9zekZWbzBYU0I2U3RqaDgybldfN2t1QnZNRW1sWmxLcldKQWZ4YTRJLWk2QWpUa1YzT3U2YnVhUFdHV19JY25jOHBrWEYwLWVVRy1ZZVN6YWY3TzFRTU0xSW1WcmlsQmhHTmRtbTF3QWZzTHA1RFpTbzNJR1ZkazJZbXJrQlZobVpRRldleFlQQkxvaUo3QTFMRkpTUFNldGF0ZVdJc2FDTUhiQWY3aERYR0k2OFk?oc=5",
+        "summary": "PSA transforms supply chain operations with technology-led solutions Asian Business Review PSA transforms supply chain operations with technology-led solutions - Asian Business Review",
+        "published": "Mon, 07 Dec 2026 01:35:51 GMT",
+        "published_kst": "2026-12-07T10:35:51+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Frontline Source Group Names University of Michigan Student Rebecca Berry the 2026 Ronnie Horton Legacy Grocery Scholarship Recipient - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SN1VBVkY3NkNSc0M0dm9fb2Q1WWNncmhud1pybjBtWHNmVUhieUNoVFRNUks0U1FTcWRpeS1HX25EVUdTREo2aTNINkF1VG95ellTTEczWkdkY2VLNGRRU1ZB?oc=5",
+        "summary": "Frontline Source Group Names University of Michigan Student Rebecca Berry the 2026 Ronnie Horton Legacy Grocery Scholarship Recipient Supply Chain Digital Frontline Source Group Names University of Michigan Student Rebecca Berry the 2026 Ronnie Horton Legacy Grocery Scholarship Recipient - Supply Chain Digital",
+        "published": "Sun, 06 Dec 2026 15:54:00 GMT",
+        "published_kst": "2026-12-07T00:54:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmJrdF9PUDEtNVllakpfYzhOcmtSUk9hZGotY0VaR3oyMlpoTFpRb3NIZE5WcHhzZFJiMEdNQlJ5MC0yR3lxa0VHR0FndUlOYXJ5RjdsUUQ3bER1NzFBRkNTeXBsWDVaYmNMSVFzdC1LXzRUT3NVekg1TzN3dUQ4bkFYRU9wSXB1VHVGUnB1aF9EMDNzMExkeHJHZThPQS0yQ2ZRTjBjZGtqQ1NHTUFqX1BCZi1VdjAxNEJ1NEs2cEJyZ3hSNzY0ZVdDclpwZw?oc=5",
@@ -124,31 +154,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "ANZCham urges closer energy, supply chain cooperation with Taiwan|English News - 僑新聞",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYYi00czVYUnVVa0Q4WnF3VjRfd2x6Zy1kdXJGdU9fbjNCYk9xcU9tZVVXM1hER1ZybkFFV2pZTHZZOTBGZFV4TXQ5OA?oc=5",
-        "summary": "ANZCham urges closer energy, supply chain cooperation with Taiwan|English News 僑新聞 ANZCham urges closer energy, supply chain cooperation with Taiwan|English News - 僑新聞",
-        "published": "Sun, 06 Dec 2026 08:00:00 GMT",
-        "published_kst": "2026-12-06T17:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "China counters tariffs with supply-chain resilience and opening-up - CGTN",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR3RxNGktNjRTel9GS2lIRDN0U01aYjRXbjEwaGNIdVlJS2p1TVNIYmJOc0FRTmotNnp2cTMxaDJxak1ZVWh2RDh6WFltUkQ5WjNaRkFVdkxPMjYyVTNkZU1oeEdpTHQ4SkdNc0FwSXpRYURwWi16bEpUWko5Z0dBdFYtZDFMZkxLWVljQlVKR2lxaUdHOE1fNy1MSVpKSmttbHhHaldCbHFVSXloWFRlc0dlV3cwaFBSZVhCUUwwbnY?oc=5",
-        "summary": "China counters tariffs with supply-chain resilience and opening-up CGTN China counters tariffs with supply-chain resilience and opening-up - CGTN",
-        "published": "Sun, 06 Dec 2026 07:56:49 GMT",
-        "published_kst": "2026-12-06T16:56:49+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors. Jensen Huang’s congressional testimony deepens the Nvidia quandary. / 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 매일경제 마켓 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 - 매일경제 마켓 / China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk Logistics Viewpoints China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
+  "wrap_summary": "disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks. says it disabled tanker trying to run Iran blockade as Hormuz talks stall / OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 한국세정신문 OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 - 한국세정신문 / PSA transforms supply chain operations with technology-led solutions Asian Business Review PSA transforms supply chain operations with technology-led solutions - Asian Business Review",
   "invest_summary": ""
 }
