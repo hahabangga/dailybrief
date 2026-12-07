@@ -1,15 +1,15 @@
 {
   "date": "2026-12-08",
-  "generated_at_utc": "2026-12-07T17:38:13Z",
-  "cutoff_kst": "2026-12-08T02:38:00+09:00",
+  "generated_at_utc": "2026-12-07T23:41:53Z",
+  "cutoff_kst": "2026-12-08T08:41:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+        "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
         "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-        "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250M fraud",
-        "published": "Mon, 07 Dec 2026 17:30:15 GMT",
-        "published_kst": "2026-12-08T02:30:15+09:00",
+        "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250 million fraud",
+        "published": "Mon, 07 Dec 2026 23:30:37 GMT",
+        "published_kst": "2026-12-08T08:30:37+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "$250",
@@ -19,61 +19,62 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House says DOJ has 'thoroughly vetted' using TikTok settlement funds for Trump's DC beautification projects - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVNqN1p2UG9ldlIxeTFfbnFsT19SdDFkY2tTZXhvSkpXSEFPejI5a0hBNVpZbkh4clpDcEJjRW9MalhHazdEYjU0LVcwcWFoUXE4MTN1eGNFQmpTNElNR1E5ak1vcFBvbWtzMnJoVEtmcVlFR21OakVFT2xMUW5pUkNxaVVoWGQwaDVRVDNTSldOd1NULThNUzJLbUhGcGxaS09Z0gGoAUFVX3lxTE5KZnZPRmk5NGx5QTFaRldBN195SWJ5SEpyV0cxTWNYYmZGUjd4aUVURGdtY19GX2oyYUhsbHlUYnQzN1JCVlNBOU1yUDhURnpfY2lhTG5IeExIR3VpRzIwVV8tWFJCdUpPeGZvUkJpTFA4QXZjeUxFVnEzSTBnb3dUQXgzQVVWbk5PZ0FMR0N0Y2JEUVY0VkI5M3dic1pRRXU0VmNUSTRUOQ?oc=5",
-        "summary": "White House says DOJ has 'thoroughly vetted' using TikTok settlement funds for Trump's DC beautification projects ABC News - Breaking News, Latest News and Videos White House says DOJ has 'thoroughly vetted' using TikTok settlement funds for Trump's DC beautification projects - ABC News - Breaking News, Latest News and Videos",
-        "published": "Mon, 07 Dec 2026 17:26:25 GMT",
-        "published_kst": "2026-12-08T02:26:25+09:00",
+        "title": "Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
+        "summary": "Trump will attend Kennedy Center Honors, White House confirms The Washington Post Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
+        "published": "Mon, 07 Dec 2026 23:10:32 GMT",
+        "published_kst": "2026-12-08T08:10:32+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-        "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-        "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock. Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-        "published": "Mon, 07 Dec 2026 17:25:28 GMT",
-        "published_kst": "2026-12-08T02:25:28+09:00",
+        "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+        "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+        "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations. TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+        "published": "Mon, 07 Dec 2026 23:10:17 GMT",
+        "published_kst": "2026-12-08T08:10:17+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "$140",
-          "2000"
+          "$300"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-        "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-        "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation. SpaceX and Tesla terminate merger talks after valuation clash",
-        "published": "Mon, 07 Dec 2026 17:23:54 GMT",
-        "published_kst": "2026-12-08T02:23:54+09:00",
+        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+        "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+        "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+        "published": "Mon, 07 Dec 2026 23:07:17 GMT",
+        "published_kst": "2026-12-08T08:07:17+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Smithsonian secretary says he ‘slow-walked’ all Trump White House demands - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR09yczdaLVVTdlhtNmVsRHBhU0VLUkNUMUVaODNud0JSQjEtSVAtV3JvSlN3VnhLY0lSZW9KYkJ6YXFCQkpEQkVzZW9rUlZod2RNTFZZX3FwT1JINUhuVld6SXlPeTVxT0xvU05XSDl3Tk81V2l6a0p5R29IYUo4ODdlNFcxMlhwQTFlbm96MzloVjJEckc3UGNTUjE4OEdWQjlPZlpQLWNSNDZvWDhHeFp6THlVUEdQbzFZalRkaFhIZ9IBxwFBVV95cUxNdTd1bFhtTnhWaGR1eHZUNGo0ME5TQUo3LWYwSmVVZmRYYUdudENuVndpUlY3UExicXkwb1JjTUhOcVAtZzFRc1hRSDRNUm0wQUdIbnFKazBuS1o3X1hhNGNVbV9oRjlhNGhqS0poQTF0dWMyRTA2OGVKUk1zZHhQTlEwNXI3R18yazY4aVVFa0ZtZ0tqTFNOWWRtdEw4TFdNUldRaVhKaVhrQVBLUW1DeThCazg3TWg4RXA1eE5OaUxYOHd4UmxB?oc=5",
-        "summary": "Smithsonian secretary says he ‘slow-walked’ all Trump White House demands The Hill Smithsonian secretary says he ‘slow-walked’ all Trump White House demands - The Hill",
-        "published": "Mon, 07 Dec 2026 16:53:00 GMT",
-        "published_kst": "2026-12-08T01:53:00+09:00",
+        "title": "US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG96T251NTZiSTVYTHI2WTZTX29Gelo5Z2t4VFg5cWUtckhIaWNvOWVWOU9TcEtwVnQtWUxBeXItTEdhQzRVa0Jvd2prZDFCS21peEEydHNtX04zNW00WU5rWVg0QU01VjdWdkYyZzhOcDc3S0hkOFlkOEpNMmVKNnlEVnpIM1pRdjgwZVB4cXJhZ2c?oc=5",
+        "summary": "US jobs report fuels speculation on January 2027 Fed rate cut Crypto Briefing US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
+        "published": "Mon, 07 Dec 2026 22:53:43 GMT",
+        "published_kst": "2026-12-08T07:53:43+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US leisure jobs set for first nonrecession drop since the 1940s - Staffing Industry Analysts",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTjRrVlpPZ2lHRk1zd2F2YzBMRFBhQ09yeXVCcDh0empadVdzQ2hkblJGNk94bHhtczhyQmlrdDJCWklZSFQ2blA3OEg4YXN0a0txUzczQUxEb242dHV2ZHAzUUphM1ZmaWR0WHNJQW1HZ3dSMER0ZTQwWjVncjVnZnlsbmxXUEh5S0VDd1JVQ2wwVXdXel9vdVpVaVgtUkJaZlRQckRZN2VrTDNtc1I5Z01jbHBrbFl6d3Iw?oc=5",
-        "summary": "US leisure jobs set for first nonrecession drop since the 1940s Staffing Industry Analysts US leisure jobs set for first nonrecession drop since the 1940s - Staffing Industry Analysts",
-        "published": "Mon, 07 Dec 2026 16:50:49 GMT",
-        "published_kst": "2026-12-08T01:50:49+09:00",
+        "title": "White House taps US$300 million from TikTok settlement for Trump’s projects - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM3BRdjZvTDE0TEpkQldhVUV0eURyTkdOazdxUk9PQk1vNTVtX3prZHpqVlY4elVMTlAtYVBpNEdZZUV3VURyRjBGc09PdkFidVBHZ3U2OVBTeEE5UEc5TFJvOUxZbk5McWhTMzB6OHZRcW5RT2ItYnU3OG5LUGJJa0V2OExFOXFqNUs1WWc1TjhnNGZNVkZXdHRwbGxyU3ZmbGZNYXR0ckZ6SEdJNUVWRUtEVHhBQi03cTBxYXFvM1dMWEladERNYkJDNjNGUWs4RUhRQjA2V0xYcEtwS3hN0gHfAUFVX3lxTE5MclFyLW9mZkR1QUFTSm9KNkg1aWFiekVhYUNEMFo0YW92b3MyOVFoQW0tT2MxQ2U3SHVJTHREVXpKZ1NRMUMya1l5ZWNGenRMdzR6ek5FaDcwRDhnSkpDUnF5OWI2WUZ4OHcySFY1OXJXa0JmV3NZVlBLREQtR3J2ODhGRHhkdFZYS1hPdE13clp3VGQ5ajlYaUdIdm16VTFaZU5GaW1jeWxlUFlxVVdod3IzdVMzYTJFVlU4QVkwNDJpSGp2RVUtRGdHUDRwNk95OXhXY2puVU9kc0xjN1U?oc=5",
+        "summary": "White House taps US$300 million from TikTok settlement for Trump’s projects South China Morning Post White House taps US$300 million from TikTok settlement for Trump’s projects - South China Morning Post",
+        "published": "Mon, 07 Dec 2026 22:37:22 GMT",
+        "published_kst": "2026-12-08T07:37:22+09:00",
         "domain": "google.com",
         "key_figures": [
-          "1940"
+          "$300"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -81,39 +82,38 @@
     ],
     "kr": [
       {
-        "title": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5keHpHdVQxZFdNRXV0d2dVVUNzZzNreGZNRVN1Vm5yNDN2R3N3clB4V1lsUVRVTWthYU1zV2ZDWFFtWUNvenBxRV9QT3c1cmx0UVJtUXJ4RExEUQ?oc=5",
-        "summary": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] 한국경제 테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제",
-        "published": "Mon, 07 Dec 2026 16:52:15 GMT",
-        "published_kst": "2026-12-08T01:52:15+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "10%",
-          "5%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "\"밤에도 멋진 데이트\"…뱀파이어도 반한 서울 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeTk4cWluUWE2T011V2VPUG5QenFBS1JYRWFCMmlvVEpPRTBYYnhkSHUyclZVbEh6Mk11bDJfYTctbUM1Q24zRC0yNUVJSzJlWkF6R2tsMzdDUQ?oc=5",
-        "summary": "\"밤에도 멋진 데이트\"…뱀파이어도 반한 서울 한국경제 \"밤에도 멋진 데이트\"…뱀파이어도 반한 서울 - 한국경제",
-        "published": "Mon, 07 Dec 2026 16:27:00 GMT",
-        "published_kst": "2026-12-08T01:27:00+09:00",
+        "title": "엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQWhzMnA3R00ydEwtQ3dlMWVVeDMzZENkOENwemNqVFo3bUtGa3lpaGFqVTBCcFBub216bXhILUlMUjlUa1I3V2wzSjJ3TFZHYmNndW55bmhsQQ?oc=5",
+        "summary": "엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" 한국경제 엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" - 한국경제",
+        "published": "Mon, 07 Dec 2026 23:33:48 GMT",
+        "published_kst": "2026-12-08T08:33:48+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUktLTmtHaUJQMU5EbUhkMXRjS2tNWmpQX2g5TkpyVURvamRjT19xMzhGeGdwc2lRdm0zOHg2NTJ3akN1Zk5qcEEtRHBGbW1lRlFITkFOQThkUQ?oc=5",
-        "summary": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운] 한국경제 머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운] - 한국경제",
-        "published": "Mon, 07 Dec 2026 15:59:48 GMT",
-        "published_kst": "2026-12-08T00:59:48+09:00",
+        "title": "반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlX3FQanBxYU43NVZURGlPeTg0eWgxREVaVWZEUGp3eXNid0ZlMGFNU1k0eGNFR2xZZ05IRDdtejVBRUNweGtzNEVOcGx1djZmRVhFVk5yNEp1QQ?oc=5",
+        "summary": "반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째 한국경제 반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째 - 한국경제",
+        "published": "Mon, 07 Dec 2026 23:31:40 GMT",
+        "published_kst": "2026-12-08T08:31:40+09:00",
         "domain": "google.com",
         "key_figures": [
-          "11%"
+          "257%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQlM1ZjQzT1VpY0JOdFI3bnhIRlp1bU5nbG84dUlYWjRhUDZ4ZDdhMlBvSjdCQkp3RlJXMlViSmxJa1duTlhpd1pydTAtQmVKc3g0dUVUM3JVZw?oc=5",
+        "summary": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 한국경제 경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 - 한국경제",
+        "published": "Mon, 07 Dec 2026 23:25:49 GMT",
+        "published_kst": "2026-12-08T08:25:49+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "84%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -121,35 +121,33 @@
     ],
     "world": [
       {
-        "title": "\\Flying forward: Lessons learned from drone logistics in healthcare supply… - Supply Chain Management Review",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45bmFrYlJYTHQtUTZ1VWgyNUZRaU1rVWl5cmpadXVHOThxejRFelZBQ2dUVWtPZjhvdVNHYWJRODQ5dlNfZmtUUHUxOEpFeWZTMWp5ZU53aG5Na0s0VmUtN3JDVG94Y1Z5X2ZieWg3TEEtSGM?oc=5",
-        "summary": "\\Flying forward: Lessons learned from drone logistics in healthcare supply… Supply Chain Management Review \\Flying forward: Lessons learned from drone logistics in healthcare supply… - Supply Chain Management Review",
-        "published": "Mon, 07 Dec 2026 16:35:50 GMT",
-        "published_kst": "2026-12-08T01:35:50+09:00",
+        "title": "Why diesel prices are finally coming down from a historical high - www.marketplace.org",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmF1UzRxQllId2hLR3h2dVVMNFV3aGVtR2VxVHJjdHduNTdwWk5DSWM1cDUxTmhjclRWWWt3R2t5cmVQcEpNblRvdFJGV25EeUlrX0cyd1R6TWZ0bU1FV2ZrYWdOa2Z6UVc0LUpWSFNTcS1odloxLV9sVGEzM0l6V3lwOWlYLW1WbmFSMThlTmkyV3hSLXVlWE9PTDNuUVc3eEJ4alpn?oc=5",
+        "summary": "Why diesel prices are finally coming down from a historical high www.marketplace.org Why diesel prices are finally coming down from a historical high - www.marketplace.org",
+        "published": "Mon, 07 Dec 2026 23:12:07 GMT",
+        "published_kst": "2026-12-08T08:12:07+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "LSP44 Named 2026 Top Tech Startup by Food Logistics, Supply & Demand Chain Executive - GlobeNewswire",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVWF3OFJFYUV6YWU0VXZjdnJ1NHc5dDA4R0tHVTQ0ckxJelNQYnZsOXRsb3prc2dlQ055OVdwdVIwMnRFUkdTRlRjaGtxVUFpSGQxYVJnbVJEeEpJN0g3WlVNa3YxeFN1RV9UdzhHVFAwYUxmb2M1NDVJSDJlWkJ5Yk9ubzVsM0RwSWc2cW91Y0VQN3BpOGdUZDBHM0pWMGkyQXZHaUlxXzdYaFA4TmM1bHZrTXk0bWhGT0NjMWI0bmZMRFFqQ1JiMnI1Q0w5TnpVSTNuWkNmendZNjVFZEJGLU1HN204UUlI?oc=5",
-        "summary": "LSP44 Named 2026 Top Tech Startup by Food Logistics, Supply & Demand Chain Executive GlobeNewswire LSP44 Named 2026 Top Tech Startup by Food Logistics, Supply & Demand Chain Executive - GlobeNewswire",
-        "published": "Mon, 07 Dec 2026 16:20:39 GMT",
-        "published_kst": "2026-12-08T01:20:39+09:00",
+        "title": "Modern slavery: why HR needs a seat at the supply chain table - Human Resources Director",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1BmVTFkaElwNUtKSFZ0OFZYYkFhU1ZBZXg2emUtRDZwRGF3RDAxaVZzUEl5a0tLZVV0NExmWnJuaFJKUDIyYXpqbWdPaEpFMUhtOHpSa0h0LUptWWI1M1pPOWsyNmhFQ1pYdFk0bFJzV1J5eWVHazhBbVU0Q0RlTWRxTndzRjZrNTFxZk0zUDJWczdVQlRwdnNLUkpUdjdoR0k0Z3FPOTF3WG95aDJkanBYRXpsb2x0U1dxQ3pnYzN3ejFhNVNLQ1o5Q2xkdVAzd1E?oc=5",
+        "summary": "Modern slavery: why HR needs a seat at the supply chain table Human Resources Director Modern slavery: why HR needs a seat at the supply chain table - Human Resources Director",
+        "published": "Mon, 07 Dec 2026 23:01:48 GMT",
+        "published_kst": "2026-12-08T08:01:48+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Celonis on The future of AI-refined supply chain, data - IT Brief UK",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3FOSTZlQnFkUnNhMXFMdkR4aGhvVDU2cFNsY2p4WDE0WERjSVZudENiTzRKeU1ZMHBGLUxSV1M0TUltalhTMnR6WU9MbXA3YjlfUVRsMFh6NU5QN3hZZE1XSTNzXzRQcTlOLTUwUzVJckloSGlDS250aHJzSlFCbk05M015RjlW?oc=5",
-        "summary": "Celonis on The future of AI-refined supply chain, data IT Brief UK Celonis on The future of AI-refined supply chain, data - IT Brief UK",
-        "published": "Mon, 07 Dec 2026 16:20:00 GMT",
-        "published_kst": "2026-12-08T01:20:00+09:00",
+        "title": "China Built Its Robot Supply Chain In 20 Years. Ex-NASA Robotics Chief Says America Can Do It In 5 - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGZnM29TM1JqOGpqUFFBZjB1dGduZG8tOE95eC1ZVGRUSEtfYmM2aFZMTEFJdk9HSVp4ZlRCMmIwSWlqZ0l3bURGU0dieEdaYnBTcXdwQmZvbm1rX2N6eEsxSVdISFBkN3Bqd20ySnVoVkh5ckpHV0N1cXFtczB6aFRmczJVQU4xV0xUWGFZWndNT2wzTlJWTlpfOGtBQlNiLTRVb0M0ekRSUTFWWHkzQjExY3lwTTZ5d2ZXVGRNNkk1bDZnYlJpcjNPb3d0M1lmR0t0dUU4SVpiSWx2Q3pDN0dDdlZMUQ?oc=5",
+        "summary": "Ex-NASA Robotics Chief Says America Can Do It In 5 Forbes China Built Its Robot Supply Chain In 20 Years. China Built Its Robot Supply Chain In 20 Years.",
+        "published": "Mon, 07 Dec 2026 21:53:25 GMT",
+        "published_kst": "2026-12-08T06:53:25+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -157,6 +155,6 @@
       }
     ]
   },
-  "wrap_summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250M fraud / 테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] 한국경제 테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제 / \\Flying forward: Lessons learned from drone logistics in healthcare supply… Supply Chain Management Review \\Flying forward: Lessons learned from drone logistics in healthcare supply… - Supply Chain Management Review",
+  "wrap_summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250 million fraud / 엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" 한국경제 엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" - 한국경제 / Why diesel prices are finally coming down from a historical high www.marketplace.org Why diesel prices are finally coming down from a historical high - www.marketplace.org",
   "invest_summary": ""
 }
