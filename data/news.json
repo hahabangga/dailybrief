@@ -1,74 +1,73 @@
 {
   "date": "2026-12-07",
-  "generated_at_utc": "2026-12-07T02:54:47Z",
-  "cutoff_kst": "2026-12-07T11:54:00+09:00",
+  "generated_at_utc": "2026-12-07T10:39:20Z",
+  "cutoff_kst": "2026-12-07T19:39:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-        "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-        "summary": "disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-        "published": "Mon, 07 Dec 2026 02:47:29 GMT",
-        "published_kst": "2026-12-07T11:47:29+09:00",
+        "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+        "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+        "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock. Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+        "published": "Mon, 07 Dec 2026 10:30:01 GMT",
+        "published_kst": "2026-12-07T19:30:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$140",
+          "2000"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+        "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+        "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom. Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+        "published": "Mon, 07 Dec 2026 10:25:36 GMT",
+        "published_kst": "2026-12-07T19:25:36+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
-        "summary": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs FXEmpire Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
-        "published": "Mon, 07 Dec 2026 02:36:05 GMT",
-        "published_kst": "2026-12-07T11:36:05+09:00",
+        "title": "Dollar gives back some gains as traders turn to the Fed - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
+        "summary": "Dollar gives back some gains as traders turn to the Fed Reuters Dollar gives back some gains as traders turn to the Fed - Reuters",
+        "published": "Mon, 07 Dec 2026 10:05:30 GMT",
+        "published_kst": "2026-12-07T19:05:30+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-        "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-        "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week. Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-        "published": "Mon, 07 Dec 2026 02:30:31 GMT",
-        "published_kst": "2026-12-07T11:30:31+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$46"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-        "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-        "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday. Musk says SpaceX shares could reach Trump Accounts within a week",
-        "published": "Mon, 07 Dec 2026 02:20:00 GMT",
-        "published_kst": "2026-12-07T11:20:00+09:00",
+        "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+        "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S.",
+        "published": "Mon, 07 Dec 2026 09:54:25 GMT",
+        "published_kst": "2026-12-07T18:54:25+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4% - investingLive",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1RGU3I4RWNLR1Vpa2U3TUN0TmVRQ1l4S29vOVJKQXJSVTdTREc3MjBJTlN2YnRPZUdySFhsRWhRZTNQakdORTl5UWVpT0tfc0J6SHU0TFVXRkpvVDZYelZfd0dtVWZYMWhNaVoxRXZSUkI5WTRKUmhPRUR4cHlGZ3JIVU52aWRGckVwM25HUER4MFgwSFlRTVBLRlZpZW5QT0t6THdsbXZSWW9FZ00tLTRXTDlJdG54MTFmNFJzODkyTHNKRm0tUmhrWGhCRVhxT0E?oc=5",
-        "summary": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4% investingLive Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4% - investingLive",
-        "published": "Mon, 07 Dec 2026 01:26:37 GMT",
-        "published_kst": "2026-12-07T10:26:37+09:00",
+        "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
+        "summary": "inflation data: Crypto Week Ahead CoinDesk Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
+        "published": "Mon, 07 Dec 2026 09:53:15 GMT",
+        "published_kst": "2026-12-07T18:53:15+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "4%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "How Mike Waltz Fought His Way Back Into Trump’s White House - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWllTjFiM1JtN3Rad1VYVHNFUXR6VUc0ZWtGdHlxXzJSc1R3akxnVWg0VDFTaVJqeTd6YTlyUXdKVDBEamFhUUY2TkQ4V3B1ZEVtYnB6QlJKM0pWQjRycTloWjZkR0xVTFVYa01NVEhTLWt0RzJFa0xyWlliVmF1ZlR4dzdtVEFPdVRySXQ0UWluUXRXVENlblQ3TnR5ZEVTOWZ6eUl3?oc=5",
-        "summary": "How Mike Waltz Fought His Way Back Into Trump’s White House WSJ How Mike Waltz Fought His Way Back Into Trump’s White House - WSJ",
-        "published": "Mon, 07 Dec 2026 00:00:00 GMT",
-        "published_kst": "2026-12-07T09:00:00+09:00",
+        "title": "Karoline Leavitt Reportedly Lands 7-Figure Book Deal For Trump White House Memoir - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0gyM3dzVDM0OWpjcnRFa0ZKN29lWkswLTFQZE5PWUN4VGxKMW5uY0Ytby1Jd2VBc28xUDAyTlY4THpLb2l5X245aEVrSnlmeXBxTjBQMFZPUUo0amRHMVRfazE2NTNKem12c1JtYktmS2xWQ1Q2OUdXandBUl8tZkdMLW16UnJhN1E?oc=5",
+        "summary": "Karoline Leavitt Reportedly Lands 7-Figure Book Deal For Trump White House Memoir Yahoo Karoline Leavitt Reportedly Lands 7-Figure Book Deal For Trump White House Memoir - Yahoo",
+        "published": "Mon, 07 Dec 2026 08:28:14 GMT",
+        "published_kst": "2026-12-07T17:28:14+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -77,79 +76,71 @@
     ],
     "kr": [
       {
-        "title": "OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 - 한국세정신문",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43Q0xjZXI5a2liZUlNck1aXzFoUHJpX2c1cEJpM3ljbWpnc05GLVdEbVhNZ1gtMGNTa0NaLXIwQlA1aHJ2QTUxTXJIZ3BpSEVlRWVDNDdhdDBXLTM4Tk5NSl9zRlZvNUk?oc=5",
-        "summary": "OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 한국세정신문 OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 - 한국세정신문",
-        "published": "Mon, 07 Dec 2026 02:48:17 GMT",
-        "published_kst": "2026-12-07T11:48:17+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "3.8%",
-          "3.1%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "한국 기업 구조조정 제도 나아갈 길 모색…'2026 KFT 국회정책포럼' 성료 [2026 KFT 국회정책포럼] - 한국금융신문",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYkxpa1lHd1l4U3RDdjUyVGh1ZDk3NllsNUhySGFtcGRETEJaM0tMVjh3SGk4MTNBdmJPWVhPcmJLYVhWVU9pbnBPM1Z3dkQ1UWl5ZW5LMUl6TXVLZjhvRF9CQTVmN0E3OEFseF84WVhPd1g5UWprSUtNNA?oc=5",
-        "summary": "한국 기업 구조조정 제도 나아갈 길 모색…'2026 KFT 국회정책포럼' 성료 [2026 KFT 국회정책포럼] 한국금융신문 한국 기업 구조조정 제도 나아갈 길 모색…'2026 KFT 국회정책포럼' 성료 [2026 KFT 국회정책포럼] - 한국금융신문",
-        "published": "Mon, 07 Dec 2026 02:45:00 GMT",
-        "published_kst": "2026-12-07T11:45:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "OECD, 한국 경제 3.8% 성장… 2027년 3.1% 예상 - 오늘의한국",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTVUktcmpQTzhDWHhrQzI4a3ZBZXJoY1k5dV93dEw2ZzZuZEFiaHJTcVRPUGZ5VHEyZThic05meUhwTGItbmgtV3BlbGVjbHFQTk83Y0daNnIyTXlIb01oZWs1ZmwyZDVT?oc=5",
-        "summary": "OECD, 한국 경제 3.8% 성장… 2027년 3.1% 예상 오늘의한국 OECD, 한국 경제 3.8% 성장… 2027년 3.1% 예상 - 오늘의한국",
-        "published": "Mon, 07 Dec 2026 02:38:48 GMT",
-        "published_kst": "2026-12-07T11:38:48+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "3.8%",
-          "2027",
-          "3.1%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
-      {
-        "title": "PSA transforms supply chain operations with technology-led solutions - Asian Business Review",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVA3VzJ5SXRValFfTk9zekZWbzBYU0I2U3RqaDgybldfN2t1QnZNRW1sWmxLcldKQWZ4YTRJLWk2QWpUa1YzT3U2YnVhUFdHV19JY25jOHBrWEYwLWVVRy1ZZVN6YWY3TzFRTU0xSW1WcmlsQmhHTmRtbTF3QWZzTHA1RFpTbzNJR1ZkazJZbXJrQlZobVpRRldleFlQQkxvaUo3QTFMRkpTUFNldGF0ZVdJc2FDTUhiQWY3aERYR0k2OFk?oc=5",
-        "summary": "PSA transforms supply chain operations with technology-led solutions Asian Business Review PSA transforms supply chain operations with technology-led solutions - Asian Business Review",
-        "published": "Mon, 07 Dec 2026 01:35:51 GMT",
-        "published_kst": "2026-12-07T10:35:51+09:00",
+        "title": "이준희 한국인터넷기자협회장, 국회의장 공로장 수상 - 열린뉴스통신",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00c2lnOEpzNjJadmhBTjFseHB4OGRDVVoxSmJkdHpCWjNxa3hNVmhuM2hmS2xQcUx1TmZJcXM4QmxKMmxyaXNIMUtBT0ViRUJHS2hackZaY2xPQlpmOGlteTY3bEFldw?oc=5",
+        "summary": "이준희 한국인터넷기자협회장, 국회의장 공로장 수상 열린뉴스통신 이준희 한국인터넷기자협회장, 국회의장 공로장 수상 - 열린뉴스통신",
+        "published": "Mon, 07 Dec 2026 09:50:33 GMT",
+        "published_kst": "2026-12-07T18:50:33+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Frontline Source Group Names University of Michigan Student Rebecca Berry the 2026 Ronnie Horton Legacy Grocery Scholarship Recipient - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SN1VBVkY3NkNSc0M0dm9fb2Q1WWNncmhud1pybjBtWHNmVUhieUNoVFRNUks0U1FTcWRpeS1HX25EVUdTREo2aTNINkF1VG95ellTTEczWkdkY2VLNGRRU1ZB?oc=5",
-        "summary": "Frontline Source Group Names University of Michigan Student Rebecca Berry the 2026 Ronnie Horton Legacy Grocery Scholarship Recipient Supply Chain Digital Frontline Source Group Names University of Michigan Student Rebecca Berry the 2026 Ronnie Horton Legacy Grocery Scholarship Recipient - Supply Chain Digital",
-        "published": "Sun, 06 Dec 2026 15:54:00 GMT",
-        "published_kst": "2026-12-07T00:54:00+09:00",
+        "title": "유니세프 한국위원회, 아동·청소년 마음건강 목소리 국회로…“위기 징후 전부터 모든 아이의 마음 살펴야” - 월드장애인사랑뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55RldpYlBWVkZtakVheUt1ZnZCSklsVFhBR19GVDF5WVBuNFFrUTBhTkVZQTBDNEg4Ukx0YW1qdkNnSWNNbmEzLVUyNGZhTUFFRF9NYTFWWHUtbGs4SjhveWlOU3MtVTBTSVhxdUduNA?oc=5",
+        "summary": "유니세프 한국위원회, 아동·청소년 마음건강 목소리 국회로…“위기 징후 전부터 모든 아이의 마음 살펴야” 월드장애인사랑뉴스 유니세프 한국위원회, 아동·청소년 마음건강 목소리 국회로…“위기 징후 전부터 모든 아이의 마음 살펴야” - 월드장애인사랑뉴스",
+        "published": "Mon, 07 Dec 2026 09:35:45 GMT",
+        "published_kst": "2026-12-07T18:35:45+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "'서울에도 생기나'…홍콩 야시장까지 찾아간 오세훈 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnSWZnSmp0OGo1bW5MZTZVTERubGNaeko0QUpWVkhWd2poa3VNUG13bWFKbFNmSWVwR3RwY25hM01mWnhpaWg3ZldVdHY3N3o2Sk9pd1dNOUhYdw?oc=5",
+        "summary": "'서울에도 생기나'…홍콩 야시장까지 찾아간 오세훈 한국경제 '서울에도 생기나'…홍콩 야시장까지 찾아간 오세훈 - 한국경제",
+        "published": "Mon, 07 Dec 2026 09:33:00 GMT",
+        "published_kst": "2026-12-07T18:33:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "world": [
+      {
+        "title": "Inside Wella Company's Global Supply Chain Leadership Team - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkhEaXI0ald6cTJDSTdjTEJ0aXJ1VTJWWjhZSllydmJZVDNVZFI3eFFrM09EZWNraXRIdkNYU3FnVHZXekY3WDIwd2dic2FiemRLVWlZcXR2S19lRUJOOUhnSW5uMmFxazlXQ2hXcmVIUXFhS2NuQ3BjUnRJWThCY24ySU5DTHdzanJuUHJ1V0o1ZXBBbEc4c3RELUFteTk0SXJTbmVmODlXMDQ?oc=5",
+        "summary": "Inside Wella Company's Global Supply Chain Leadership Team Supply Chain Digital Inside Wella Company's Global Supply Chain Leadership Team - Supply Chain Digital",
+        "published": "Mon, 07 Dec 2026 09:56:06 GMT",
+        "published_kst": "2026-12-07T18:56:06+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Power Transformer Market to Reach US$ 44.95 Billion by 2034 at 6.39% CAGR, Driven by Grid Modernization and Industrial Electrification | Exclusive Report by The Insight Partners - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oN0lDbHFlMG5wUnFrS0ZadFV1RDhIYVIyRWMyVHRoVFZVWnJFZXJZSTRibmhhZF8tcnFYVDF0b1lTOEpCTTNlTnFVRzVqbkc0dkVkU0FETzl4OTEzMVkwN1dn?oc=5",
+        "summary": "Power Transformer Market to Reach US$ 44.95 Billion by 2034 at 6.39% CAGR, Driven by Grid Modernization and Industrial Electrification | Exclusive Report by The Insight Partners Supply Chain Digital Power Transformer Market to Reach US$ 44.95 Billion by 2034 at 6.39% CAGR, Driven by Grid Modernization and Industrial Electrification | Exclusive Report by The Insight Partners - Supply Chain Digital",
+        "published": "Mon, 07 Dec 2026 07:37:00 GMT",
+        "published_kst": "2026-12-07T16:37:00+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2026"
+          "2034",
+          "6.39%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmJrdF9PUDEtNVllakpfYzhOcmtSUk9hZGotY0VaR3oyMlpoTFpRb3NIZE5WcHhzZFJiMEdNQlJ5MC0yR3lxa0VHR0FndUlOYXJ5RjdsUUQ3bER1NzFBRkNTeXBsWDVaYmNMSVFzdC1LXzRUT3NVekg1TzN3dUQ4bkFYRU9wSXB1VHVGUnB1aF9EMDNzMExkeHJHZThPQS0yQ2ZRTjBjZGtqQ1NHTUFqX1BCZi1VdjAxNEJ1NEs2cEJyZ3hSNzY0ZVdDclpwZw?oc=5",
-        "summary": "China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk Logistics Viewpoints China Is Exporting Its Economic Imbalance—and Global Supply Chains Are Absorbing the Risk - Logistics Viewpoints",
-        "published": "Sun, 06 Dec 2026 15:29:16 GMT",
-        "published_kst": "2026-12-07T00:29:16+09:00",
+        "title": "Vietnam a vital link in S Korea’s semiconductor supply chain: report - Vietnam Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdoR1o2bE44Y1MyZFhRTTFxcjNYSnBOWHNoSW5xMEN1NUNtWXhSRXhRTzRNZDZLZy04cFFRUFNvNmJhdnJpT09mTzA0M05iczBVLVAxRzN3ZFFRR1ZmeGd0N21Fbk9TRzg0cGp6aFlyQUs0cktvWVRvZTZPVzZPZzJuZTRka3haWlFSeG9mMjk5ODl5bWUzaGFB?oc=5",
+        "summary": "Vietnam a vital link in S Korea’s semiconductor supply chain: report Vietnam Economic Times Vietnam a vital link in S Korea’s semiconductor supply chain: report - Vietnam Economic Times",
+        "published": "Mon, 07 Dec 2026 07:00:00 GMT",
+        "published_kst": "2026-12-07T16:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -157,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks. says it disabled tanker trying to run Iran blockade as Hormuz talks stall / OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 한국세정신문 OECD, 韓 경제성장률 올해 3.8%·내년 3.1% 전망 - 한국세정신문 / PSA transforms supply chain operations with technology-led solutions Asian Business Review PSA transforms supply chain operations with technology-led solutions - Asian Business Review",
+  "wrap_summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock. Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round / 이준희 한국인터넷기자협회장, 국회의장 공로장 수상 열린뉴스통신 이준희 한국인터넷기자협회장, 국회의장 공로장 수상 - 열린뉴스통신 / Inside Wella Company's Global Supply Chain Leadership Team Supply Chain Digital Inside Wella Company's Global Supply Chain Leadership Team - Supply Chain Digital",
   "invest_summary": ""
 }
