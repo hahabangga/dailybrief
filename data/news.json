@@ -1,15 +1,40 @@
 {
-  "date": "2026-12-07",
-  "generated_at_utc": "2026-12-07T10:39:20Z",
-  "cutoff_kst": "2026-12-07T19:39:00+09:00",
+  "date": "2026-12-08",
+  "generated_at_utc": "2026-12-07T17:38:13Z",
+  "cutoff_kst": "2026-12-08T02:38:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+        "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+        "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250M fraud",
+        "published": "Mon, 07 Dec 2026 17:30:15 GMT",
+        "published_kst": "2026-12-08T02:30:15+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$250",
+          "2023"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House says DOJ has 'thoroughly vetted' using TikTok settlement funds for Trump's DC beautification projects - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVNqN1p2UG9ldlIxeTFfbnFsT19SdDFkY2tTZXhvSkpXSEFPejI5a0hBNVpZbkh4clpDcEJjRW9MalhHazdEYjU0LVcwcWFoUXE4MTN1eGNFQmpTNElNR1E5ak1vcFBvbWtzMnJoVEtmcVlFR21OakVFT2xMUW5pUkNxaVVoWGQwaDVRVDNTSldOd1NULThNUzJLbUhGcGxaS09Z0gGoAUFVX3lxTE5KZnZPRmk5NGx5QTFaRldBN195SWJ5SEpyV0cxTWNYYmZGUjd4aUVURGdtY19GX2oyYUhsbHlUYnQzN1JCVlNBOU1yUDhURnpfY2lhTG5IeExIR3VpRzIwVV8tWFJCdUpPeGZvUkJpTFA4QXZjeUxFVnEzSTBnb3dUQXgzQVVWbk5PZ0FMR0N0Y2JEUVY0VkI5M3dic1pRRXU0VmNUSTRUOQ?oc=5",
+        "summary": "White House says DOJ has 'thoroughly vetted' using TikTok settlement funds for Trump's DC beautification projects ABC News - Breaking News, Latest News and Videos White House says DOJ has 'thoroughly vetted' using TikTok settlement funds for Trump's DC beautification projects - ABC News - Breaking News, Latest News and Videos",
+        "published": "Mon, 07 Dec 2026 17:26:25 GMT",
+        "published_kst": "2026-12-08T02:26:25+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
         "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
         "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock. Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-        "published": "Mon, 07 Dec 2026 10:30:01 GMT",
-        "published_kst": "2026-12-07T19:30:01+09:00",
+        "published": "Mon, 07 Dec 2026 17:25:28 GMT",
+        "published_kst": "2026-12-08T02:25:28+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "$140",
@@ -19,128 +44,112 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-        "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-        "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom. Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-        "published": "Mon, 07 Dec 2026 10:25:36 GMT",
-        "published_kst": "2026-12-07T19:25:36+09:00",
+        "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+        "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+        "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation. SpaceX and Tesla terminate merger talks after valuation clash",
+        "published": "Mon, 07 Dec 2026 17:23:54 GMT",
+        "published_kst": "2026-12-08T02:23:54+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Dollar gives back some gains as traders turn to the Fed - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-        "summary": "Dollar gives back some gains as traders turn to the Fed Reuters Dollar gives back some gains as traders turn to the Fed - Reuters",
-        "published": "Mon, 07 Dec 2026 10:05:30 GMT",
-        "published_kst": "2026-12-07T19:05:30+09:00",
+        "title": "Smithsonian secretary says he ‘slow-walked’ all Trump White House demands - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR09yczdaLVVTdlhtNmVsRHBhU0VLUkNUMUVaODNud0JSQjEtSVAtV3JvSlN3VnhLY0lSZW9KYkJ6YXFCQkpEQkVzZW9rUlZod2RNTFZZX3FwT1JINUhuVld6SXlPeTVxT0xvU05XSDl3Tk81V2l6a0p5R29IYUo4ODdlNFcxMlhwQTFlbm96MzloVjJEckc3UGNTUjE4OEdWQjlPZlpQLWNSNDZvWDhHeFp6THlVUEdQbzFZalRkaFhIZ9IBxwFBVV95cUxNdTd1bFhtTnhWaGR1eHZUNGo0ME5TQUo3LWYwSmVVZmRYYUdudENuVndpUlY3UExicXkwb1JjTUhOcVAtZzFRc1hRSDRNUm0wQUdIbnFKazBuS1o3X1hhNGNVbV9oRjlhNGhqS0poQTF0dWMyRTA2OGVKUk1zZHhQTlEwNXI3R18yazY4aVVFa0ZtZ0tqTFNOWWRtdEw4TFdNUldRaVhKaVhrQVBLUW1DeThCazg3TWg4RXA1eE5OaUxYOHd4UmxB?oc=5",
+        "summary": "Smithsonian secretary says he ‘slow-walked’ all Trump White House demands The Hill Smithsonian secretary says he ‘slow-walked’ all Trump White House demands - The Hill",
+        "published": "Mon, 07 Dec 2026 16:53:00 GMT",
+        "published_kst": "2026-12-08T01:53:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-        "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-        "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S.",
-        "published": "Mon, 07 Dec 2026 09:54:25 GMT",
-        "published_kst": "2026-12-07T18:54:25+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
-        "summary": "inflation data: Crypto Week Ahead CoinDesk Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
-        "published": "Mon, 07 Dec 2026 09:53:15 GMT",
-        "published_kst": "2026-12-07T18:53:15+09:00",
+        "title": "US leisure jobs set for first nonrecession drop since the 1940s - Staffing Industry Analysts",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTjRrVlpPZ2lHRk1zd2F2YzBMRFBhQ09yeXVCcDh0empadVdzQ2hkblJGNk94bHhtczhyQmlrdDJCWklZSFQ2blA3OEg4YXN0a0txUzczQUxEb242dHV2ZHAzUUphM1ZmaWR0WHNJQW1HZ3dSMER0ZTQwWjVncjVnZnlsbmxXUEh5S0VDd1JVQ2wwVXdXel9vdVpVaVgtUkJaZlRQckRZN2VrTDNtc1I5Z01jbHBrbFl6d3Iw?oc=5",
+        "summary": "US leisure jobs set for first nonrecession drop since the 1940s Staffing Industry Analysts US leisure jobs set for first nonrecession drop since the 1940s - Staffing Industry Analysts",
+        "published": "Mon, 07 Dec 2026 16:50:49 GMT",
+        "published_kst": "2026-12-08T01:50:49+09:00",
         "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Karoline Leavitt Reportedly Lands 7-Figure Book Deal For Trump White House Memoir - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0gyM3dzVDM0OWpjcnRFa0ZKN29lWkswLTFQZE5PWUN4VGxKMW5uY0Ytby1Jd2VBc28xUDAyTlY4THpLb2l5X245aEVrSnlmeXBxTjBQMFZPUUo0amRHMVRfazE2NTNKem12c1JtYktmS2xWQ1Q2OUdXandBUl8tZkdMLW16UnJhN1E?oc=5",
-        "summary": "Karoline Leavitt Reportedly Lands 7-Figure Book Deal For Trump White House Memoir Yahoo Karoline Leavitt Reportedly Lands 7-Figure Book Deal For Trump White House Memoir - Yahoo",
-        "published": "Mon, 07 Dec 2026 08:28:14 GMT",
-        "published_kst": "2026-12-07T17:28:14+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "1940"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "이준희 한국인터넷기자협회장, 국회의장 공로장 수상 - 열린뉴스통신",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00c2lnOEpzNjJadmhBTjFseHB4OGRDVVoxSmJkdHpCWjNxa3hNVmhuM2hmS2xQcUx1TmZJcXM4QmxKMmxyaXNIMUtBT0ViRUJHS2hackZaY2xPQlpmOGlteTY3bEFldw?oc=5",
-        "summary": "이준희 한국인터넷기자협회장, 국회의장 공로장 수상 열린뉴스통신 이준희 한국인터넷기자협회장, 국회의장 공로장 수상 - 열린뉴스통신",
-        "published": "Mon, 07 Dec 2026 09:50:33 GMT",
-        "published_kst": "2026-12-07T18:50:33+09:00",
+        "title": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5keHpHdVQxZFdNRXV0d2dVVUNzZzNreGZNRVN1Vm5yNDN2R3N3clB4V1lsUVRVTWthYU1zV2ZDWFFtWUNvenBxRV9QT3c1cmx0UVJtUXJ4RExEUQ?oc=5",
+        "summary": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] 한국경제 테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제",
+        "published": "Mon, 07 Dec 2026 16:52:15 GMT",
+        "published_kst": "2026-12-08T01:52:15+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "10%",
+          "5%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "\"밤에도 멋진 데이트\"…뱀파이어도 반한 서울 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeTk4cWluUWE2T011V2VPUG5QenFBS1JYRWFCMmlvVEpPRTBYYnhkSHUyclZVbEh6Mk11bDJfYTctbUM1Q24zRC0yNUVJSzJlWkF6R2tsMzdDUQ?oc=5",
+        "summary": "\"밤에도 멋진 데이트\"…뱀파이어도 반한 서울 한국경제 \"밤에도 멋진 데이트\"…뱀파이어도 반한 서울 - 한국경제",
+        "published": "Mon, 07 Dec 2026 16:27:00 GMT",
+        "published_kst": "2026-12-08T01:27:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "유니세프 한국위원회, 아동·청소년 마음건강 목소리 국회로…“위기 징후 전부터 모든 아이의 마음 살펴야” - 월드장애인사랑뉴스",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55RldpYlBWVkZtakVheUt1ZnZCSklsVFhBR19GVDF5WVBuNFFrUTBhTkVZQTBDNEg4Ukx0YW1qdkNnSWNNbmEzLVUyNGZhTUFFRF9NYTFWWHUtbGs4SjhveWlOU3MtVTBTSVhxdUduNA?oc=5",
-        "summary": "유니세프 한국위원회, 아동·청소년 마음건강 목소리 국회로…“위기 징후 전부터 모든 아이의 마음 살펴야” 월드장애인사랑뉴스 유니세프 한국위원회, 아동·청소년 마음건강 목소리 국회로…“위기 징후 전부터 모든 아이의 마음 살펴야” - 월드장애인사랑뉴스",
-        "published": "Mon, 07 Dec 2026 09:35:45 GMT",
-        "published_kst": "2026-12-07T18:35:45+09:00",
+        "title": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUktLTmtHaUJQMU5EbUhkMXRjS2tNWmpQX2g5TkpyVURvamRjT19xMzhGeGdwc2lRdm0zOHg2NTJ3akN1Zk5qcEEtRHBGbW1lRlFITkFOQThkUQ?oc=5",
+        "summary": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운] 한국경제 머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운] - 한국경제",
+        "published": "Mon, 07 Dec 2026 15:59:48 GMT",
+        "published_kst": "2026-12-08T00:59:48+09:00",
         "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "'서울에도 생기나'…홍콩 야시장까지 찾아간 오세훈 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnSWZnSmp0OGo1bW5MZTZVTERubGNaeko0QUpWVkhWd2poa3VNUG13bWFKbFNmSWVwR3RwY25hM01mWnhpaWg3ZldVdHY3N3o2Sk9pd1dNOUhYdw?oc=5",
-        "summary": "'서울에도 생기나'…홍콩 야시장까지 찾아간 오세훈 한국경제 '서울에도 생기나'…홍콩 야시장까지 찾아간 오세훈 - 한국경제",
-        "published": "Mon, 07 Dec 2026 09:33:00 GMT",
-        "published_kst": "2026-12-07T18:33:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "11%"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "Inside Wella Company's Global Supply Chain Leadership Team - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkhEaXI0ald6cTJDSTdjTEJ0aXJ1VTJWWjhZSllydmJZVDNVZFI3eFFrM09EZWNraXRIdkNYU3FnVHZXekY3WDIwd2dic2FiemRLVWlZcXR2S19lRUJOOUhnSW5uMmFxazlXQ2hXcmVIUXFhS2NuQ3BjUnRJWThCY24ySU5DTHdzanJuUHJ1V0o1ZXBBbEc4c3RELUFteTk0SXJTbmVmODlXMDQ?oc=5",
-        "summary": "Inside Wella Company's Global Supply Chain Leadership Team Supply Chain Digital Inside Wella Company's Global Supply Chain Leadership Team - Supply Chain Digital",
-        "published": "Mon, 07 Dec 2026 09:56:06 GMT",
-        "published_kst": "2026-12-07T18:56:06+09:00",
+        "title": "\\Flying forward: Lessons learned from drone logistics in healthcare supply… - Supply Chain Management Review",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45bmFrYlJYTHQtUTZ1VWgyNUZRaU1rVWl5cmpadXVHOThxejRFelZBQ2dUVWtPZjhvdVNHYWJRODQ5dlNfZmtUUHUxOEpFeWZTMWp5ZU53aG5Na0s0VmUtN3JDVG94Y1Z5X2ZieWg3TEEtSGM?oc=5",
+        "summary": "\\Flying forward: Lessons learned from drone logistics in healthcare supply… Supply Chain Management Review \\Flying forward: Lessons learned from drone logistics in healthcare supply… - Supply Chain Management Review",
+        "published": "Mon, 07 Dec 2026 16:35:50 GMT",
+        "published_kst": "2026-12-08T01:35:50+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Power Transformer Market to Reach US$ 44.95 Billion by 2034 at 6.39% CAGR, Driven by Grid Modernization and Industrial Electrification | Exclusive Report by The Insight Partners - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oN0lDbHFlMG5wUnFrS0ZadFV1RDhIYVIyRWMyVHRoVFZVWnJFZXJZSTRibmhhZF8tcnFYVDF0b1lTOEpCTTNlTnFVRzVqbkc0dkVkU0FETzl4OTEzMVkwN1dn?oc=5",
-        "summary": "Power Transformer Market to Reach US$ 44.95 Billion by 2034 at 6.39% CAGR, Driven by Grid Modernization and Industrial Electrification | Exclusive Report by The Insight Partners Supply Chain Digital Power Transformer Market to Reach US$ 44.95 Billion by 2034 at 6.39% CAGR, Driven by Grid Modernization and Industrial Electrification | Exclusive Report by The Insight Partners - Supply Chain Digital",
-        "published": "Mon, 07 Dec 2026 07:37:00 GMT",
-        "published_kst": "2026-12-07T16:37:00+09:00",
+        "title": "LSP44 Named 2026 Top Tech Startup by Food Logistics, Supply & Demand Chain Executive - GlobeNewswire",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVWF3OFJFYUV6YWU0VXZjdnJ1NHc5dDA4R0tHVTQ0ckxJelNQYnZsOXRsb3prc2dlQ055OVdwdVIwMnRFUkdTRlRjaGtxVUFpSGQxYVJnbVJEeEpJN0g3WlVNa3YxeFN1RV9UdzhHVFAwYUxmb2M1NDVJSDJlWkJ5Yk9ubzVsM0RwSWc2cW91Y0VQN3BpOGdUZDBHM0pWMGkyQXZHaUlxXzdYaFA4TmM1bHZrTXk0bWhGT0NjMWI0bmZMRFFqQ1JiMnI1Q0w5TnpVSTNuWkNmendZNjVFZEJGLU1HN204UUlI?oc=5",
+        "summary": "LSP44 Named 2026 Top Tech Startup by Food Logistics, Supply & Demand Chain Executive GlobeNewswire LSP44 Named 2026 Top Tech Startup by Food Logistics, Supply & Demand Chain Executive - GlobeNewswire",
+        "published": "Mon, 07 Dec 2026 16:20:39 GMT",
+        "published_kst": "2026-12-08T01:20:39+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2034",
-          "6.39%"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Vietnam a vital link in S Korea’s semiconductor supply chain: report - Vietnam Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdoR1o2bE44Y1MyZFhRTTFxcjNYSnBOWHNoSW5xMEN1NUNtWXhSRXhRTzRNZDZLZy04cFFRUFNvNmJhdnJpT09mTzA0M05iczBVLVAxRzN3ZFFRR1ZmeGd0N21Fbk9TRzg0cGp6aFlyQUs0cktvWVRvZTZPVzZPZzJuZTRka3haWlFSeG9mMjk5ODl5bWUzaGFB?oc=5",
-        "summary": "Vietnam a vital link in S Korea’s semiconductor supply chain: report Vietnam Economic Times Vietnam a vital link in S Korea’s semiconductor supply chain: report - Vietnam Economic Times",
-        "published": "Mon, 07 Dec 2026 07:00:00 GMT",
-        "published_kst": "2026-12-07T16:00:00+09:00",
+        "title": "Celonis on The future of AI-refined supply chain, data - IT Brief UK",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3FOSTZlQnFkUnNhMXFMdkR4aGhvVDU2cFNsY2p4WDE0WERjSVZudENiTzRKeU1ZMHBGLUxSV1M0TUltalhTMnR6WU9MbXA3YjlfUVRsMFh6NU5QN3hZZE1XSTNzXzRQcTlOLTUwUzVJckloSGlDS250aHJzSlFCbk05M015RjlW?oc=5",
+        "summary": "Celonis on The future of AI-refined supply chain, data IT Brief UK Celonis on The future of AI-refined supply chain, data - IT Brief UK",
+        "published": "Mon, 07 Dec 2026 16:20:00 GMT",
+        "published_kst": "2026-12-08T01:20:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +157,6 @@
       }
     ]
   },
-  "wrap_summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock. Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round / 이준희 한국인터넷기자협회장, 국회의장 공로장 수상 열린뉴스통신 이준희 한국인터넷기자협회장, 국회의장 공로장 수상 - 열린뉴스통신 / Inside Wella Company's Global Supply Chain Leadership Team Supply Chain Digital Inside Wella Company's Global Supply Chain Leadership Team - Supply Chain Digital",
+  "wrap_summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250M fraud / 테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] 한국경제 테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운] - 한국경제 / \\Flying forward: Lessons learned from drone logistics in healthcare supply… Supply Chain Management Review \\Flying forward: Lessons learned from drone logistics in healthcare supply… - Supply Chain Management Review",
   "invest_summary": ""
 }
