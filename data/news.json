@@ -1,49 +1,16 @@
 {
   "date": "2026-12-09",
-  "generated_at_utc": "2026-12-08T17:15:03Z",
-  "cutoff_kst": "2026-12-09T02:15:00+09:00",
+  "generated_at_utc": "2026-12-08T21:50:24Z",
+  "cutoff_kst": "2026-12-09T06:50:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-        "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued. Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "published": "Tue, 08 Dec 2026 17:13:26 GMT",
-        "published_kst": "2026-12-09T02:13:26+09:00",
+        "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+        "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+        "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter. Stocks are in a rocky patch as 2026 winds down.",
+        "published": "Tue, 08 Dec 2026 21:49:12 GMT",
+        "published_kst": "2026-12-09T06:49:12+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-        "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-        "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China. Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-        "published": "Tue, 08 Dec 2026 16:59:24 GMT",
-        "published_kst": "2026-12-09T01:59:24+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-        "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-        "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
-        "published": "Tue, 08 Dec 2026 16:58:06 GMT",
-        "published_kst": "2026-12-09T01:58:06+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "U.S. cargo and passenger airlines gained 21,812 jobs in October 2026 - American Journal of Transportation",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3FhVFBKSmlSdlRucFdROE14Y2hhRHJxbU8ycjF1SnpPVkdnbW4yN2VKYzRqdWZfclFGMWtuWUF4M1ZxM194NzFLbDlLbTQwdy16U3RZZ3MxMGxidlN1alpyT0daaW11MWg5RDNRNFRTZER2OVA4YzhpeXZ4SVFmOXB3aHN6bnR6QWtvT1dURGxfdEhRcm5r?oc=5",
-        "summary": "cargo and passenger airlines gained 21,812 jobs in October 2026 American Journal of Transportation U.S.",
-        "published": "Tue, 08 Dec 2026 16:43:00 GMT",
-        "published_kst": "2026-12-09T01:43:00+09:00",
-        "domain": "google.com",
         "key_figures": [
           "2026"
         ],
@@ -51,25 +18,58 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Video: Is the White House Misusing TikTok Settlement Money? - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtNcjNUdVp6MnJKVmJmVWQwWW84NWNzX1Etem1MazJzTUJPM2UwNHJyaGlzODcwbUlucTlmZmlyMnZ2dTFBWUg0cUhjend0UzVpSnd2bjdwUUdDQ19nN2xHQlptbTdEV3JRRFZ4dlAxUXN2bVZtNXRXamFJLS1NOFhnczdqSFM5ZE1jclpMcjMzbDlWWE5fYzU0VGk4eHVPcDdZTDdPRGs2WHVUZmdaakJ5Z3ZMcGxhWDVKTWdR?oc=5",
-        "summary": "The New York Times Video: Is the White House Misusing TikTok Settlement Money? - The New York Times",
-        "published": "Tue, 08 Dec 2026 15:56:15 GMT",
-        "published_kst": "2026-12-09T00:56:15+09:00",
+        "title": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0NrYm0taGNZb1JvcTZKVzJ3LXJYVENvWlBJMDhYQVQ1MU41QUZvTEQwX3didDNzc1V4ZkV2eV9RR2ZaTE5QZHdMcFVSVTBBMUsyQkVEOXA5S29xZnhOaS01czZOTFFfLV9GTDRTTVp2MTZ1WDRlb0U1MG8yd3poZ29iNnV3YU1fRExtZTF2dmF2NzA3dWQzN2hiWGFITUN3alNaVzh2S0M1LXktSEtuTmhValYxOGZ5eWR6VEpSMTRCcUU?oc=5",
+        "summary": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama The Washington Post UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama - The Washington Post",
+        "published": "Tue, 08 Dec 2026 21:49:00 GMT",
+        "published_kst": "2026-12-09T06:49:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Left-wing standard bearer AOC chooses Senate over White House for 2028 - The Times",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVRLcGhnd295SnFzaDdyWVNWdjI5Z2VHcDlCYWhDR0s3MGFac19OMnJNQzFTeFZ1WXFma2Q1V01NUG1yMTBEMDJXYWVNWF9ZYjNXdUwzZ3I1Ym9KZ0twaU9RUkl4bGh0VTQ0RlBpRE9mNjhseGRmSlVVS3NicGloT3VnYmVCajJGdnF1cFdYelFfTXF0cTV3YWROWWQ2SWdRZ1hvbVZ2UEJqeklK?oc=5",
-        "summary": "Left-wing standard bearer AOC chooses Senate over White House for 2028 The Times Left-wing standard bearer AOC chooses Senate over White House for 2028 - The Times",
-        "published": "Tue, 08 Dec 2026 15:20:16 GMT",
-        "published_kst": "2026-12-09T00:20:16+09:00",
+        "title": "Congress scrambles to avoid government shutdown looming days away",
+        "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "summary": "The House and Senate are on different pages with the U.S. Congress scrambles to avoid government shutdown looming days away",
+        "published": "Tue, 08 Dec 2026 21:38:30 GMT",
+        "published_kst": "2026-12-09T06:38:30+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Lululemon says it will exit footwear category, reports declining sales",
+        "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+        "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business. Lululemon says it will exit footwear category, reports declining sales",
+        "published": "Tue, 08 Dec 2026 21:36:51 GMT",
+        "published_kst": "2026-12-09T06:36:51+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US stocks advance ahead of Fed decision - Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSDFWU3ZCRmNkUEZ1NEpMLUQwNS1jMkdSbjRveWg4U1JjTUpyYWQwQ1hJaGk1QV9rbkJLSmtoaVR2a1ppNzhFSXNzNjhMc0U3Y1VDOFZYZTd0ck1OMTI5MkZydm1YTjR2UFFRbl9vSUxYXzZtMl9CVVY4YzdBOEFldldn?oc=5",
+        "summary": "US stocks advance ahead of Fed decision Yahoo Finance Singapore US stocks advance ahead of Fed decision - Yahoo Finance Singapore",
+        "published": "Tue, 08 Dec 2026 21:33:53 GMT",
+        "published_kst": "2026-12-09T06:33:53+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts - Los Cerritos Community News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOU5NYXpQZkkxNUlkTEREMURXbnBQeTFYRmhIZzdHZ1ZKUUU3dGZOTURmY0pJZWFmYmlqaG41Mk00ZFlaTXpTTG5pVF9sajhZeThMR2xiY25kckdta0YxM21FZGpzTU4wbjllU3liQTZOZ3dqSUFTNHZCWXpudTFRX0puOU5xaEd3MEJzeGpGUGw5elE3WTRpN1JUdW9xYWN2WHBjZklrQnNTTzRxaU5qUDl1WlhJX2JNeW92YjRzLU1XaEVHaTZ5Rw?oc=5",
+        "summary": "US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts Los Cerritos Community News US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts - Los Cerritos Community News",
+        "published": "Tue, 08 Dec 2026 21:30:01 GMT",
+        "published_kst": "2026-12-09T06:30:01+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2028"
+          "2027"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -77,35 +77,33 @@
     ],
     "kr": [
       {
-        "title": "한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 - 쉬핑뉴스넷",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TLVhib3ZXeDI1Mkdtbl90WFh4aTNHbkxhNXRSNTRxbXpQc0pjTGVsbXo4ODM0WUlYOURZZEVDMzhHWERWWlpkT25QU0IzZDlsazF0UllVT3d3bzNQX0UwZ1F3YUlicEdTUEc4cVhpVnVoU0E?oc=5",
-        "summary": "한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 쉬핑뉴스넷 한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 - 쉬핑뉴스넷",
-        "published": "Tue, 08 Dec 2026 16:31:45 GMT",
-        "published_kst": "2026-12-09T01:31:45+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yWUxMemU1RWlvMTQyQjg5R3lnbGwxdnN5NWZ1UWxBdjF5VlVPSlZuTGVJd3kzY2RfSjZhcDgyX3A3ai16UnJZLUVaWFRaeGJPblo5UVJHczVKZw?oc=5",
-        "summary": "[백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' 한국경제 [백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' - 한국경제",
-        "published": "Tue, 08 Dec 2026 16:14:00 GMT",
-        "published_kst": "2026-12-09T01:14:00+09:00",
+        "title": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoczQyczhrSDkyLW9UY1lBQmF1ZGFHX1FRNUZhX3FUNzhEZVVBTzJoSVc5eW9Jd296dl9iTFBfd2FBSWhuWE4wR0lxaG9JOFY3bjhxREhaTndLZw?oc=5",
+        "summary": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] 한국경제 \"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] - 한국경제",
+        "published": "Tue, 08 Dec 2026 21:30:11 GMT",
+        "published_kst": "2026-12-09T06:30:11+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "\"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zS3IyNU1hbjREWlg3TmxpR2xIWXJtaDFlQnFtVDhOM2FnWHl0dkgzTjlydUFNazl1TktCXzVvR01aT09ZQTFJWHVLS0hmUUltYmVJcjRaWXVxUQ?oc=5",
-        "summary": "\"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다 한국경제 \"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다 - 한국경제",
-        "published": "Tue, 08 Dec 2026 16:03:00 GMT",
-        "published_kst": "2026-12-09T01:03:00+09:00",
+        "title": "서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcFVpdFdyYVNVWEdaMmJSWTdkbnZCcTFjb0lBdHl3NFZXdFdqcFNMU0Q5VnhTb09PN3I4WExQdW5NbWpsMi1IakJsNzRGbU50ZGpKOWJVc3hLdw?oc=5",
+        "summary": "서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] 한국경제 서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] - 한국경제",
+        "published": "Tue, 08 Dec 2026 21:30:08 GMT",
+        "published_kst": "2026-12-09T06:30:08+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목? [박신영의 개장전 요것만] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ZmYwblNLSVpjNFM5SG1MOHpqU0stMlVWSzlyQnJkeUNQRzNxc0hhTTZVVW9tcDNxc2hIeW5IamRiRGFjSGc1TjVTRWRTcVl6QUVRaGlPaU5RQQ?oc=5",
+        "summary": "[박신영의 개장전 요것만] 한국경제 \"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목? \"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목?",
+        "published": "Tue, 08 Dec 2026 21:06:00 GMT",
+        "published_kst": "2026-12-09T06:06:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -114,33 +112,33 @@
     ],
     "world": [
       {
-        "title": "US has proved world can live without Iranian oil, Bessent says in new sanctions push - Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeHJpXzZhSmlBZUhtMDI4ZzFZQUstdFlGOG90MVZVUmcwci1VWl9YRldsSXBfNWgwWnhJTjNxSXNmQ1JURFUzX2lhMlgyTDhKOGxteWkzLS1aOE9WNDJySk1HUEIybVg1RGZDVXdDQTNkYTN6QmxDZ2t0eTZDUXhHbFlzdU1ZY2t2WmVrZjBYQmRiUC0yN0huV084S1M3aEZaS3FSMkF2azJKNFlUOW9DWnpfQURLMzhDRXhlNjROQWFBWG5BNzNER1BHTVVQT1Ztc3hWNjBVWG44cVNmQXVyclk2c1dnOS1CX3l6a2V3?oc=5",
-        "summary": "US has proved world can live without Iranian oil, Bessent says in new sanctions push Washington Examiner US has proved world can live without Iranian oil, Bessent says in new sanctions push - Washington Examiner",
-        "published": "Tue, 08 Dec 2026 17:11:31 GMT",
-        "published_kst": "2026-12-09T02:11:31+09:00",
+        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Temple Daily Telegram",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMG9nM3dPb1E2d253Y1NTVVI4dGwwanJZY3hrRTVYMzlCWjBnQVNxX05xdFhKUVhpZ1NtdHdJWXhZSEE2d2FHNTRLU3RGdXl6aXlBRE8yZXAteHBXVWVidlBHSU56OURTMEluRFE0R2p1WUxFMHJRM1RHN1NLM1hIZGpsejk2LWo0X1h3Q1Y4TjRBVzBIYmc?oc=5",
+        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic Temple Daily Telegram US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Temple Daily Telegram",
+        "published": "Tue, 08 Dec 2026 21:05:08 GMT",
+        "published_kst": "2026-12-09T06:05:08+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Port Freeport breaks ground on Cross-Dock #2 to expand cold chain capabilities - American Journal of Transportation",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGpteFliTTZKM1daYjJrYlZRclpfQzRhVS1EMGZVNEkwcm45MjV4LW1WUUtWdDNTOVFRejhMcGxsLUpzQ0xyUWduNzFEcGhEaGhSQ2k0cGlwYW1HUzAyNGlzRVpQeVFBaVBIcEpjaGtEVXUtWV9lZ3RWb20zTmthODllVnZ0ZG1zYW53OS12cWRObk5CX2dON1RXRnNUTDZ2SXFWYmh3?oc=5",
-        "summary": "Port Freeport breaks ground on Cross-Dock #2 to expand cold chain capabilities American Journal of Transportation Port Freeport breaks ground on Cross-Dock #2 to expand cold chain capabilities - American Journal of Transportation",
-        "published": "Tue, 08 Dec 2026 17:07:50 GMT",
-        "published_kst": "2026-12-09T02:07:50+09:00",
+        "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+        "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport Reuters Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+        "published": "Tue, 08 Dec 2026 20:54:29 GMT",
+        "published_kst": "2026-12-09T05:54:29+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Pakistan says Reko Diq attackers targeted foreigners to disrupt global supply chain - Arab News PK",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclZySEJrWGhWNWFUakZoWHZYSXh0X20xVXZQNXAzcjVuN0FPN19fMVliY2dNczJadHNYTi1icWZxN19BQVZaU0pWaXdCcHRrWkRWSG0tMTN5Q3FTS0UtZlZrM0tGWWhVRTQ2YjR2WmtsR2Z0UE9ubWhKYlVWRnZsNEpvZmlqaVFaVTNzNmpaQTFOVzg3Q1R6NTFrS0tBendTaFkxWDV1RmR5ODRtaFowR1RsQzh1SkVYREE5UnZWYm41dw?oc=5",
-        "summary": "Pakistan says Reko Diq attackers targeted foreigners to disrupt global supply chain Arab News PK Pakistan says Reko Diq attackers targeted foreigners to disrupt global supply chain - Arab News PK",
-        "published": "Tue, 08 Dec 2026 17:07:45 GMT",
-        "published_kst": "2026-12-09T02:07:45+09:00",
+        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Sentinel Colorado",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjhCR2l3ZE9jUzRrdURsV2ZzTGFNWGtxZVVReEJmMTcxcmh5NWpMdGFTeWxiOWVYNENaZTgtWjBrUmVuUW1lOWZTSkhBWDU1dFJKMlRJVGdhYXZFMGRtdkNPYnk1dWR5MXJrSTNKeGJpV2hfZlp6TnUxVFQwUGw2YXVISG1HeEJzZWEzZVVxV3hrQjUzSFNHWTZ4cmozUlBzam9aczdsMi1BVVRhalVXRWFuanlpN0NmR3ZfU0RwNXBCemZNTmpyWnJfZlFXNmJLZVZmaGlpNmV1WGc?oc=5",
+        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic Sentinel Colorado US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Sentinel Colorado",
+        "published": "Tue, 08 Dec 2026 20:46:50 GMT",
+        "published_kst": "2026-12-09T05:46:50+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +146,6 @@
       }
     ]
   },
-  "wrap_summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued. Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation / 한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 쉬핑뉴스넷 한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 - 쉬핑뉴스넷 / US has proved world can live without Iranian oil, Bessent says in new sanctions push Washington Examiner US has proved world can live without Iranian oil, Bessent says in new sanctions push - Washington Examiner",
+  "wrap_summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter. Stocks are in a rocky patch as 2026 winds down. / \"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] 한국경제 \"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] - 한국경제 / US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic Temple Daily Telegram US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Temple Daily Telegram",
   "invest_summary": ""
 }
