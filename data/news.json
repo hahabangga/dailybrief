@@ -1,118 +1,48 @@
 {
-  "date": "2026-12-08",
-  "generated_at_utc": "2026-12-08T12:30:43Z",
-  "cutoff_kst": "2026-12-08T21:30:00+09:00",
+  "date": "2026-12-09",
+  "generated_at_utc": "2026-12-08T17:15:03Z",
+  "cutoff_kst": "2026-12-09T02:15:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-        "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-        "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. Fed survey: After a December hike, inflation worries point to another one by spring",
-        "published": "Tue, 08 Dec 2026 12:23:41 GMT",
-        "published_kst": "2026-12-08T21:23:41+09:00",
+        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued. Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "published": "Tue, 08 Dec 2026 17:13:26 GMT",
+        "published_kst": "2026-12-09T02:13:26+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-        "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-        "summary": "service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-        "published": "Tue, 08 Dec 2026 12:21:07 GMT",
-        "published_kst": "2026-12-08T21:21:07+09:00",
+        "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China. Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+        "published": "Tue, 08 Dec 2026 16:59:24 GMT",
+        "published_kst": "2026-12-09T01:59:24+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-        "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-        "summary": "The new chairman wants to reshape how the Fed debates and communicates. Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-        "published": "Tue, 08 Dec 2026 12:19:50 GMT",
-        "published_kst": "2026-12-08T21:19:50+09:00",
+        "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+        "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+        "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+        "published": "Tue, 08 Dec 2026 16:58:06 GMT",
+        "published_kst": "2026-12-09T01:58:06+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Audi U.S. Plant Can’t Be Blocked to Save German Jobs, VW Labor Chief Says - Electric Vehicles",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3NXdTA4NWFuNTZJRTZreXN0dWVBX0dNdHNmWHJ3RkltN1JWeWxFZ2ROendlOHE4LVBPSk52anM2MnN2TEh6eEZvbGZYb0RrYmZ2SWM0STZocXBjQ0duMGZRS0lpcXRYeHBsbHFPbTFVSmc3ajF5dVVPZjdPSExQcGw4V1ljVi1neDhLdTFoeUFfSDA1a1F2TVl1aGp3SmRibG5TU01HOEtGWnIxbFBxVXVtRGg?oc=5",
-        "summary": "Plant Can’t Be Blocked to Save German Jobs, VW Labor Chief Says Electric Vehicles Audi U.S.",
-        "published": "Tue, 08 Dec 2026 11:59:00 GMT",
-        "published_kst": "2026-12-08T20:59:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "The new White House press secretary and the missing 600K - Popular Information | Judd Legum",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uTllOQlU5OFJMQThfdGxGVFBNbnJoRkt6aXhXRm9IYzRRMGlxTnRxSlpkc1dEN0loMkN1TUxjemhfd01PeHFJSDUtWXMwM3JMbGVEQmY5VDZBaDZoa25GUE9iZFBqTWNWU1E?oc=5",
-        "summary": "The new White House press secretary and the missing 600K Popular Information | Judd Legum The new White House press secretary and the missing 600K - Popular Information | Judd Legum",
-        "published": "Tue, 08 Dec 2026 11:30:49 GMT",
-        "published_kst": "2026-12-08T20:30:49+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "U.S. Futures Gain as AI Stocks Rebound; FOMC Meeting on Tap - Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGN2YThXVEtDSm9mbjdMaWR5dmFmVDhrVE84LXFsak80dnc0bUZtem9NTmJxTy1LOVlFS0Rid2YtS1pyRjdfWEN4VnIwdG9uY3NMUTVaTmdqN281NHJEeFY0YWVIYWpfbmVYaUtPaUFMREVwbmQ0NU90OGQxNjJPbjdkR014SGhIRDFVaHFqbDVDYVQ0NWt3M0tnMm91OUNDeDhz?oc=5",
-        "summary": "Futures Gain as AI Stocks Rebound; FOMC Meeting on Tap Barchart.com U.S.",
-        "published": "Tue, 08 Dec 2026 11:29:47 GMT",
-        "published_kst": "2026-12-08T20:29:47+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "kr": [
-      {
-        "title": "한은총재 - 매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2ajlXakt2REt3WktWSmRIT3BuVXZlMEY1SXJjRUV2M2NkWnJKbEhlQ3RucmJBdEtQUXpCcGNiaHFIRjllRlpGTEd4cjhncURyeVE?oc=5",
-        "summary": "한은총재 매일경제 마켓 한은총재 - 매일경제 마켓",
-        "published": "Tue, 08 Dec 2026 11:47:22 GMT",
-        "published_kst": "2026-12-08T20:47:22+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "시비쿠스 모니터 한국 68점 뜯어보니…온라인 규제·집회 제재가 발목 - OBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RYXZjQ2NBbkh0aS1UMWpOWDUyRFZhUHFPaTBkQXQ4ZXcycG16ZzZHTm9oekhacENtbTFfWXBtd21fb0RMUklyQUQteVpGeGFBVWpTS3B2VVJtVzFQZE8tR1lRMzlGTng2QlE?oc=5",
-        "summary": "시비쿠스 모니터 한국 68점 뜯어보니…온라인 규제·집회 제재가 발목 OBC 뉴스 시비쿠스 모니터 한국 68점 뜯어보니…온라인 규제·집회 제재가 발목 - OBC 뉴스",
-        "published": "Tue, 08 Dec 2026 11:25:09 GMT",
-        "published_kst": "2026-12-08T20:25:09+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "박용진 \"비대면진료 규제, 출발점도 도착점도 국민이어야\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbTB3Tk8wa21wbWZHZDk1VklsX2VNV1VpVjJYbWtrLVNDdXYzRzc1V0s3LW9XeWZxSlZHaExOSTFZeEFua2EyckJFdXBkTHBjQ3RRVC1MQ1N3UQ?oc=5",
-        "summary": "박용진 \"비대면진료 규제, 출발점도 도착점도 국민이어야\" 한국경제 박용진 \"비대면진료 규제, 출발점도 도착점도 국민이어야\" - 한국경제",
-        "published": "Tue, 08 Dec 2026 11:22:21 GMT",
-        "published_kst": "2026-12-08T20:22:21+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
-      {
-        "title": "Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2V6M0c4blRES2JUX2l6Smh2c3F6YUJveFNIYXBkOVlmZjN6R1N2SWl4Z3I4YmxQdDdsbENILWJkOXRZdFpjWnFJNGNOY19ONmxBLWFod3pROGJsaXp2X1IxOVh5M1BaQVNwQnhZaEZMeGdNeG5la3pqaDJHUnNVOHRKa1lxRC1Wd3ozR3BtVkprX0Q0Mm9DOE9xRHFLUldXSVBNZ3RmVFVvYkRsOW9ncGdrZw?oc=5",
-        "summary": "Black Week 2026: DHL Explores AI and Ecommerce Impact Supply Chain Digital Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
-        "published": "Tue, 08 Dec 2026 10:18:59 GMT",
-        "published_kst": "2026-12-08T19:18:59+09:00",
+        "title": "U.S. cargo and passenger airlines gained 21,812 jobs in October 2026 - American Journal of Transportation",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3FhVFBKSmlSdlRucFdROE14Y2hhRHJxbU8ycjF1SnpPVkdnbW4yN2VKYzRqdWZfclFGMWtuWUF4M1ZxM194NzFLbDlLbTQwdy16U3RZZ3MxMGxidlN1alpyT0daaW11MWg5RDNRNFRTZER2OVA4YzhpeXZ4SVFmOXB3aHN6bnR6QWtvT1dURGxfdEhRcm5r?oc=5",
+        "summary": "cargo and passenger airlines gained 21,812 jobs in October 2026 American Journal of Transportation U.S.",
+        "published": "Tue, 08 Dec 2026 16:43:00 GMT",
+        "published_kst": "2026-12-09T01:43:00+09:00",
         "domain": "google.com",
         "key_figures": [
           "2026"
@@ -121,22 +51,96 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "LG Energy Cyberattack Raises Risks After Production Stoppage - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUdvNWd5bkdiUUg3NWVzWmNkQ3NJSjdXRU1yNWViSWNQUzRqUkRMX1RLTmxrMXp5akhhSWtBZkIyQWExcm5kMnF1OXh2YjVhbTU4Z0NwMVczVEdZemo1Y0RIOUFPYnBiZ3V2bWdSRWVfZ0stX0NKX3pLYWlKQktMQm5wWWc5VUM0S2dKZl9sNjlERTFHZXZIOHBESEFDdDIxUllSOENRU1N1N3FpVXhMb3Z5U2htQ2V3OUF3WU9DM1lzUFFZdnhlVw?oc=5",
-        "summary": "LG Energy Cyberattack Raises Risks After Production Stoppage Supply Chain Digital LG Energy Cyberattack Raises Risks After Production Stoppage - Supply Chain Digital",
-        "published": "Tue, 08 Dec 2026 09:59:58 GMT",
-        "published_kst": "2026-12-08T18:59:58+09:00",
+        "title": "Video: Is the White House Misusing TikTok Settlement Money? - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtNcjNUdVp6MnJKVmJmVWQwWW84NWNzX1Etem1MazJzTUJPM2UwNHJyaGlzODcwbUlucTlmZmlyMnZ2dTFBWUg0cUhjend0UzVpSnd2bjdwUUdDQ19nN2xHQlptbTdEV3JRRFZ4dlAxUXN2bVZtNXRXamFJLS1NOFhnczdqSFM5ZE1jclpMcjMzbDlWWE5fYzU0VGk4eHVPcDdZTDdPRGs2WHVUZmdaakJ5Z3ZMcGxhWDVKTWdR?oc=5",
+        "summary": "The New York Times Video: Is the White House Misusing TikTok Settlement Money? - The New York Times",
+        "published": "Tue, 08 Dec 2026 15:56:15 GMT",
+        "published_kst": "2026-12-09T00:56:15+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Human + AI Augmentation: The Future of Supply Chain Management - Supply & Demand Chain Executive",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzdQbWtZVG1vdjA2V2R5TTYwV2FhRUpfM244WGpnNVM4VXFRN0Y2ZmRJaHprWWNFWWtYck9vcUpobndWVkNFWVdQM2NDdXVTNHlzejJ4UlpobldyV3VsTEhwTU1ZREhDVXo2UHBfVmNlcFJJUUJpMUZVdmZBYUZIcUczTmpCRGRzZ1drSHpKSDN1dVVHbGNPWl9uTnpfUUUzWmhQRWNOeU1fd1VabC1PUkFIblFUeUdvN1g5Y0ZNWlJRclZTbWFPanJDTEcyTW1wMzB4QUdWcXRZSE5ZbW5zSA?oc=5",
-        "summary": "Human + AI Augmentation: The Future of Supply Chain Management Supply & Demand Chain Executive Human + AI Augmentation: The Future of Supply Chain Management - Supply & Demand Chain Executive",
-        "published": "Tue, 08 Dec 2026 09:48:13 GMT",
-        "published_kst": "2026-12-08T18:48:13+09:00",
+        "title": "Left-wing standard bearer AOC chooses Senate over White House for 2028 - The Times",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVRLcGhnd295SnFzaDdyWVNWdjI5Z2VHcDlCYWhDR0s3MGFac19OMnJNQzFTeFZ1WXFma2Q1V01NUG1yMTBEMDJXYWVNWF9ZYjNXdUwzZ3I1Ym9KZ0twaU9RUkl4bGh0VTQ0RlBpRE9mNjhseGRmSlVVS3NicGloT3VnYmVCajJGdnF1cFdYelFfTXF0cTV3YWROWWQ2SWdRZ1hvbVZ2UEJqeklK?oc=5",
+        "summary": "Left-wing standard bearer AOC chooses Senate over White House for 2028 The Times Left-wing standard bearer AOC chooses Senate over White House for 2028 - The Times",
+        "published": "Tue, 08 Dec 2026 15:20:16 GMT",
+        "published_kst": "2026-12-09T00:20:16+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2028"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "kr": [
+      {
+        "title": "한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 - 쉬핑뉴스넷",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TLVhib3ZXeDI1Mkdtbl90WFh4aTNHbkxhNXRSNTRxbXpQc0pjTGVsbXo4ODM0WUlYOURZZEVDMzhHWERWWlpkT25QU0IzZDlsazF0UllVT3d3bzNQX0UwZ1F3YUlicEdTUEc4cVhpVnVoU0E?oc=5",
+        "summary": "한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 쉬핑뉴스넷 한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 - 쉬핑뉴스넷",
+        "published": "Tue, 08 Dec 2026 16:31:45 GMT",
+        "published_kst": "2026-12-09T01:31:45+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yWUxMemU1RWlvMTQyQjg5R3lnbGwxdnN5NWZ1UWxBdjF5VlVPSlZuTGVJd3kzY2RfSjZhcDgyX3A3ai16UnJZLUVaWFRaeGJPblo5UVJHczVKZw?oc=5",
+        "summary": "[백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' 한국경제 [백광엽 칼럼] 거액주주, 한국 경제의 '숨은 빌런' - 한국경제",
+        "published": "Tue, 08 Dec 2026 16:14:00 GMT",
+        "published_kst": "2026-12-09T01:14:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "\"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zS3IyNU1hbjREWlg3TmxpR2xIWXJtaDFlQnFtVDhOM2FnWHl0dkgzTjlydUFNazl1TktCXzVvR01aT09ZQTFJWHVLS0hmUUltYmVJcjRaWXVxUQ?oc=5",
+        "summary": "\"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다 한국경제 \"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다 - 한국경제",
+        "published": "Tue, 08 Dec 2026 16:03:00 GMT",
+        "published_kst": "2026-12-09T01:03:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "world": [
+      {
+        "title": "US has proved world can live without Iranian oil, Bessent says in new sanctions push - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeHJpXzZhSmlBZUhtMDI4ZzFZQUstdFlGOG90MVZVUmcwci1VWl9YRldsSXBfNWgwWnhJTjNxSXNmQ1JURFUzX2lhMlgyTDhKOGxteWkzLS1aOE9WNDJySk1HUEIybVg1RGZDVXdDQTNkYTN6QmxDZ2t0eTZDUXhHbFlzdU1ZY2t2WmVrZjBYQmRiUC0yN0huV084S1M3aEZaS3FSMkF2azJKNFlUOW9DWnpfQURLMzhDRXhlNjROQWFBWG5BNzNER1BHTVVQT1Ztc3hWNjBVWG44cVNmQXVyclk2c1dnOS1CX3l6a2V3?oc=5",
+        "summary": "US has proved world can live without Iranian oil, Bessent says in new sanctions push Washington Examiner US has proved world can live without Iranian oil, Bessent says in new sanctions push - Washington Examiner",
+        "published": "Tue, 08 Dec 2026 17:11:31 GMT",
+        "published_kst": "2026-12-09T02:11:31+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Port Freeport breaks ground on Cross-Dock #2 to expand cold chain capabilities - American Journal of Transportation",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGpteFliTTZKM1daYjJrYlZRclpfQzRhVS1EMGZVNEkwcm45MjV4LW1WUUtWdDNTOVFRejhMcGxsLUpzQ0xyUWduNzFEcGhEaGhSQ2k0cGlwYW1HUzAyNGlzRVpQeVFBaVBIcEpjaGtEVXUtWV9lZ3RWb20zTmthODllVnZ0ZG1zYW53OS12cWRObk5CX2dON1RXRnNUTDZ2SXFWYmh3?oc=5",
+        "summary": "Port Freeport breaks ground on Cross-Dock #2 to expand cold chain capabilities American Journal of Transportation Port Freeport breaks ground on Cross-Dock #2 to expand cold chain capabilities - American Journal of Transportation",
+        "published": "Tue, 08 Dec 2026 17:07:50 GMT",
+        "published_kst": "2026-12-09T02:07:50+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Pakistan says Reko Diq attackers targeted foreigners to disrupt global supply chain - Arab News PK",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclZySEJrWGhWNWFUakZoWHZYSXh0X20xVXZQNXAzcjVuN0FPN19fMVliY2dNczJadHNYTi1icWZxN19BQVZaU0pWaXdCcHRrWkRWSG0tMTN5Q3FTS0UtZlZrM0tGWWhVRTQ2YjR2WmtsR2Z0UE9ubWhKYlVWRnZsNEpvZmlqaVFaVTNzNmpaQTFOVzg3Q1R6NTFrS0tBendTaFkxWDV1RmR5ODRtaFowR1RsQzh1SkVYREE5UnZWYm41dw?oc=5",
+        "summary": "Pakistan says Reko Diq attackers targeted foreigners to disrupt global supply chain Arab News PK Pakistan says Reko Diq attackers targeted foreigners to disrupt global supply chain - Arab News PK",
+        "published": "Tue, 08 Dec 2026 17:07:45 GMT",
+        "published_kst": "2026-12-09T02:07:45+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -144,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. Fed survey: After a December hike, inflation worries point to another one by spring / 한은총재 매일경제 마켓 한은총재 - 매일경제 마켓 / Black Week 2026: DHL Explores AI and Ecommerce Impact Supply Chain Digital Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
+  "wrap_summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued. Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation / 한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 쉬핑뉴스넷 한국수출입은행 해외경제연구소 2027년 해운, 조선 전망 - 쉬핑뉴스넷 / US has proved world can live without Iranian oil, Bessent says in new sanctions push Washington Examiner US has proved world can live without Iranian oil, Bessent says in new sanctions push - Washington Examiner",
   "invest_summary": ""
 }
