@@ -1,76 +1,70 @@
 {
   "date": "2026-12-08",
-  "generated_at_utc": "2026-12-08T07:18:23Z",
-  "cutoff_kst": "2026-12-08T16:18:00+09:00",
+  "generated_at_utc": "2026-12-08T12:30:43Z",
+  "cutoff_kst": "2026-12-08T21:30:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+        "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+        "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. Fed survey: After a December hike, inflation worries point to another one by spring",
+        "published": "Tue, 08 Dec 2026 12:23:41 GMT",
+        "published_kst": "2026-12-08T21:23:41+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
         "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
         "summary": "service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-        "published": "Tue, 08 Dec 2026 06:31:53 GMT",
-        "published_kst": "2026-12-08T15:31:53+09:00",
+        "published": "Tue, 08 Dec 2026 12:21:07 GMT",
+        "published_kst": "2026-12-08T21:21:07+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5",
-        "summary": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval Forbes Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval - Forbes",
-        "published": "Tue, 08 Dec 2026 06:30:20 GMT",
-        "published_kst": "2026-12-08T15:30:20+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "$20"
-        ],
+        "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+        "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+        "summary": "The new chairman wants to reshape how the Fed debates and communicates. Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+        "published": "Tue, 08 Dec 2026 12:19:50 GMT",
+        "published_kst": "2026-12-08T21:19:50+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold subdued as markets await Fed decision - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-        "summary": "Gold subdued as markets await Fed decision Reuters Gold subdued as markets await Fed decision - Reuters",
-        "published": "Tue, 08 Dec 2026 05:35:34 GMT",
-        "published_kst": "2026-12-08T14:35:34+09:00",
+        "title": "Audi U.S. Plant Can’t Be Blocked to Save German Jobs, VW Labor Chief Says - Electric Vehicles",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3NXdTA4NWFuNTZJRTZreXN0dWVBX0dNdHNmWHJ3RkltN1JWeWxFZ2ROendlOHE4LVBPSk52anM2MnN2TEh6eEZvbGZYb0RrYmZ2SWM0STZocXBjQ0duMGZRS0lpcXRYeHBsbHFPbTFVSmc3ajF5dVVPZjdPSExQcGw4V1ljVi1neDhLdTFoeUFfSDA1a1F2TVl1aGp3SmRibG5TU01HOEtGWnIxbFBxVXVtRGg?oc=5",
+        "summary": "Plant Can’t Be Blocked to Save German Jobs, VW Labor Chief Says Electric Vehicles Audi U.S.",
+        "published": "Tue, 08 Dec 2026 11:59:00 GMT",
+        "published_kst": "2026-12-08T20:59:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-        "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-        "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors. Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-        "published": "Tue, 08 Dec 2026 04:48:03 GMT",
-        "published_kst": "2026-12-08T13:48:03+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$593"
-        ],
+        "title": "The new White House press secretary and the missing 600K - Popular Information | Judd Legum",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uTllOQlU5OFJMQThfdGxGVFBNbnJoRkt6aXhXRm9IYzRRMGlxTnRxSlpkc1dEN0loMkN1TUxjemhfd01PeHFJSDUtWXMwM3JMbGVEQmY5VDZBaDZoa25GUE9iZFBqTWNWU1E?oc=5",
+        "summary": "The new White House press secretary and the missing 600K Popular Information | Judd Legum The new White House press secretary and the missing 600K - Popular Information | Judd Legum",
+        "published": "Tue, 08 Dec 2026 11:30:49 GMT",
+        "published_kst": "2026-12-08T20:30:49+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-        "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-        "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021. China’s November import growth hit five-year high, outpacing exports for second month",
-        "published": "Tue, 08 Dec 2026 04:22:53 GMT",
-        "published_kst": "2026-12-08T13:22:53+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2021"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "The New York Knicks declined to visit the White House, but on Monday James Dolan presented President Trump with a championship ring. - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPREtHUFpGeEJpNTlFWjhueHFxaVpDT1AwcXozMjBhbTl6X2ZOMVhrcVM1NEpQc1p0VTI4VnZoX0FZc192WlVtdFQwRjdIRC1NUWJtdG5YekcyR0xyaEg2blFlUjB2VjBQenE1cnVpc3dtMk9kMTZTSW5scUZOMHY3OVM3Zk1DbUVWamtKY2hLQmhQTWhka1g2NExWVEpwLWZKOXhWemI3Q0FJajRpcHBTNHBQVEpvc1JjaDIzeU1wa0lWU24yY0FfaHJRUXZJbGhmM3c?oc=5",
-        "summary": "The New York Knicks declined to visit the White House, but on Monday James Dolan presented President Trump with a championship ring.",
-        "published": "Tue, 08 Dec 2026 02:51:31 GMT",
-        "published_kst": "2026-12-08T11:51:31+09:00",
+        "title": "U.S. Futures Gain as AI Stocks Rebound; FOMC Meeting on Tap - Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGN2YThXVEtDSm9mbjdMaWR5dmFmVDhrVE84LXFsak80dnc0bUZtem9NTmJxTy1LOVlFS0Rid2YtS1pyRjdfWEN4VnIwdG9uY3NMUTVaTmdqN281NHJEeFY0YWVIYWpfbmVYaUtPaUFMREVwbmQ0NU90OGQxNjJPbjdkR014SGhIRDFVaHFqbDVDYVQ0NWt3M0tnMm91OUNDeDhz?oc=5",
+        "summary": "Futures Gain as AI Stocks Rebound; FOMC Meeting on Tap Barchart.com U.S.",
+        "published": "Tue, 08 Dec 2026 11:29:47 GMT",
+        "published_kst": "2026-12-08T20:29:47+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -79,33 +73,33 @@
     ],
     "kr": [
       {
-        "title": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sYVFibG5wcVpyZHo3cVhYei1uX2djaVdQUmlFREN6cmNaQTZHTWR2ODE5OFhlTUlTTjFMZDVyM0ttRDhUSGFUSGVKb2NKTzY5U1EweVhrWldjUQ?oc=5",
-        "summary": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" 한국경제 \"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" - 한국경제",
-        "published": "Tue, 08 Dec 2026 07:01:33 GMT",
-        "published_kst": "2026-12-08T16:01:33+09:00",
+        "title": "한은총재 - 매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2ajlXakt2REt3WktWSmRIT3BuVXZlMEY1SXJjRUV2M2NkWnJKbEhlQ3RucmJBdEtQUXpCcGNiaHFIRjllRlpGTEd4cjhncURyeVE?oc=5",
+        "summary": "한은총재 매일경제 마켓 한은총재 - 매일경제 마켓",
+        "published": "Tue, 08 Dec 2026 11:47:22 GMT",
+        "published_kst": "2026-12-08T20:47:22+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국수산자원공단, 국회부산도서관과 해양수산 지식 문화 확산 - 부산일보",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rV3p0MEQ5a2VlcDJGZDQ0RzA4RGVQLUJLd1ViLXhPemlwQi1RSlZPcVc3ak9oQUtjbVlmaVVhalhLcW42TnJPeEN2RURFT0RDQWNyMGhNNy14TWktVXZzTVVhQVdlc0NibXJxZWhRUmNTclZXTHhv?oc=5",
-        "summary": "한국수산자원공단, 국회부산도서관과 해양수산 지식 문화 확산 부산일보 한국수산자원공단, 국회부산도서관과 해양수산 지식 문화 확산 - 부산일보",
-        "published": "Tue, 08 Dec 2026 07:00:17 GMT",
-        "published_kst": "2026-12-08T16:00:17+09:00",
+        "title": "시비쿠스 모니터 한국 68점 뜯어보니…온라인 규제·집회 제재가 발목 - OBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RYXZjQ2NBbkh0aS1UMWpOWDUyRFZhUHFPaTBkQXQ4ZXcycG16ZzZHTm9oekhacENtbTFfWXBtd21fb0RMUklyQUQteVpGeGFBVWpTS3B2VVJtVzFQZE8tR1lRMzlGTng2QlE?oc=5",
+        "summary": "시비쿠스 모니터 한국 68점 뜯어보니…온라인 규제·집회 제재가 발목 OBC 뉴스 시비쿠스 모니터 한국 68점 뜯어보니…온라인 규제·집회 제재가 발목 - OBC 뉴스",
+        "published": "Tue, 08 Dec 2026 11:25:09 GMT",
+        "published_kst": "2026-12-08T20:25:09+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iRzVHenBFa0hiYjF0N1J1QTZ0dWFWdk9kR1gwd2FyTWRlMThGUTRKb3lQa3RiOFpQc29GMjJBc2RDaW9WZEJEZGgzbG4wLWx6ZFpNalRCUzZrUQ?oc=5",
-        "summary": "[단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수 한국경제 [단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수 - 한국경제",
-        "published": "Tue, 08 Dec 2026 06:58:42 GMT",
-        "published_kst": "2026-12-08T15:58:42+09:00",
+        "title": "박용진 \"비대면진료 규제, 출발점도 도착점도 국민이어야\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbTB3Tk8wa21wbWZHZDk1VklsX2VNV1VpVjJYbWtrLVNDdXYzRzc1V0s3LW9XeWZxSlZHaExOSTFZeEFua2EyckJFdXBkTHBjQ3RRVC1MQ1N3UQ?oc=5",
+        "summary": "박용진 \"비대면진료 규제, 출발점도 도착점도 국민이어야\" 한국경제 박용진 \"비대면진료 규제, 출발점도 도착점도 국민이어야\" - 한국경제",
+        "published": "Tue, 08 Dec 2026 11:22:21 GMT",
+        "published_kst": "2026-12-08T20:22:21+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -114,33 +108,35 @@
     ],
     "world": [
       {
-        "title": "Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability - Businesskorea",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85WjVUX2Z4UXlEdHExSjJTNGRNZWhnYkFzVnY4cmk4aEtJRzB0ejFKY0duRERTN1paOWZQblYtaFhzamx6OXRKRzZ2TlpTcWdfYUU4c29kSkdOQ2x4S0U1LVpITzNrZF9tcTc2eUpLbzBDbjJR?oc=5",
-        "summary": "Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability Businesskorea Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability - Businesskorea",
-        "published": "Tue, 08 Dec 2026 05:12:48 GMT",
-        "published_kst": "2026-12-08T14:12:48+09:00",
+        "title": "Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2V6M0c4blRES2JUX2l6Smh2c3F6YUJveFNIYXBkOVlmZjN6R1N2SWl4Z3I4YmxQdDdsbENILWJkOXRZdFpjWnFJNGNOY19ONmxBLWFod3pROGJsaXp2X1IxOVh5M1BaQVNwQnhZaEZMeGdNeG5la3pqaDJHUnNVOHRKa1lxRC1Wd3ozR3BtVkprX0Q0Mm9DOE9xRHFLUldXSVBNZ3RmVFVvYkRsOW9ncGdrZw?oc=5",
+        "summary": "Black Week 2026: DHL Explores AI and Ecommerce Impact Supply Chain Digital Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
+        "published": "Tue, 08 Dec 2026 10:18:59 GMT",
+        "published_kst": "2026-12-08T19:18:59+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "LG Energy Cyberattack Raises Risks After Production Stoppage - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUdvNWd5bkdiUUg3NWVzWmNkQ3NJSjdXRU1yNWViSWNQUzRqUkRMX1RLTmxrMXp5akhhSWtBZkIyQWExcm5kMnF1OXh2YjVhbTU4Z0NwMVczVEdZemo1Y0RIOUFPYnBiZ3V2bWdSRWVfZ0stX0NKX3pLYWlKQktMQm5wWWc5VUM0S2dKZl9sNjlERTFHZXZIOHBESEFDdDIxUllSOENRU1N1N3FpVXhMb3Z5U2htQ2V3OUF3WU9DM1lzUFFZdnhlVw?oc=5",
+        "summary": "LG Energy Cyberattack Raises Risks After Production Stoppage Supply Chain Digital LG Energy Cyberattack Raises Risks After Production Stoppage - Supply Chain Digital",
+        "published": "Tue, 08 Dec 2026 09:59:58 GMT",
+        "published_kst": "2026-12-08T18:59:58+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Chinese private refiners experiment with new crude grades as sanctions, Iraqi cargo delays disrupt supply - ThePrint",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkpNaUxtYlJwSjNjZHZIbGxrWkJPMVVkZklFb3pGZk1xS2NYdkhCc3pra1p1UkR6b1JjaXlBQ3FSd2ZXTXprWkJCRXR5UnlyX3kwNzZ4YXR4UUxGekQ1aEZqeU9BdnpPQ1dMYW1rNDNudEx5dFpOX19YalhxVVJYUUZncjlzLVFvNGdhQ211YTNOb0FJOU9sRXE1UEZYNjRTQnhEQnZtNGliekVfTGktc2hENmpvWktDTGs3UldhOFZvWEpqTDBmVzZkVDRaSVc3UzZFcjZ30gHbAUFVX3lxTE84Yi1fejVQdlNQYnZwemVVNUtCSkw1c2ZyRkliR0swS3gwR3RwMndDdlZTeWc3V0l4bXNIc29tSm85cGZMT2lLZEV2UmZiaTZEZl8tRlBlVTByLXN6aGYtQnYtdldHYVNaM2cwemFFREdqSFNkOUxfalR2TC1kR1FNRW5WdlprVGVhWEpVTDZXX0RwZjhNU1c5R1ZpOGFtWjZicXJ0bnVCVUFZbE9oX3k5MUY3Rk9aQmZrS29WSC1BeFZTajZ4QWtYU21QSUd2akJPcTk2WUQyUXBERQ?oc=5",
-        "summary": "Chinese private refiners experiment with new crude grades as sanctions, Iraqi cargo delays disrupt supply ThePrint Chinese private refiners experiment with new crude grades as sanctions, Iraqi cargo delays disrupt supply - ThePrint",
-        "published": "Tue, 08 Dec 2026 03:36:16 GMT",
-        "published_kst": "2026-12-08T12:36:16+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnNUNEhMR3ZUN2Y3OUxXZjY5NXBsMnFGUlFicWV1LXlqZHpCNlEwcV91Mks0WnNCVEZvQ0VUSWVOdXBTeVg4UE8xZXk5eDR6eFpfX19Xd1lwSFFqOTFyWU8zeWtveDdJdEZ5LU1EcGZqbWdnQy1BbjUtc0h6OGFkMFBYVUs5bm5zeEppZERSbVRZV2MweGtMbl9sa1hiRER1?oc=5",
-        "summary": "The Malaysian Reserve Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
-        "published": "Tue, 08 Dec 2026 00:54:38 GMT",
-        "published_kst": "2026-12-08T09:54:38+09:00",
+        "title": "Human + AI Augmentation: The Future of Supply Chain Management - Supply & Demand Chain Executive",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzdQbWtZVG1vdjA2V2R5TTYwV2FhRUpfM244WGpnNVM4VXFRN0Y2ZmRJaHprWWNFWWtYck9vcUpobndWVkNFWVdQM2NDdXVTNHlzejJ4UlpobldyV3VsTEhwTU1ZREhDVXo2UHBfVmNlcFJJUUJpMUZVdmZBYUZIcUczTmpCRGRzZ1drSHpKSDN1dVVHbGNPWl9uTnpfUUUzWmhQRWNOeU1fd1VabC1PUkFIblFUeUdvN1g5Y0ZNWlJRclZTbWFPanJDTEcyTW1wMzB4QUdWcXRZSE5ZbW5zSA?oc=5",
+        "summary": "Human + AI Augmentation: The Future of Supply Chain Management Supply & Demand Chain Executive Human + AI Augmentation: The Future of Supply Chain Management - Supply & Demand Chain Executive",
+        "published": "Tue, 08 Dec 2026 09:48:13 GMT",
+        "published_kst": "2026-12-08T18:48:13+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began / \"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" 한국경제 \"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" - 한국경제 / Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability Businesskorea Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability - Businesskorea",
+  "wrap_summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. Fed survey: After a December hike, inflation worries point to another one by spring / 한은총재 매일경제 마켓 한은총재 - 매일경제 마켓 / Black Week 2026: DHL Explores AI and Ecommerce Impact Supply Chain Digital Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
   "invest_summary": ""
 }
