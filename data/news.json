@@ -1,41 +1,52 @@
 {
   "date": "2026-12-09",
-  "generated_at_utc": "2026-12-08T21:50:24Z",
-  "cutoff_kst": "2026-12-09T06:50:00+09:00",
+  "generated_at_utc": "2026-12-08T23:55:45Z",
+  "cutoff_kst": "2026-12-09T08:55:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-        "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-        "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter. Stocks are in a rocky patch as 2026 winds down.",
-        "published": "Tue, 08 Dec 2026 21:49:12 GMT",
-        "published_kst": "2026-12-09T06:49:12+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0NrYm0taGNZb1JvcTZKVzJ3LXJYVENvWlBJMDhYQVQ1MU41QUZvTEQwX3didDNzc1V4ZkV2eV9RR2ZaTE5QZHdMcFVSVTBBMUsyQkVEOXA5S29xZnhOaS01czZOTFFfLV9GTDRTTVp2MTZ1WDRlb0U1MG8yd3poZ29iNnV3YU1fRExtZTF2dmF2NzA3dWQzN2hiWGFITUN3alNaVzh2S0M1LXktSEtuTmhValYxOGZ5eWR6VEpSMTRCcUU?oc=5",
-        "summary": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama The Washington Post UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama - The Washington Post",
-        "published": "Tue, 08 Dec 2026 21:49:00 GMT",
-        "published_kst": "2026-12-09T06:49:00+09:00",
+        "title": "White House communications director Steven Cheung to depart Trump administration - MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEpaZXBRMXk4UFE3dGVtMzY4MmY5aWNIaXhobXlIdlZBdVd5aWlFVEtYU3c0dmxERWhJQ0gwQVE3MUtlUy14VWRYWW8zR0NNYVMxdjhLM2pRbFZvQ0NCbGdLUmlwYnFrZU9XX1g1UUxyY3hlc0I4OWQ4ODNzU1ZHblFuOUJwUWhMNlFPdTFCRUVYQ05jdFBMbDdBOVVVWnJaQ0p3Sg?oc=5",
+        "summary": "White House communications director Steven Cheung to depart Trump administration MS NOW White House communications director Steven Cheung to depart Trump administration - MS NOW",
+        "published": "Tue, 08 Dec 2026 23:35:29 GMT",
+        "published_kst": "2026-12-09T08:35:29+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Congress scrambles to avoid government shutdown looming days away",
-        "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-        "summary": "The House and Senate are on different pages with the U.S. Congress scrambles to avoid government shutdown looming days away",
-        "published": "Tue, 08 Dec 2026 21:38:30 GMT",
-        "published_kst": "2026-12-09T06:38:30+09:00",
+        "title": "Steven Cheung, Trump communications director, to depart White House next year - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WTWVrSE1fNXIwUVlFRk9ORkwydWRQS0RmbkxVS3R3cmNIYlEtMEVodHlYRHJZY0IwcW1qazE4M24yN0pWTkM0SUx5cndSSFhpSE43TmIxcWVicWxBTDdGOVdnRUVKa0E1a2NPWWQzMDd2UmdLY3hyYg?oc=5",
+        "summary": "Steven Cheung, Trump communications director, to depart White House next year CBS News Steven Cheung, Trump communications director, to depart White House next year - CBS News",
+        "published": "Tue, 08 Dec 2026 23:35:06 GMT",
+        "published_kst": "2026-12-09T08:35:06+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+        "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+        "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker. GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+        "published": "Tue, 08 Dec 2026 23:26:02 GMT",
+        "published_kst": "2026-12-09T08:26:02+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+        "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+        "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions. Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+        "published": "Tue, 08 Dec 2026 23:24:53 GMT",
+        "published_kst": "2026-12-09T08:24:53+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$14.5"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -43,67 +54,54 @@
         "title": "Lululemon says it will exit footwear category, reports declining sales",
         "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
         "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business. Lululemon says it will exit footwear category, reports declining sales",
-        "published": "Tue, 08 Dec 2026 21:36:51 GMT",
-        "published_kst": "2026-12-09T06:36:51+09:00",
+        "published": "Tue, 08 Dec 2026 23:19:51 GMT",
+        "published_kst": "2026-12-09T08:19:51+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US stocks advance ahead of Fed decision - Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSDFWU3ZCRmNkUEZ1NEpMLUQwNS1jMkdSbjRveWg4U1JjTUpyYWQwQ1hJaGk1QV9rbkJLSmtoaVR2a1ppNzhFSXNzNjhMc0U3Y1VDOFZYZTd0ck1OMTI5MkZydm1YTjR2UFFRbl9vSUxYXzZtMl9CVVY4YzdBOEFldldn?oc=5",
-        "summary": "US stocks advance ahead of Fed decision Yahoo Finance Singapore US stocks advance ahead of Fed decision - Yahoo Finance Singapore",
-        "published": "Tue, 08 Dec 2026 21:33:53 GMT",
-        "published_kst": "2026-12-09T06:33:53+09:00",
+        "title": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0NrYm0taGNZb1JvcTZKVzJ3LXJYVENvWlBJMDhYQVQ1MU41QUZvTEQwX3didDNzc1V4ZkV2eV9RR2ZaTE5QZHdMcFVSVTBBMUsyQkVEOXA5S29xZnhOaS01czZOTFFfLV9GTDRTTVp2MTZ1WDRlb0U1MG8yd3poZ29iNnV3YU1fRExtZTF2dmF2NzA3dWQzN2hiWGFITUN3alNaVzh2S0M1LXktSEtuTmhValYxOGZ5eWR6VEpSMTRCcUU?oc=5",
+        "summary": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama The Washington Post UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama - The Washington Post",
+        "published": "Tue, 08 Dec 2026 23:19:00 GMT",
+        "published_kst": "2026-12-09T08:19:00+09:00",
         "domain": "google.com",
         "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts - Los Cerritos Community News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOU5NYXpQZkkxNUlkTEREMURXbnBQeTFYRmhIZzdHZ1ZKUUU3dGZOTURmY0pJZWFmYmlqaG41Mk00ZFlaTXpTTG5pVF9sajhZeThMR2xiY25kckdta0YxM21FZGpzTU4wbjllU3liQTZOZ3dqSUFTNHZCWXpudTFRX0puOU5xaEd3MEJzeGpGUGw5elE3WTRpN1JUdW9xYWN2WHBjZklrQnNTTzRxaU5qUDl1WlhJX2JNeW92YjRzLU1XaEVHaTZ5Rw?oc=5",
-        "summary": "US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts Los Cerritos Community News US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts - Los Cerritos Community News",
-        "published": "Tue, 08 Dec 2026 21:30:01 GMT",
-        "published_kst": "2026-12-09T06:30:01+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoczQyczhrSDkyLW9UY1lBQmF1ZGFHX1FRNUZhX3FUNzhEZVVBTzJoSVc5eW9Jd296dl9iTFBfd2FBSWhuWE4wR0lxaG9JOFY3bjhxREhaTndLZw?oc=5",
-        "summary": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] 한국경제 \"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] - 한국경제",
-        "published": "Tue, 08 Dec 2026 21:30:11 GMT",
-        "published_kst": "2026-12-09T06:30:11+09:00",
+        "title": "한국 경제, 1대9 사회로 가고 있다 - 네이버페이 머니스토리",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTHlFNm8wbFlXWlFSREVYRk95ekhsNm5BSV9JWnFNM21wWUtTend0VWRyUERNakpIMVZXYkZZck9nd3dXUEh1X3d4emxIXzV1SVE?oc=5",
+        "summary": "한국 경제, 1대9 사회로 가고 있다 네이버페이 머니스토리 한국 경제, 1대9 사회로 가고 있다 - 네이버페이 머니스토리",
+        "published": "Tue, 08 Dec 2026 23:48:31 GMT",
+        "published_kst": "2026-12-09T08:48:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcFVpdFdyYVNVWEdaMmJSWTdkbnZCcTFjb0lBdHl3NFZXdFdqcFNMU0Q5VnhTb09PN3I4WExQdW5NbWpsMi1IakJsNzRGbU50ZGpKOWJVc3hLdw?oc=5",
-        "summary": "서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] 한국경제 서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] - 한국경제",
-        "published": "Tue, 08 Dec 2026 21:30:08 GMT",
-        "published_kst": "2026-12-09T06:30:08+09:00",
+        "title": "반도체 '돈잔치' 이어지는데…'내수 한파'에 소비 뒷걸음 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sdzdVTHJLd1VILVBqY09JLXdpVzBqT3lJNjFCSlFOQklfNGFpc2dJQmJRUWJOMDMzQTdRQ2k0aUdza2llNldDV2E0Zi1mTEhjdGNWaFg3bWYxZw?oc=5",
+        "summary": "반도체 '돈잔치' 이어지는데…'내수 한파'에 소비 뒷걸음 한국경제 반도체 '돈잔치' 이어지는데…'내수 한파'에 소비 뒷걸음 - 한국경제",
+        "published": "Tue, 08 Dec 2026 23:40:17 GMT",
+        "published_kst": "2026-12-09T08:40:17+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목? [박신영의 개장전 요것만] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ZmYwblNLSVpjNFM5SG1MOHpqU0stMlVWSzlyQnJkeUNQRzNxc0hhTTZVVW9tcDNxc2hIeW5IamRiRGFjSGc1TjVTRWRTcVl6QUVRaGlPaU5RQQ?oc=5",
-        "summary": "[박신영의 개장전 요것만] 한국경제 \"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목? \"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목?",
-        "published": "Tue, 08 Dec 2026 21:06:00 GMT",
-        "published_kst": "2026-12-09T06:06:00+09:00",
+        "title": "달러 대신 금으로 석유 결제…러시아의 아프리카 구상 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTS25UY0s2d3BCemVpeUpfMTlyZThYTTcwWTNSc2NzeEdOTVRvaHhRdUdKYTViZEFUSHV3NDd5NDB2Y0FBTS1yc3hldjVlMmN3VUZpMDh0WXA1Zw?oc=5",
+        "summary": "달러 대신 금으로 석유 결제…러시아의 아프리카 구상 한국경제 달러 대신 금으로 석유 결제…러시아의 아프리카 구상 - 한국경제",
+        "published": "Tue, 08 Dec 2026 23:26:35 GMT",
+        "published_kst": "2026-12-09T08:26:35+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -112,33 +110,35 @@
     ],
     "world": [
       {
-        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Temple Daily Telegram",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMG9nM3dPb1E2d253Y1NTVVI4dGwwanJZY3hrRTVYMzlCWjBnQVNxX05xdFhKUVhpZ1NtdHdJWXhZSEE2d2FHNTRLU3RGdXl6aXlBRE8yZXAteHBXVWVidlBHSU56OURTMEluRFE0R2p1WUxFMHJRM1RHN1NLM1hIZGpsejk2LWo0X1h3Q1Y4TjRBVzBIYmc?oc=5",
-        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic Temple Daily Telegram US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Temple Daily Telegram",
-        "published": "Tue, 08 Dec 2026 21:05:08 GMT",
-        "published_kst": "2026-12-09T06:05:08+09:00",
+        "title": "US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2doekE1MkdWRXU0UVl2aTluVWZPd21yclBDX2dVY0VEaE5QUVA0VTNrUFdhNWpyZjlMdk5WR0F2SlNsM1ZvMXBUY2JINXA2Yms5WXlYcVlSRGx4Z2JBd2htempqWDRTNWtxVEF1NDJfQWUyR2w1dWFvUTBVRWM3UzZXZjY2MHQ2WW1UdUYxNmJMbGlGXzVBUFBkLUVSQnVBUU1jZTFBbl84UnFFTWVtbFJwSHJVZWdQbDRmTG9SYjEtY1HSAcsBQVVfeXFMUEwwcFZTaG50OURqa3djN3pwbG9NODlVY0FTeFg3Z196QUtwX3dXVU56UlVTMkp5MUtrbDVCQ1daSk1mSE9XVEhiWksydVFjY2V4b0dERmVlSjFqTDMyTVRIU0Z4ZGhnelhhUFdma0h2R0FqRGhlN1U1VXFEVXQ4MkZHWHgycFlmWUEySGR4Mk9Lc2V2NW8tT1VIRkgzaWdVclVfVGQxTnBhcEpPRkJsTFlqQUNyb1RvcVdXM2hPWWdHUHZFaTFQZTNWQlk?oc=5",
+        "summary": "US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions NDTV US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions - NDTV",
+        "published": "Tue, 08 Dec 2026 23:15:51 GMT",
+        "published_kst": "2026-12-09T08:15:51+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-        "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport Reuters Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-        "published": "Tue, 08 Dec 2026 20:54:29 GMT",
-        "published_kst": "2026-12-09T05:54:29+09:00",
+        "title": "Cheetah Net Supply Chain Service Inc. Reports Results of 2026 Annual Meeting - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGNYd1VCVTdQc1NWQVlpV3RvbjAtZ01JeElibFVZOGhNemg3ZG12UGJQcXdLR0t3akFLSWtZUlB3MTVyZEZQUG1pTFJVVDlnVnhSU253cWM2NGprWlZCejhyYWFkOExJYWM2VXAyaVJ6UmFkTWdHLTFLUFNfVmdyb3ZFT182VUlCWDU3c3oySXRGN0pFNy1LaU91SzBwSXdkZ09UU2M1Zw?oc=5",
+        "summary": "Reports Results of 2026 Annual Meeting Nasdaq Cheetah Net Supply Chain Service Inc. Cheetah Net Supply Chain Service Inc.",
+        "published": "Tue, 08 Dec 2026 22:19:00 GMT",
+        "published_kst": "2026-12-09T07:19:00+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Sentinel Colorado",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjhCR2l3ZE9jUzRrdURsV2ZzTGFNWGtxZVVReEJmMTcxcmh5NWpMdGFTeWxiOWVYNENaZTgtWjBrUmVuUW1lOWZTSkhBWDU1dFJKMlRJVGdhYXZFMGRtdkNPYnk1dWR5MXJrSTNKeGJpV2hfZlp6TnUxVFQwUGw2YXVISG1HeEJzZWEzZVVxV3hrQjUzSFNHWTZ4cmozUlBzam9aczdsMi1BVVRhalVXRWFuanlpN0NmR3ZfU0RwNXBCemZNTmpyWnJfZlFXNmJLZVZmaGlpNmV1WGc?oc=5",
-        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic Sentinel Colorado US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Sentinel Colorado",
-        "published": "Tue, 08 Dec 2026 20:46:50 GMT",
-        "published_kst": "2026-12-09T05:46:50+09:00",
+        "title": "New U.S. Sanctions Target Network Tied to Iranian Oil Smuggling - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczRvNXpNWkhNeURBRTRmQXp2NFFSd0VxNlMwMzQyRVFrRjlqWWZraTRndmJuTEgwYmVHUlBPbHRkN2J3UWdxZjZSZjdsWkVGVllLSTZWT2tvRlBfM3c0eU1SR3NzZi1HR2FGU21naUpfcjFkOU9MbHEwMXFtZXp0ckh5OXk3dk9vblZQNzBfcERyMFRWTmQ3bGJ0YklxTm9E?oc=5",
+        "summary": "Sanctions Target Network Tied to Iranian Oil Smuggling WSJ New U.S.",
+        "published": "Tue, 08 Dec 2026 21:48:00 GMT",
+        "published_kst": "2026-12-09T06:48:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -146,6 +146,6 @@
       }
     ]
   },
-  "wrap_summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter. Stocks are in a rocky patch as 2026 winds down. / \"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] 한국경제 \"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+] - 한국경제 / US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic Temple Daily Telegram US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Temple Daily Telegram",
+  "wrap_summary": "White House communications director Steven Cheung to depart Trump administration MS NOW White House communications director Steven Cheung to depart Trump administration - MS NOW / 한국 경제, 1대9 사회로 가고 있다 네이버페이 머니스토리 한국 경제, 1대9 사회로 가고 있다 - 네이버페이 머니스토리 / US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions NDTV US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions - NDTV",
   "invest_summary": ""
 }
