@@ -1,73 +1,76 @@
 {
   "date": "2026-12-08",
-  "generated_at_utc": "2026-12-08T02:48:18Z",
-  "cutoff_kst": "2026-12-08T11:48:00+09:00",
+  "generated_at_utc": "2026-12-08T07:18:23Z",
+  "cutoff_kst": "2026-12-08T16:18:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "U.S. State Department payment system hacked, shut down: NBC",
-        "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-        "summary": "State Department payment system hacked, shut down: NBC diplomats was shut down after a cyberattack, NBC reported.",
-        "published": "Tue, 08 Dec 2026 02:33:29 GMT",
-        "published_kst": "2026-12-08T11:33:29+09:00",
+        "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+        "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+        "summary": "service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+        "published": "Tue, 08 Dec 2026 06:31:53 GMT",
+        "published_kst": "2026-12-08T15:31:53+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-        "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees. Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-        "published": "Tue, 08 Dec 2026 02:17:56 GMT",
-        "published_kst": "2026-12-08T11:17:56+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-        "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-        "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny. Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-        "published": "Tue, 08 Dec 2026 02:14:58 GMT",
-        "published_kst": "2026-12-08T11:14:58+09:00",
-        "domain": "cnbc.com",
+        "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5",
+        "summary": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval Forbes Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval - Forbes",
+        "published": "Tue, 08 Dec 2026 06:30:20 GMT",
+        "published_kst": "2026-12-08T15:30:20+09:00",
+        "domain": "google.com",
         "key_figures": [
-          "$15",
-          "$714"
+          "$20"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
-        "summary": "Trump will attend Kennedy Center Honors, White House confirms The Washington Post Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
-        "published": "Tue, 08 Dec 2026 02:10:32 GMT",
-        "published_kst": "2026-12-08T11:10:32+09:00",
+        "title": "Gold subdued as markets await Fed decision - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+        "summary": "Gold subdued as markets await Fed decision Reuters Gold subdued as markets await Fed decision - Reuters",
+        "published": "Tue, 08 Dec 2026 05:35:34 GMT",
+        "published_kst": "2026-12-08T14:35:34+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Barger Appeals to White House for Wildfire Recovery Funds - MyNewsLA.com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUkhhYTBqQ01Yc3YwUmVpa1pxZGNtN2hvSTlHZFpUcnZvaURkaGktNTRBSHR3ZzlDRkJSN0tGWmtCR0dFUm8zQU1zRkJDU0U0enpTRnAyb2VFLTJxTGhibnZZZVhkWlVMYVF1T3MyWkhNSjRBQ1VGZDBBTXBEN0xrcnRrM3dib1VKNnVySC12Nk5kWTZON1VCOUZFUS1RVXdzZGUw?oc=5",
-        "summary": "Barger Appeals to White House for Wildfire Recovery Funds MyNewsLA.com Barger Appeals to White House for Wildfire Recovery Funds - MyNewsLA.com",
-        "published": "Tue, 08 Dec 2026 01:42:28 GMT",
-        "published_kst": "2026-12-08T10:42:28+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+        "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+        "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors. Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+        "published": "Tue, 08 Dec 2026 04:48:03 GMT",
+        "published_kst": "2026-12-08T13:48:03+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$593"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "President Trump Praises Incoming White House Press Secretary Mike Waltz - C-SPAN",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWVjVFdjcy1VekRQSXBsWW5MWi1QMEJURktuN3pvYnZZSHR2VkIyNDExTUtfZ1BOZFFfZmNRWUl3RC1MZm9JQXg5ZGJyQjM0dEFPaGU5Y3BTd0Y3dkRIbDMxdHhIWnBuSXI4OEVzM2o0Ymh0cXd0czlFWmRGWkZtLUZzVDQ3eXpEbFBSZmZuQm1uTFZ6d19wQVR5XzJmT09IcG1OQUxtbEJ5N0g3NHBkU2NseEhOS25qYlNJUzNxNkpGbGc?oc=5",
-        "summary": "President Trump Praises Incoming White House Press Secretary Mike Waltz C-SPAN President Trump Praises Incoming White House Press Secretary Mike Waltz - C-SPAN",
-        "published": "Tue, 08 Dec 2026 01:01:28 GMT",
-        "published_kst": "2026-12-08T10:01:28+09:00",
+        "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+        "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+        "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021. China’s November import growth hit five-year high, outpacing exports for second month",
+        "published": "Tue, 08 Dec 2026 04:22:53 GMT",
+        "published_kst": "2026-12-08T13:22:53+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2021"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The New York Knicks declined to visit the White House, but on Monday James Dolan presented President Trump with a championship ring. - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPREtHUFpGeEJpNTlFWjhueHFxaVpDT1AwcXozMjBhbTl6X2ZOMVhrcVM1NEpQc1p0VTI4VnZoX0FZc192WlVtdFQwRjdIRC1NUWJtdG5YekcyR0xyaEg2blFlUjB2VjBQenE1cnVpc3dtMk9kMTZTSW5scUZOMHY3OVM3Zk1DbUVWamtKY2hLQmhQTWhka1g2NExWVEpwLWZKOXhWemI3Q0FJajRpcHBTNHBQVEpvc1JjaDIzeU1wa0lWU24yY0FfaHJRUXZJbGhmM3c?oc=5",
+        "summary": "The New York Knicks declined to visit the White House, but on Monday James Dolan presented President Trump with a championship ring.",
+        "published": "Tue, 08 Dec 2026 02:51:31 GMT",
+        "published_kst": "2026-12-08T11:51:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -76,35 +79,33 @@
     ],
     "kr": [
       {
-        "title": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McEtvVGVpU2NaMWZNN3doRDJXV0l4RU1QV25FblRkZ3pOV0Zzb1VqdC1QWU9uSWVjaGhGSllIRjlQeDBEWjRiR2hkREV0MjhWQXJKLUMxM3NpUQ?oc=5",
-        "summary": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 한국경제 코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 - 한국경제",
-        "published": "Tue, 08 Dec 2026 02:43:27 GMT",
-        "published_kst": "2026-12-08T11:43:27+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위 - 대전일보",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZUdmTnBZVmtBVk5rbFhCVGJlV1JxazY4RXBTRTJ6ZUNLRlZmTzd3aG52cjNITmo4NnRzX0llRHdFeUQtTE9vWDR0QlhQeGFEY294ZnB1NDlXY0dfQlo2bXRtblpJbVM1QkZlR2VLd9IBc0FVX3lxTE5rSmNPNTlqVXpGVVN0ZFZUOXBBZ3FFTC03MVN4NEFnZm83c0lScmJQWGNuMV9IOTh5d2R6Sk9MQkw1c29ZQi1WVVhaTUF6WHgybVpHbFRtdDZ5anJuaUR4b3puREpsWmsxUW5ydnZYaklydEU?oc=5",
-        "summary": "OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위 대전일보 OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위 - 대전일보",
-        "published": "Tue, 08 Dec 2026 02:33:00 GMT",
-        "published_kst": "2026-12-08T11:33:00+09:00",
+        "title": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sYVFibG5wcVpyZHo3cVhYei1uX2djaVdQUmlFREN6cmNaQTZHTWR2ODE5OFhlTUlTTjFMZDVyM0ttRDhUSGFUSGVKb2NKTzY5U1EweVhrWldjUQ?oc=5",
+        "summary": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" 한국경제 \"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" - 한국경제",
+        "published": "Tue, 08 Dec 2026 07:01:33 GMT",
+        "published_kst": "2026-12-08T16:01:33+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "OECD 가입 30년, 한국 경제·혁신 역량 17위→7위 ‘점프’…회원국 중 상승폭 1위 - 뉴스로드",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNMmpXMXBtT2w5NkNVUGZETVlHUncwZE1wdld6RHNmN2kxUnZwamxqWnh6TVZpa0FCdVZ4bEctNU42dU5HbWdWT19EY2RBcUxGS1RGUTJNRW9SNlQ3bmFnNHJTWVlzNWFLUnFJ0gFvQVVfeXFMT3JDWEYxU3pNUHFHS0RyU2JmbmRFWHQ5SmdScmR3blZCbWZGQVgwXzhiQnlENkdLcGR6WmRZUDcxTmFGTFJXNTFFZXp4ZzhMR2lxeDRxX241Z3RvWGx5VTlfby1uTjVuTldWTXQ2WFRF?oc=5",
-        "summary": "OECD 가입 30년, 한국 경제·혁신 역량 17위→7위 ‘점프’…회원국 중 상승폭 1위 뉴스로드 OECD 가입 30년, 한국 경제·혁신 역량 17위→7위 ‘점프’…회원국 중 상승폭 1위 - 뉴스로드",
-        "published": "Tue, 08 Dec 2026 02:24:09 GMT",
-        "published_kst": "2026-12-08T11:24:09+09:00",
+        "title": "한국수산자원공단, 국회부산도서관과 해양수산 지식 문화 확산 - 부산일보",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rV3p0MEQ5a2VlcDJGZDQ0RzA4RGVQLUJLd1ViLXhPemlwQi1RSlZPcVc3ak9oQUtjbVlmaVVhalhLcW42TnJPeEN2RURFT0RDQWNyMGhNNy14TWktVXZzTVVhQVdlc0NibXJxZWhRUmNTclZXTHhv?oc=5",
+        "summary": "한국수산자원공단, 국회부산도서관과 해양수산 지식 문화 확산 부산일보 한국수산자원공단, 국회부산도서관과 해양수산 지식 문화 확산 - 부산일보",
+        "published": "Tue, 08 Dec 2026 07:00:17 GMT",
+        "published_kst": "2026-12-08T16:00:17+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iRzVHenBFa0hiYjF0N1J1QTZ0dWFWdk9kR1gwd2FyTWRlMThGUTRKb3lQa3RiOFpQc29GMjJBc2RDaW9WZEJEZGgzbG4wLWx6ZFpNalRCUzZrUQ?oc=5",
+        "summary": "[단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수 한국경제 [단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수 - 한국경제",
+        "published": "Tue, 08 Dec 2026 06:58:42 GMT",
+        "published_kst": "2026-12-08T15:58:42+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -112,6 +113,28 @@
       }
     ],
     "world": [
+      {
+        "title": "Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability - Businesskorea",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85WjVUX2Z4UXlEdHExSjJTNGRNZWhnYkFzVnY4cmk4aEtJRzB0ejFKY0duRERTN1paOWZQblYtaFhzamx6OXRKRzZ2TlpTcWdfYUU4c29kSkdOQ2x4S0U1LVpITzNrZF9tcTc2eUpLbzBDbjJR?oc=5",
+        "summary": "Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability Businesskorea Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability - Businesskorea",
+        "published": "Tue, 08 Dec 2026 05:12:48 GMT",
+        "published_kst": "2026-12-08T14:12:48+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Chinese private refiners experiment with new crude grades as sanctions, Iraqi cargo delays disrupt supply - ThePrint",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkpNaUxtYlJwSjNjZHZIbGxrWkJPMVVkZklFb3pGZk1xS2NYdkhCc3pra1p1UkR6b1JjaXlBQ3FSd2ZXTXprWkJCRXR5UnlyX3kwNzZ4YXR4UUxGekQ1aEZqeU9BdnpPQ1dMYW1rNDNudEx5dFpOX19YalhxVVJYUUZncjlzLVFvNGdhQ211YTNOb0FJOU9sRXE1UEZYNjRTQnhEQnZtNGliekVfTGktc2hENmpvWktDTGs3UldhOFZvWEpqTDBmVzZkVDRaSVc3UzZFcjZ30gHbAUFVX3lxTE84Yi1fejVQdlNQYnZwemVVNUtCSkw1c2ZyRkliR0swS3gwR3RwMndDdlZTeWc3V0l4bXNIc29tSm85cGZMT2lLZEV2UmZiaTZEZl8tRlBlVTByLXN6aGYtQnYtdldHYVNaM2cwemFFREdqSFNkOUxfalR2TC1kR1FNRW5WdlprVGVhWEpVTDZXX0RwZjhNU1c5R1ZpOGFtWjZicXJ0bnVCVUFZbE9oX3k5MUY3Rk9aQmZrS29WSC1BeFZTajZ4QWtYU21QSUd2akJPcTk2WUQyUXBERQ?oc=5",
+        "summary": "Chinese private refiners experiment with new crude grades as sanctions, Iraqi cargo delays disrupt supply ThePrint Chinese private refiners experiment with new crude grades as sanctions, Iraqi cargo delays disrupt supply - ThePrint",
+        "published": "Tue, 08 Dec 2026 03:36:16 GMT",
+        "published_kst": "2026-12-08T12:36:16+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnNUNEhMR3ZUN2Y3OUxXZjY5NXBsMnFGUlFicWV1LXlqZHpCNlEwcV91Mks0WnNCVEZvQ0VUSWVOdXBTeVg4UE8xZXk5eDR6eFpfX19Xd1lwSFFqOTFyWU8zeWtveDdJdEZ5LU1EcGZqbWdnQy1BbjUtc0h6OGFkMFBYVUs5bm5zeEppZERSbVRZV2MweGtMbl9sa1hiRER1?oc=5",
@@ -122,31 +145,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Modern slavery: why HR needs a seat at the supply chain table - Human Resources Director",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1BmVTFkaElwNUtKSFZ0OFZYYkFhU1ZBZXg2emUtRDZwRGF3RDAxaVZzUEl5a0tLZVV0NExmWnJuaFJKUDIyYXpqbWdPaEpFMUhtOHpSa0h0LUptWWI1M1pPOWsyNmhFQ1pYdFk0bFJzV1J5eWVHazhBbVU0Q0RlTWRxTndzRjZrNTFxZk0zUDJWczdVQlRwdnNLUkpUdjdoR0k0Z3FPOTF3WG95aDJkanBYRXpsb2x0U1dxQ3pnYzN3ejFhNVNLQ1o5Q2xkdVAzd1E?oc=5",
-        "summary": "Modern slavery: why HR needs a seat at the supply chain table Human Resources Director Modern slavery: why HR needs a seat at the supply chain table - Human Resources Director",
-        "published": "Mon, 07 Dec 2026 23:01:48 GMT",
-        "published_kst": "2026-12-08T08:01:48+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "China Built Its Robot Supply Chain In 20 Years. Ex-NASA Robotics Chief Says America Can Do It In 5 - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGZnM29TM1JqOGpqUFFBZjB1dGduZG8tOE95eC1ZVGRUSEtfYmM2aFZMTEFJdk9HSVp4ZlRCMmIwSWlqZ0l3bURGU0dieEdaYnBTcXdwQmZvbm1rX2N6eEsxSVdISFBkN3Bqd20ySnVoVkh5ckpHV0N1cXFtczB6aFRmczJVQU4xV0xUWGFZWndNT2wzTlJWTlpfOGtBQlNiLTRVb0M0ekRSUTFWWHkzQjExY3lwTTZ5d2ZXVGRNNkk1bDZnYlJpcjNPb3d0M1lmR0t0dUU4SVpiSWx2Q3pDN0dDdlZMUQ?oc=5",
-        "summary": "Ex-NASA Robotics Chief Says America Can Do It In 5 Forbes China Built Its Robot Supply Chain In 20 Years. China Built Its Robot Supply Chain In 20 Years.",
-        "published": "Mon, 07 Dec 2026 21:53:25 GMT",
-        "published_kst": "2026-12-08T06:53:25+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "State Department payment system hacked, shut down: NBC diplomats was shut down after a cyberattack, NBC reported. / 코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 한국경제 코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 - 한국경제 / The Malaysian Reserve Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
+  "wrap_summary": "service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began / \"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" 한국경제 \"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\" - 한국경제 / Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability Businesskorea Cyberattacks on LG Energy Solution Plants Expose Digital Supply-Chain Vulnerability - Businesskorea",
   "invest_summary": ""
 }
