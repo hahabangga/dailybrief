@@ -1,19 +1,41 @@
 {
   "date": "2026-12-08",
-  "generated_at_utc": "2026-12-07T23:41:53Z",
-  "cutoff_kst": "2026-12-08T08:41:00+09:00",
+  "generated_at_utc": "2026-12-08T02:48:18Z",
+  "cutoff_kst": "2026-12-08T11:48:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-        "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-        "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250 million fraud",
-        "published": "Mon, 07 Dec 2026 23:30:37 GMT",
-        "published_kst": "2026-12-08T08:30:37+09:00",
+        "title": "U.S. State Department payment system hacked, shut down: NBC",
+        "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+        "summary": "State Department payment system hacked, shut down: NBC diplomats was shut down after a cyberattack, NBC reported.",
+        "published": "Tue, 08 Dec 2026 02:33:29 GMT",
+        "published_kst": "2026-12-08T11:33:29+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+        "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees. Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+        "published": "Tue, 08 Dec 2026 02:17:56 GMT",
+        "published_kst": "2026-12-08T11:17:56+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+        "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+        "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny. Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+        "published": "Tue, 08 Dec 2026 02:14:58 GMT",
+        "published_kst": "2026-12-08T11:14:58+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "$250",
-          "2023"
+          "$15",
+          "$714"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -22,110 +44,80 @@
         "title": "Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
         "summary": "Trump will attend Kennedy Center Honors, White House confirms The Washington Post Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
-        "published": "Mon, 07 Dec 2026 23:10:32 GMT",
-        "published_kst": "2026-12-08T08:10:32+09:00",
+        "published": "Tue, 08 Dec 2026 02:10:32 GMT",
+        "published_kst": "2026-12-08T11:10:32+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-        "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-        "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations. TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-        "published": "Mon, 07 Dec 2026 23:10:17 GMT",
-        "published_kst": "2026-12-08T08:10:17+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$300"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-        "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-        "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-        "published": "Mon, 07 Dec 2026 23:07:17 GMT",
-        "published_kst": "2026-12-08T08:07:17+09:00",
-        "domain": "cnbc.com",
+        "title": "Barger Appeals to White House for Wildfire Recovery Funds - MyNewsLA.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUkhhYTBqQ01Yc3YwUmVpa1pxZGNtN2hvSTlHZFpUcnZvaURkaGktNTRBSHR3ZzlDRkJSN0tGWmtCR0dFUm8zQU1zRkJDU0U0enpTRnAyb2VFLTJxTGhibnZZZVhkWlVMYVF1T3MyWkhNSjRBQ1VGZDBBTXBEN0xrcnRrM3dib1VKNnVySC12Nk5kWTZON1VCOUZFUS1RVXdzZGUw?oc=5",
+        "summary": "Barger Appeals to White House for Wildfire Recovery Funds MyNewsLA.com Barger Appeals to White House for Wildfire Recovery Funds - MyNewsLA.com",
+        "published": "Tue, 08 Dec 2026 01:42:28 GMT",
+        "published_kst": "2026-12-08T10:42:28+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG96T251NTZiSTVYTHI2WTZTX29Gelo5Z2t4VFg5cWUtckhIaWNvOWVWOU9TcEtwVnQtWUxBeXItTEdhQzRVa0Jvd2prZDFCS21peEEydHNtX04zNW00WU5rWVg0QU01VjdWdkYyZzhOcDc3S0hkOFlkOEpNMmVKNnlEVnpIM1pRdjgwZVB4cXJhZ2c?oc=5",
-        "summary": "US jobs report fuels speculation on January 2027 Fed rate cut Crypto Briefing US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
-        "published": "Mon, 07 Dec 2026 22:53:43 GMT",
-        "published_kst": "2026-12-08T07:53:43+09:00",
+        "title": "President Trump Praises Incoming White House Press Secretary Mike Waltz - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWVjVFdjcy1VekRQSXBsWW5MWi1QMEJURktuN3pvYnZZSHR2VkIyNDExTUtfZ1BOZFFfZmNRWUl3RC1MZm9JQXg5ZGJyQjM0dEFPaGU5Y3BTd0Y3dkRIbDMxdHhIWnBuSXI4OEVzM2o0Ymh0cXd0czlFWmRGWkZtLUZzVDQ3eXpEbFBSZmZuQm1uTFZ6d19wQVR5XzJmT09IcG1OQUxtbEJ5N0g3NHBkU2NseEhOS25qYlNJUzNxNkpGbGc?oc=5",
+        "summary": "President Trump Praises Incoming White House Press Secretary Mike Waltz C-SPAN President Trump Praises Incoming White House Press Secretary Mike Waltz - C-SPAN",
+        "published": "Tue, 08 Dec 2026 01:01:28 GMT",
+        "published_kst": "2026-12-08T10:01:28+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "White House taps US$300 million from TikTok settlement for Trump’s projects - South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM3BRdjZvTDE0TEpkQldhVUV0eURyTkdOazdxUk9PQk1vNTVtX3prZHpqVlY4elVMTlAtYVBpNEdZZUV3VURyRjBGc09PdkFidVBHZ3U2OVBTeEE5UEc5TFJvOUxZbk5McWhTMzB6OHZRcW5RT2ItYnU3OG5LUGJJa0V2OExFOXFqNUs1WWc1TjhnNGZNVkZXdHRwbGxyU3ZmbGZNYXR0ckZ6SEdJNUVWRUtEVHhBQi03cTBxYXFvM1dMWEladERNYkJDNjNGUWs4RUhRQjA2V0xYcEtwS3hN0gHfAUFVX3lxTE5MclFyLW9mZkR1QUFTSm9KNkg1aWFiekVhYUNEMFo0YW92b3MyOVFoQW0tT2MxQ2U3SHVJTHREVXpKZ1NRMUMya1l5ZWNGenRMdzR6ek5FaDcwRDhnSkpDUnF5OWI2WUZ4OHcySFY1OXJXa0JmV3NZVlBLREQtR3J2ODhGRHhkdFZYS1hPdE13clp3VGQ5ajlYaUdIdm16VTFaZU5GaW1jeWxlUFlxVVdod3IzdVMzYTJFVlU4QVkwNDJpSGp2RVUtRGdHUDRwNk95OXhXY2puVU9kc0xjN1U?oc=5",
-        "summary": "White House taps US$300 million from TikTok settlement for Trump’s projects South China Morning Post White House taps US$300 million from TikTok settlement for Trump’s projects - South China Morning Post",
-        "published": "Mon, 07 Dec 2026 22:37:22 GMT",
-        "published_kst": "2026-12-08T07:37:22+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "$300"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQWhzMnA3R00ydEwtQ3dlMWVVeDMzZENkOENwemNqVFo3bUtGa3lpaGFqVTBCcFBub216bXhILUlMUjlUa1I3V2wzSjJ3TFZHYmNndW55bmhsQQ?oc=5",
-        "summary": "엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" 한국경제 엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" - 한국경제",
-        "published": "Mon, 07 Dec 2026 23:33:48 GMT",
-        "published_kst": "2026-12-08T08:33:48+09:00",
+        "title": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McEtvVGVpU2NaMWZNN3doRDJXV0l4RU1QV25FblRkZ3pOV0Zzb1VqdC1QWU9uSWVjaGhGSllIRjlQeDBEWjRiR2hkREV0MjhWQXJKLUMxM3NpUQ?oc=5",
+        "summary": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 한국경제 코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 - 한국경제",
+        "published": "Tue, 08 Dec 2026 02:43:27 GMT",
+        "published_kst": "2026-12-08T11:43:27+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위 - 대전일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZUdmTnBZVmtBVk5rbFhCVGJlV1JxazY4RXBTRTJ6ZUNLRlZmTzd3aG52cjNITmo4NnRzX0llRHdFeUQtTE9vWDR0QlhQeGFEY294ZnB1NDlXY0dfQlo2bXRtblpJbVM1QkZlR2VLd9IBc0FVX3lxTE5rSmNPNTlqVXpGVVN0ZFZUOXBBZ3FFTC03MVN4NEFnZm83c0lScmJQWGNuMV9IOTh5d2R6Sk9MQkw1c29ZQi1WVVhaTUF6WHgybVpHbFRtdDZ5anJuaUR4b3puREpsWmsxUW5ydnZYaklydEU?oc=5",
+        "summary": "OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위 대전일보 OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위 - 대전일보",
+        "published": "Tue, 08 Dec 2026 02:33:00 GMT",
+        "published_kst": "2026-12-08T11:33:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlX3FQanBxYU43NVZURGlPeTg0eWgxREVaVWZEUGp3eXNid0ZlMGFNU1k0eGNFR2xZZ05IRDdtejVBRUNweGtzNEVOcGx1djZmRVhFVk5yNEp1QQ?oc=5",
-        "summary": "반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째 한국경제 반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째 - 한국경제",
-        "published": "Mon, 07 Dec 2026 23:31:40 GMT",
-        "published_kst": "2026-12-08T08:31:40+09:00",
+        "title": "OECD 가입 30년, 한국 경제·혁신 역량 17위→7위 ‘점프’…회원국 중 상승폭 1위 - 뉴스로드",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNMmpXMXBtT2w5NkNVUGZETVlHUncwZE1wdld6RHNmN2kxUnZwamxqWnh6TVZpa0FCdVZ4bEctNU42dU5HbWdWT19EY2RBcUxGS1RGUTJNRW9SNlQ3bmFnNHJTWVlzNWFLUnFJ0gFvQVVfeXFMT3JDWEYxU3pNUHFHS0RyU2JmbmRFWHQ5SmdScmR3blZCbWZGQVgwXzhiQnlENkdLcGR6WmRZUDcxTmFGTFJXNTFFZXp4ZzhMR2lxeDRxX241Z3RvWGx5VTlfby1uTjVuTldWTXQ2WFRF?oc=5",
+        "summary": "OECD 가입 30년, 한국 경제·혁신 역량 17위→7위 ‘점프’…회원국 중 상승폭 1위 뉴스로드 OECD 가입 30년, 한국 경제·혁신 역량 17위→7위 ‘점프’…회원국 중 상승폭 1위 - 뉴스로드",
+        "published": "Tue, 08 Dec 2026 02:24:09 GMT",
+        "published_kst": "2026-12-08T11:24:09+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "257%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQlM1ZjQzT1VpY0JOdFI3bnhIRlp1bU5nbG84dUlYWjRhUDZ4ZDdhMlBvSjdCQkp3RlJXMlViSmxJa1duTlhpd1pydTAtQmVKc3g0dUVUM3JVZw?oc=5",
-        "summary": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 한국경제 경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 - 한국경제",
-        "published": "Mon, 07 Dec 2026 23:25:49 GMT",
-        "published_kst": "2026-12-08T08:25:49+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "84%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "Why diesel prices are finally coming down from a historical high - www.marketplace.org",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmF1UzRxQllId2hLR3h2dVVMNFV3aGVtR2VxVHJjdHduNTdwWk5DSWM1cDUxTmhjclRWWWt3R2t5cmVQcEpNblRvdFJGV25EeUlrX0cyd1R6TWZ0bU1FV2ZrYWdOa2Z6UVc0LUpWSFNTcS1odloxLV9sVGEzM0l6V3lwOWlYLW1WbmFSMThlTmkyV3hSLXVlWE9PTDNuUVc3eEJ4alpn?oc=5",
-        "summary": "Why diesel prices are finally coming down from a historical high www.marketplace.org Why diesel prices are finally coming down from a historical high - www.marketplace.org",
-        "published": "Mon, 07 Dec 2026 23:12:07 GMT",
-        "published_kst": "2026-12-08T08:12:07+09:00",
+        "title": "Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnNUNEhMR3ZUN2Y3OUxXZjY5NXBsMnFGUlFicWV1LXlqZHpCNlEwcV91Mks0WnNCVEZvQ0VUSWVOdXBTeVg4UE8xZXk5eDR6eFpfX19Xd1lwSFFqOTFyWU8zeWtveDdJdEZ5LU1EcGZqbWdnQy1BbjUtc0h6OGFkMFBYVUs5bm5zeEppZERSbVRZV2MweGtMbl9sa1hiRER1?oc=5",
+        "summary": "The Malaysian Reserve Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
+        "published": "Tue, 08 Dec 2026 00:54:38 GMT",
+        "published_kst": "2026-12-08T09:54:38+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -155,6 +147,6 @@
       }
     ]
   },
-  "wrap_summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said. Uncle Nearest whiskey founders charged in $250 million fraud / 엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" 한국경제 엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\" - 한국경제 / Why diesel prices are finally coming down from a historical high www.marketplace.org Why diesel prices are finally coming down from a historical high - www.marketplace.org",
+  "wrap_summary": "State Department payment system hacked, shut down: NBC diplomats was shut down after a cyberattack, NBC reported. / 코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 한국경제 코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세 - 한국경제 / The Malaysian Reserve Malaysia’s AI boom: How much economic value stays at home? - The Malaysian Reserve",
   "invest_summary": ""
 }
