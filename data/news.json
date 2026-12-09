@@ -1,74 +1,70 @@
 {
-  "date": "2026-12-09",
-  "generated_at_utc": "2026-12-09T13:51:19Z",
-  "cutoff_kst": "2026-12-09T22:51:00+09:00",
+  "date": "2026-12-10",
+  "generated_at_utc": "2026-12-09T19:29:17Z",
+  "cutoff_kst": "2026-12-10T04:29:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-        "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-        "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot. CNBC to launch new digital subscriptions and AI-powered investing tools on Jan.",
-        "published": "Wed, 09 Dec 2026 13:41:58 GMT",
-        "published_kst": "2026-12-09T22:41:58+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-        "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
-        "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality. Israel is one vote away from a post-Netanyahu era.",
-        "published": "Wed, 09 Dec 2026 13:26:27 GMT",
-        "published_kst": "2026-12-09T22:26:27+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-        "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-        "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC. 'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-        "published": "Wed, 09 Dec 2026 13:25:39 GMT",
-        "published_kst": "2026-12-09T22:25:39+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
-        "summary": "CBS News The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
-        "published": "Wed, 09 Dec 2026 13:23:08 GMT",
-        "published_kst": "2026-12-09T22:23:08+09:00",
+        "title": "U.S. Paper Mill tops 200 jobs at Chillicothe plant - Mahoning Matters",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lR1VjRDFzS2ZuXzVoZGV0VC1udm0tdzNzOUMxWjZLT2o3NElabGY2YldyMjBLMFNlLXAwcnV6Y0gxM01OcTF2bWhoeWhUaWRBYmxMdWhaMVVsbWxhazFGMUFvMEZ3enA2MVZDOVFwbldTbUV5bldjeg?oc=5",
+        "summary": "Paper Mill tops 200 jobs at Chillicothe plant Mahoning Matters U.S.",
+        "published": "Wed, 09 Dec 2026 19:20:33 GMT",
+        "published_kst": "2026-12-10T04:20:33+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Audi Wants 12,500 More German Jobs Gone While Planning $4 Billion US Factory - autoevolution",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3pITlBlV2E1Q0duYndWN3RaeE90S1ZKczRpUFY0eFVIUFlOT0pvMjFNVHpiS2l2bnRoa1Y0U3NDNFlReWgxSTF1WlZoNk0tSHJMNGtob1lEYzB6YTZHaktxRVNhMkYyVkd4U2prbVdia3ZHUmtKS3ljME9BNGxBNTFWeWlPRHRqaDJvbnRDdGxPa3hJX05MLTFOZUlmY3BsSnE5VVV1MzFMdHhCR1E1ZmNFNU5fMnJ2QXI3czhR?oc=5",
-        "summary": "Audi Wants 12,500 More German Jobs Gone While Planning $4 Billion US Factory autoevolution Audi Wants 12,500 More German Jobs Gone While Planning $4 Billion US Factory - autoevolution",
-        "published": "Wed, 09 Dec 2026 13:07:42 GMT",
-        "published_kst": "2026-12-09T22:07:42+09:00",
+        "title": "US Fed raises interest rates despite extraordinary Trump pressure - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFZoV0ZUY2VwNU9RV0UyOV9hZW1HOVNtZ3hmTkFPZjhFZklOelN0MXIwc0ZraDB6WUdfMDJ6Z1NDeGZvdXY3eTRDT21OQmFDWjZiS2VHZFFSNzN5Q2V5T3JiZFRPc1MyWUZIMkdPNTMwUzFtRl8zaER3MUlkTFdSa21LcG1abE9TSVpoX3o3eE5sRGRtU3Q4?oc=5",
+        "summary": "US Fed raises interest rates despite extraordinary Trump pressure Yahoo Finance US Fed raises interest rates despite extraordinary Trump pressure - Yahoo Finance",
+        "published": "Wed, 09 Dec 2026 19:14:34 GMT",
+        "published_kst": "2026-12-10T04:14:34+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "$4"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-        "summary": "Gold rises as dollar pauses ahead of Fed rate decision Reuters Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
-        "published": "Wed, 09 Dec 2026 11:58:26 GMT",
-        "published_kst": "2026-12-09T20:58:26+09:00",
+        "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
+        "url": "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
+        "summary": "The Club name has gotten its mojo back after previous highs in May gave way to a tough slide into mid-September. Costco has it mojo back.",
+        "published": "Wed, 09 Dec 2026 19:06:18 GMT",
+        "published_kst": "2026-12-10T04:06:18+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+        "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+        "summary": "leadership team and reversing plans to integrate the North American supply chains of its food and beverage units. leadership, halts supply chain changes amid turnaround",
+        "published": "Wed, 09 Dec 2026 19:05:14 GMT",
+        "published_kst": "2026-12-10T04:05:14+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+        "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+        "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly. Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+        "published": "Wed, 09 Dec 2026 19:04:42 GMT",
+        "published_kst": "2026-12-10T04:04:42+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Flash: U.S. Fed hikes interest rate to tame persistent inflation - Xinhua",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RbGxrc0U4TklxN2xYdERsYUJQMTQ1X0VzdEtHdFRhUkRQWjNKUWZQRGxmVGVNYTFGR3pRbW9kNllHbXNTTmg0ZEpqaTFaSlJfVUxBMUExVkk0RTRZR2FabGxMTlh1ck1Pc3AzX2EzbllVSk1ZWXlHOTdTSmY?oc=5",
+        "summary": "Fed hikes interest rate to tame persistent inflation Xinhua Flash: U.S.",
+        "published": "Wed, 09 Dec 2026 19:04:15 GMT",
+        "published_kst": "2026-12-10T04:04:15+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -77,71 +73,70 @@
     ],
     "kr": [
       {
-        "title": "패스트패션의 역설…Z세대도 규제 원한다 - 한국섬유신문",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdFRHaTdZd214RjNQMkU1SkpkOWpiRHVQaXBaRUNhNDRJNXBEUXhxVUtBOGdDUHlqZ052WVdUVnFISUVEYWlrSnc1b29EbWlBbnBBU0dlOENzYy1sMkcxVTBBRE1CTVA5?oc=5",
-        "summary": "패스트패션의 역설…Z세대도 규제 원한다 한국섬유신문 패스트패션의 역설…Z세대도 규제 원한다 - 한국섬유신문",
-        "published": "Wed, 09 Dec 2026 13:28:32 GMT",
-        "published_kst": "2026-12-09T22:28:32+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "한국·환인도양연합, 해상 수송 안정과 청색경제 협력 논의 - 외교문화뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HVGtLZ1otNmNmbEduUDhPaTVVaGJuZWFnTnlsUUpiWmNhTmVnNGJfak9KNmsyMkdMYlppWldGUjFMX050amJDeTMyS3YzUldWTHpKNGNNckVZRHMwcUd2S2tVTV8?oc=5",
-        "summary": "한국·환인도양연합, 해상 수송 안정과 청색경제 협력 논의 외교문화뉴스 한국·환인도양연합, 해상 수송 안정과 청색경제 협력 논의 - 외교문화뉴스",
-        "published": "Wed, 09 Dec 2026 12:56:54 GMT",
-        "published_kst": "2026-12-09T21:56:54+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "ADB, 올해 한국 경제성장률 3.8%·내년 3.2%로 상향 전망 - 정책브리핑",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5USWtxclp2TzhKX0ZNT2gtSFZmVTZLbGd2TnB3b0RtTFdURmk4ZzVSbF9pcFFoZUF5YzdvZ1BCYTM5dlRfaUdDM2ZkVjNMaFBjSkV3TE5wR29oS0pma21MbXM1UGM4TGJFTlRsTQ?oc=5",
-        "summary": "ADB, 올해 한국 경제성장률 3.8%·내년 3.2%로 상향 전망 정책브리핑 ADB, 올해 한국 경제성장률 3.8%·내년 3.2%로 상향 전망 - 정책브리핑",
-        "published": "Wed, 09 Dec 2026 11:23:24 GMT",
-        "published_kst": "2026-12-09T20:23:24+09:00",
+        "title": "트럼프 300% 관세 경고에 흔들리는 한국 수출…철강 출하 늘고 솔리다임은 멈췄다 - 글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPem9FR0lOR1Q3c19GdUVJbzdDcnM4OG5mS1cxMGV1T0t2RzJ2cWVyb3Z3NzNQMjU4QWhHLWx5VFFrR2tBZTQxWk1DRzU1VDdERmp0Z2RnSTZ6MkVpTEhzeVdrZ2ZOZjJLTWpzUTJGdkotNkZIZ0l4a2JnV2FnV0M5U013?oc=5",
+        "summary": "트럼프 300% 관세 경고에 흔들리는 한국 수출…철강 출하 늘고 솔리다임은 멈췄다 글로벌이코노믹 트럼프 300% 관세 경고에 흔들리는 한국 수출…철강 출하 늘고 솔리다임은 멈췄다 - 글로벌이코노믹",
+        "published": "Wed, 09 Dec 2026 18:15:00 GMT",
+        "published_kst": "2026-12-10T03:15:00+09:00",
         "domain": "google.com",
         "key_figures": [
-          "3.8%",
-          "3.2%"
+          "300%"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[한국은 지금] 범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정 - VOA 한국어 홈페이지",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rd1FKQjROR0VncFlxLVZDZXRtQXNTMlp6VW5lUHh1Tng4ZzFHNUJOR2ZxX01wUHFYR2ZaeVVhWHVMZHhGVVVVUDZuTGRPVm9nenNub0FGMk1wZGZUYnQ1NVpRTFJfSEtzMURKd0RsR3VjUHfSAXZBVV95cUxQd29feG5nblU1bkVMdDRvcGg0dlVVRzUwT2E4RGZsV2RiUHJMYzdyTU1kbHJhSU1acGVoRm4ya3ZoZ2pwcnVQZl9jX3pRQy1aT0JOblJIa3p5WGc2Sm1QeHF4Q2J6MFliN3dnNE9xNU9tMmp5d3FB?oc=5",
+        "summary": "[한국은 지금] 범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정 VOA 한국어 홈페이지 [한국은 지금] 범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정 - VOA 한국어 홈페이지",
+        "published": "Wed, 09 Dec 2026 18:07:26 GMT",
+        "published_kst": "2026-12-10T03:07:26+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[CIA 비밀해제 문건 ③] OSS 한국인 훈련부터 한국 정치 상황까지…CIA가 주목한 한반도 - VOA 한국어 홈페이지",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVBlWk9ON2RsSkZxeERTV3lJNnJlZ1dKWXN4S1gwdktVVmJPeXZ1TGNtTVdnRVlfZjlUQ1lOaUk5bE5pM05CWHBjeVhMcm9pY2NEaC1VaWh3UUczaTVCeUg1X3lPZTBWbGN2eVV6czg3TEYzV0ZQVWhhcnpKZkxtblZOQTdLQlJzSGxWLdIBjAFBVV95cUxPVVBlWk9ON2RsSkZxeERTV3lJNnJlZ1dKWXN4S1gwdktVVmJPeXZ1TGNtTVdnRVlfZjlUQ1lOaUk5bE5pM05CWHBjeVhMcm9pY2NEaC1VaWh3UUczaTVCeUg1X3lPZTBWbGN2eVV6czg3TEYzV0ZQVWhhcnpKZkxtblZOQTdLQlJzSGxWLQ?oc=5",
+        "summary": "[CIA 비밀해제 문건 ③] OSS 한국인 훈련부터 한국 정치 상황까지…CIA가 주목한 한반도 VOA 한국어 홈페이지 [CIA 비밀해제 문건 ③] OSS 한국인 훈련부터 한국 정치 상황까지…CIA가 주목한 한반도 - VOA 한국어 홈페이지",
+        "published": "Wed, 09 Dec 2026 16:59:42 GMT",
+        "published_kst": "2026-12-10T01:59:42+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "Airshow China highlights global manufacturers' growing integration into China's aviation supply chain - Global Times",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pVWthaEFZUW5EaG1QVENTLVhlRG9EakdkSHM0TmVLbzFYWUl5U1BnMmo1MDNNVzFLalppQU0zb2VlTHNOUnloWXJ5SGdoUk1SajBLeF81Q3N6dzNDNF9SX0lB?oc=5",
-        "summary": "Airshow China highlights global manufacturers' growing integration into China's aviation supply chain Global Times Airshow China highlights global manufacturers' growing integration into China's aviation supply chain - Global Times",
-        "published": "Wed, 09 Dec 2026 12:59:00 GMT",
-        "published_kst": "2026-12-09T21:59:00+09:00",
+        "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London - gCaptain",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckJEdjk2Y0xpMVd3bVBGa2p1ZUFrQ0tTYzJydTJsUmtjS3MtUV9vSXdsSkl2UjZtZjlRMkFPdGhuNFB1MzNWWTRVQmFyb014akdyVHhLSGlPWlVhSFBieTN4MDBPSGZZT3hvdDNDZDFNR0p0T0NzeVBHS1o1dmJPeU0zWk9iNGQ1d203TUdMNWwtcWVORnFrREZYcmFyNWs4MXQ1Yl8tbw?oc=5",
+        "summary": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London gCaptain Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London - gCaptain",
+        "published": "Wed, 09 Dec 2026 17:27:06 GMT",
+        "published_kst": "2026-12-10T02:27:06+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Aerospace Supply Chain Strain Persists, Making Contract Terms and Procurement Strategy Critical - Avi-Go",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yamplaHNkcGxyYVJJbHpxQ0dVdVhNQ1hIczRORGVjeEE1YmU1QXA1TFhWb2h0NW5vdWR2NWRYcFY2OTFDbFV4Q1NTOXA3aWhBbmwwYi1RMDJrZVpFYTVYOG10RTg2bHZEYzJnWGlaYTFMc3M?oc=5",
-        "summary": "Aerospace Supply Chain Strain Persists, Making Contract Terms and Procurement Strategy Critical Avi-Go Aerospace Supply Chain Strain Persists, Making Contract Terms and Procurement Strategy Critical - Avi-Go",
-        "published": "Wed, 09 Dec 2026 12:49:55 GMT",
-        "published_kst": "2026-12-09T21:49:55+09:00",
+        "title": "Kennametal Enters Tungsten Agreement in Uganda to Diversify Global Supply Chain - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTRXVlJUcUVLc1E0WDNQQ2lXN2N0WDAzWF9pYVpaRnFjMkMtNnQ2TjdrZVpVYUw5S2tnaE1WNlVnNDNXMk5fenJicDhra1QwTWs1MjFla3BGUVA3UXh4a0x0YUFoVG5kNkpRSGJ6dFBlZ1laaDNNUlFBWDNyeWV5dy1fcHliNlBMY1BVY0dFWjRwQTZDNG1QRGJkRlFCLXNNUFFkc2FXZGRGRGY2SEEyTDBBQWdEVmxLT0dxRTNDWXd3dVZ6X1BfQWxpRF8?oc=5",
+        "summary": "Kennametal Enters Tungsten Agreement in Uganda to Diversify Global Supply Chain marketscreener.com Kennametal Enters Tungsten Agreement in Uganda to Diversify Global Supply Chain - marketscreener.com",
+        "published": "Wed, 09 Dec 2026 17:10:16 GMT",
+        "published_kst": "2026-12-10T02:10:16+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5",
-        "summary": "Iran’s sanctions-busting oil trader is off death row and back in business in London Reuters Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
-        "published": "Wed, 09 Dec 2026 12:04:42 GMT",
-        "published_kst": "2026-12-09T21:04:42+09:00",
+        "title": "Kennametal Announces Strategic Tungsten Agreement in Uganda to Diversify its Global Supply Chain - PR Newswire",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTG9rWGpUY3pzZkVYZUdKTkVQMjBPV0h2TGZWUHNrZmoyN2Z6RDN0SExuRE9seFhsV2VVM2FZSDBzUDdNVk1sUmt0NFZ3YWVJYUEydE9ETDl3VUF3cUxEbnVWU29iUXBGYW9sUjBCdF9GYkl6TnBJMGV4YUVpT0Q2cFNHYzdZck9qS0VfRmN5OHl3amVKWXBhRnhWSHFyQkpkRzhRTkd3YlZHMTgyM05BNzJ3S0dLYjRDbHRyb0tMRnFNcG1aT1NCUVRLYnpjdjNQa2xPd2hEbmhMQUg0cUU5bnUtMmNWLTg?oc=5",
+        "summary": "Kennametal Announces Strategic Tungsten Agreement in Uganda to Diversify its Global Supply Chain PR Newswire Kennametal Announces Strategic Tungsten Agreement in Uganda to Diversify its Global Supply Chain - PR Newswire",
+        "published": "Wed, 09 Dec 2026 16:42:00 GMT",
+        "published_kst": "2026-12-10T01:42:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -149,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot. CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. / 패스트패션의 역설…Z세대도 규제 원한다 한국섬유신문 패스트패션의 역설…Z세대도 규제 원한다 - 한국섬유신문 / Airshow China highlights global manufacturers' growing integration into China's aviation supply chain Global Times Airshow China highlights global manufacturers' growing integration into China's aviation supply chain - Global Times",
+  "wrap_summary": "Paper Mill tops 200 jobs at Chillicothe plant Mahoning Matters U.S. / 트럼프 300% 관세 경고에 흔들리는 한국 수출…철강 출하 늘고 솔리다임은 멈췄다 글로벌이코노믹 트럼프 300% 관세 경고에 흔들리는 한국 수출…철강 출하 늘고 솔리다임은 멈췄다 - 글로벌이코노믹 / Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London gCaptain Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London - gCaptain",
   "invest_summary": ""
 }
