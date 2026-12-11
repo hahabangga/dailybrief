@@ -1,108 +1,107 @@
 {
   "date": "2026-12-11",
-  "generated_at_utc": "2026-12-10T21:27:14Z",
-  "cutoff_kst": "2026-12-11T06:27:00+09:00",
+  "generated_at_utc": "2026-12-11T03:09:33Z",
+  "cutoff_kst": "2026-12-11T12:09:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Commentary: The *!&#!! legacy of White House Comms Director Steven Cheung - Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxFRi1oNVd6X1lSNGlfVGk2cVJfZE41am5IRW9URllPTE9oWUJTNW1hWG12T1hOZUNiNnQzOXc2Rzh2V29FMG5mNEo0LUZJTmd6ZVJrVFdvYkNOU0RrdTFpS25WV2toWWczT0txMjR3Rmh4TmdPSHF1YWs0aGVsV19JXzdKNVZmVTFFVmlIWmkySUE4TFhxUy1sYTJQWUVYcEpCUzZqRWdjLXdvN24w?oc=5",
-        "summary": "legacy of White House Comms Director Steven Cheung Los Angeles Times Commentary: The *!&#!!",
-        "published": "Thu, 10 Dec 2026 21:25:42 GMT",
-        "published_kst": "2026-12-11T06:25:42+09:00",
+        "title": "Trump invites Eisenkot to White House, he tells Axios - Axios",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
+        "summary": "Trump invites Eisenkot to White House, he tells Axios Axios Trump invites Eisenkot to White House, he tells Axios - Axios",
+        "published": "Fri, 11 Dec 2026 01:38:23 GMT",
+        "published_kst": "2026-12-11T10:38:23+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-        "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-        "summary": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy. Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-        "published": "Thu, 10 Dec 2026 21:15:52 GMT",
-        "published_kst": "2026-12-11T06:15:52+09:00",
+        "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+        "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+        "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark. Chinese AI models lose ground as U.S.",
+        "published": "Fri, 11 Dec 2026 01:35:49 GMT",
+        "published_kst": "2026-12-11T10:35:49+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-        "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-        "summary": "cybersecurity official, sounded the alarm at her confirmation hearing on threats. Kirsten Davies, the nominee to be the top U.S.",
-        "published": "Thu, 10 Dec 2026 21:14:53 GMT",
-        "published_kst": "2026-12-11T06:14:53+09:00",
+        "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+        "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+        "summary": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter It certainly looks like Costco has gotten back to its winning ways.",
+        "published": "Fri, 11 Dec 2026 01:16:12 GMT",
+        "published_kst": "2026-12-11T10:16:12+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-        "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-        "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-        "published": "Thu, 10 Dec 2026 21:12:47 GMT",
-        "published_kst": "2026-12-11T06:12:47+09:00",
+        "title": "Trump signs boxing overhaul bill backed by UFC's White - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS01BZkNjd3lESE9NQTgwTkNsT3FpelBzVkw1cXBpVUhBU2VldVROQkw0N0NtTnBSd29SelJDYWpuZy12dTZlYXBjR2tnam5hMDdURmNZdTlaS1hVbUM1XzZxRTBDWU96b2FnaVdaM0RnLXZWM0Y1ZzBDZHdRU0tlUnFsQUZfaXNGV2wxVG9OdG5GMktlT0wwV2pHdms?oc=5",
+        "summary": "Trump signs boxing overhaul bill backed by UFC's White Reuters Trump signs boxing overhaul bill backed by UFC's White - Reuters",
+        "published": "Fri, 11 Dec 2026 01:16:03 GMT",
+        "published_kst": "2026-12-11T10:16:03+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Morning Wrap | U.S. Stocks Tumble on Hot Inflation; SGX Tightens Rules on Requisitioned Meetings - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlJVZG8zNGt3enN2MTEwV1V0LVpTMEdyUWt1Mms2NUl0a2NSSGNJY1BQaVAtSV9WS3YzWlpsVmdxNWFMTy1kaUs1eGY1eHdZQ3dWQkEtZDZ4S0tKRkpqeTUyODNWanhfRXRyY0VydklmSWRSSHhncDJfWjQtWERlVmFSbEpfQ1FRN09Nb0h5UmpRT1FCSlNFQXIyWUdFdFVQbmhwUE1ndFI?oc=5",
+        "summary": "Stocks Tumble on Hot Inflation; SGX Tightens Rules on Requisitioned Meetings Moomoo Morning Wrap | U.S. Morning Wrap | U.S.",
+        "published": "Fri, 11 Dec 2026 01:12:00 GMT",
+        "published_kst": "2026-12-11T10:12:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+        "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+        "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic. Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+        "published": "Fri, 11 Dec 2026 00:56:16 GMT",
+        "published_kst": "2026-12-11T09:56:16+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "1%",
-          "90%"
+          "$1"
         ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Guest editorial: A Democratic agenda the White House just might love - Marin Independent Journal",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN042LUZBTkFLS3ZSbU5NeVRqYVA2YXBFdFV0WnNDc0ZYNXZMZmk0SWFDdGs0ajJCTFBMdnRzQlloM09hRk1UZjNObFIxNlBOWjFGc3g4ZW53YlZZU3U0RHFZRTVDeUJPZzdtaFg3Ymt3SktOMm5sZUNMYUwyMzhfeHFzbDYwX2tlRkc2Q2N0bXNqd29DQTBfRTRpanVYbng1Z0RaWFVB?oc=5",
-        "summary": "Guest editorial: A Democratic agenda the White House just might love Marin Independent Journal Guest editorial: A Democratic agenda the White House just might love - Marin Independent Journal",
-        "published": "Thu, 10 Dec 2026 21:00:24 GMT",
-        "published_kst": "2026-12-11T06:00:24+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump orders White House lawyers to review pardon industry - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZZUdUS1JVRTktc21vVGJiNDh2R3dyX2VVOXJSZ3p6aTdSV2JBYkM1ZkFMVFh6R0diaTE4UjhjV0Nvb1lFaTNxcWN1SXdiTFhJVTJ2WGdYNHFRcVhDQmxHcUhoNVdQWElfaGc?oc=5",
-        "summary": "Trump orders White House lawyers to review pardon industry CBS News Trump orders White House lawyers to review pardon industry - CBS News",
-        "published": "Thu, 10 Dec 2026 20:49:01 GMT",
-        "published_kst": "2026-12-11T05:49:01+09:00",
-        "domain": "google.com",
-        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "[OECD 30년] ③ 성장 신화 넘어 다음 30년…한국 경제 대전환 과제 - 매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTXI0LUQ2ajN4blR1bDNwOG8zYkY0U01DbUI4aWdrbkVFOG1uOVlKaVZZanN6N1R6alBGTnVvUF9nbENFWmIzNTljaHdsY0ZJTFE?oc=5",
-        "summary": "[OECD 30년] ③ 성장 신화 넘어 다음 30년…한국 경제 대전환 과제 매일경제 마켓 [OECD 30년] ③ 성장 신화 넘어 다음 30년…한국 경제 대전환 과제 - 매일경제 마켓",
-        "published": "Thu, 10 Dec 2026 21:13:03 GMT",
-        "published_kst": "2026-12-11T06:13:03+09:00",
+        "title": "[오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tZTdYSVpDc0NYaUNnczB1dndCQXlleGxEeWpDcThBbDl5X2JvMjRhenVhWEU2UHNiU0JMbDBWM192V01CNWNXaVhKSHFOalJ1T3ExWGZZNXZvdw?oc=5",
+        "summary": "[오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세 한국경제 [오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세 - 한국경제",
+        "published": "Fri, 11 Dec 2026 02:40:48 GMT",
+        "published_kst": "2026-12-11T11:40:48+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[OECD 30년] ① 수출 5.5배·GDP 2.9배…세계 제조·혁신 강국으로 - 매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wWWZJclptTDlQc2dyaG13QnQ0MXItR1c5NHYyLVQxb216X3MzYmVzSlZyX3VtclRTOVFDanl4YkczQ1lyOGVtMUFRMmlpejdnTVE?oc=5",
-        "summary": "[OECD 30년] ① 수출 5.5배·GDP 2.9배…세계 제조·혁신 강국으로 매일경제 마켓 [OECD 30년] ① 수출 5.5배·GDP 2.9배…세계 제조·혁신 강국으로 - 매일경제 마켓",
-        "published": "Thu, 10 Dec 2026 21:13:01 GMT",
-        "published_kst": "2026-12-11T06:13:01+09:00",
+        "title": "李대통령 \"코스피 너무 빨리 올라 불안했다…이제 조정 국면\" [영상] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBybURubUJWN3JOeWU5eEV0YzFDUWwzZDFLaWRwdlBEb19md3Z4WkRab1c5NV9qQkJDQUNTdFhZYVdmcjRKU2d4VXJrOGdRTF9rVEhMbmVISDJlZw?oc=5",
+        "summary": "李대통령 \"코스피 너무 빨리 올라 불안했다…이제 조정 국면\" [영상] 한국경제 李대통령 \"코스피 너무 빨리 올라 불안했다…이제 조정 국면\" [영상] - 한국경제",
+        "published": "Fri, 11 Dec 2026 02:13:00 GMT",
+        "published_kst": "2026-12-11T11:13:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국경제硏·한중과기협력센터, 중국 과학기술 전망 서적 발간 - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkYktSZWlmcF9iQ3VSNmlFSkE1dXhObnV1enY1b1dRaDRfRzZDbFdFV3dxVURwSWU3UDBKM1RVVkJfWUstQVdQbWhHMVF5ZEk1ZnpFeENUQURKVTTSAWBBVV95cUxNb1c3T2RvS0dITVgzQ2E3NEJESE1lZWhMN0wxNWU4aXZoT0xPcW4xeEJDTERlbFlOLWhOVmRKb3BVLUhkX0hzMmN0SG94YmpReVpkUkdINmNMTHJrdnZiSXE?oc=5",
-        "summary": "한국경제硏·한중과기협력센터, 중국 과학기술 전망 서적 발간 연합뉴스 한국경제硏·한중과기협력센터, 중국 과학기술 전망 서적 발간 - 연합뉴스",
-        "published": "Thu, 10 Dec 2026 21:00:07 GMT",
-        "published_kst": "2026-12-11T06:00:07+09:00",
+        "title": "한국의 기술 서비스 수출, 무엇이 문제인가? - 중소기업신문",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4RXpZenIwTUxzYi1UZXN4c0F0VG5pbmliVlhVbl92U2hfdmNiTElabWIxMmFpRmh0MWFCZ0NVRlV4cHU2UVV5MHR4bEJTZDRGeHd6bGRQYWE4LUZfdHRkQjloaHF1TWlZLW9GTw?oc=5",
+        "summary": "중소기업신문 한국의 기술 서비스 수출, 무엇이 문제인가?",
+        "published": "Fri, 11 Dec 2026 01:53:59 GMT",
+        "published_kst": "2026-12-11T10:53:59+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -110,6 +109,17 @@
       }
     ],
     "world": [
+      {
+        "title": "Foodservice Delivery Under Pressure - SupplyChainBrain",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0ZGZWlHUGFYMHExUEtrNzJmdDY5b1pHM2ZWNmd4MHBnNk1vbEZkb1UyN1JTaXNtY2RBOWNOaDdxNUFhUTdLWWlQbmllbV9fSUo0MkoyblFoZk1rM0MwQ2dwV0R5QmJsTk5TSjczeFQ5SGhJS24yUU10Zm9ZeC1GUGJsek13ZXVWX3k0dHF2eG1TaThnbnFVMlVHMXowOERlajZGVjhkWQ?oc=5",
+        "summary": "Foodservice Delivery Under Pressure SupplyChainBrain Foodservice Delivery Under Pressure - SupplyChainBrain",
+        "published": "Fri, 11 Dec 2026 00:26:18 GMT",
+        "published_kst": "2026-12-11T09:26:18+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Fyffes Strengthens Human Rights and Environmental Due Diligence Across Global Supply Chain; Caoimhe Buckley Comments - AndNowUKnow",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdzRfZXdiRE55aUt2MDJOU2tQVEhwRHVfYUd1NnBCSnNOa3VJd2NHblhzNXB6Q0d5N3JsOWx0MEM1QUdfMUxrOWxTWHlqMWR4OWJuQXhPV3MyMElJWVYxdXN6LXNab01pREVaOXpEd3RnVmtUMG9rLVhxd3B1SzdmQXlTVThyY3FPRWVHcTNucG1VU0tUTjhHcWFibmp2TUFoNVpVdTdvcVl5Y3RfWk1UdWprcDd2U2dlYWo5OWF5TnZnNnJGQWdV?oc=5",
@@ -122,22 +132,11 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "How Nestlé Strengthens Local Supply Chains in Africa - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFVEdnAyYjI3bm1RMnJWcDBfUjNRMklXdEpjZi12ay1NX0NJSEtNODRqd0xCUjdlT3U2cFBZRVFPRV9oOG1NX2xIT0l3WDFxVm1LZkZSUV9SMFl4RnY0Tml4ekd6M0pNUlRkalFsdkVsVjRaUWFPT0xGcDRMalJPdmFrSi1ZVmhsRXg1YVlHc3A4TlE0RHllb1NDLTl6X0FoR055bEtWaHZMaE5VZzZMNjFZVjhld1VvTXVrZHZn?oc=5",
-        "summary": "How Nestlé Strengthens Local Supply Chains in Africa Supply Chain Digital How Nestlé Strengthens Local Supply Chains in Africa - Supply Chain Digital",
-        "published": "Thu, 10 Dec 2026 17:15:54 GMT",
-        "published_kst": "2026-12-11T02:15:54+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Maserati's Two-Track Supply Chain: China Tech, Italian Build - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd1haV1VfdHFoUm92djBXel90cVVMYnpySjF0NHBfck43NkxaOUpwclNjQ1YzZlBEa2J4N3ZJT3pFZ25ZdDFlMkVpQy1NTnNrYWhiLUJ6eXY2Vk9BVlRWQUZYZEtGZjk4NjhmMWhWaC1aODYyVHRrWUJlNXNDQkhEWW9sak9jTjFkMUVlOXFWSnJvRTdvTTUyUExKRnlJQnZ2bng4aHpQcHNUTjQ?oc=5",
-        "summary": "Maserati's Two-Track Supply Chain: China Tech, Italian Build Supply Chain Digital Maserati's Two-Track Supply Chain: China Tech, Italian Build - Supply Chain Digital",
-        "published": "Thu, 10 Dec 2026 16:55:39 GMT",
-        "published_kst": "2026-12-11T01:55:39+09:00",
+        "title": "Mars, Danone Launch New Program to Reduce Emissions from U.S. Dairy Supply Chain - ESG Today",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0IxV0FJRTZRX0d6QUp1dlh4VzV6OVZVR2U2eFZGUHlIUlhVSkFtS3ItdmktMlB6YklHeTFGSDdRQWlVcjFpRlF6SUN4VEw5OVRQbjJoRS1SSEp3TjdkUk5GOUFHbmt2RG8xNndoU0x3SXY5ODNKazlmNVlTMmk1Q25OR1dOejdtUHZEVnk3cWZJVmZVY3FfX3hURlVrTXBabUVhbW9nTQ?oc=5",
+        "summary": "Dairy Supply Chain ESG Today Mars, Danone Launch New Program to Reduce Emissions from U.S. Dairy Supply Chain - ESG Today",
+        "published": "Thu, 10 Dec 2026 17:32:24 GMT",
+        "published_kst": "2026-12-11T02:32:24+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -145,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "legacy of White House Comms Director Steven Cheung Los Angeles Times Commentary: The *!&#!! / [OECD 30년] ③ 성장 신화 넘어 다음 30년…한국 경제 대전환 과제 매일경제 마켓 [OECD 30년] ③ 성장 신화 넘어 다음 30년…한국 경제 대전환 과제 - 매일경제 마켓 / Fyffes Strengthens Human Rights and Environmental Due Diligence Across Global Supply Chain; Caoimhe Buckley Comments AndNowUKnow Fyffes Strengthens Human Rights and Environmental Due Diligence Across Global Supply Chain; Caoimhe Buckley Comments - AndNowUKnow",
+  "wrap_summary": "Trump invites Eisenkot to White House, he tells Axios Axios Trump invites Eisenkot to White House, he tells Axios - Axios / [오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세 한국경제 [오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세 - 한국경제 / Foodservice Delivery Under Pressure SupplyChainBrain Foodservice Delivery Under Pressure - SupplyChainBrain",
   "invest_summary": ""
 }
