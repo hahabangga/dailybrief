@@ -1,16 +1,49 @@
 {
   "date": "2026-12-13",
-  "generated_at_utc": "2026-12-12T16:10:26Z",
-  "cutoff_kst": "2026-12-13T01:10:00+09:00",
+  "generated_at_utc": "2026-12-12T21:06:42Z",
+  "cutoff_kst": "2026-12-13T06:06:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-        "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-        "summary": "We trimmed a number of trim positions and selectively bought the dip in other names. AI financing fears and a hawkish Fed hammer stocks.",
-        "published": "Sat, 12 Dec 2026 15:33:14 GMT",
-        "published_kst": "2026-12-13T00:33:14+09:00",
+        "title": "White House lowers expectations for Trump-Xi meeting in Miami - Politico",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5",
+        "summary": "White House lowers expectations for Trump-Xi meeting in Miami Politico White House lowers expectations for Trump-Xi meeting in Miami - Politico",
+        "published": "Sat, 12 Dec 2026 20:29:00 GMT",
+        "published_kst": "2026-12-13T05:29:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida. Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "published": "Sat, 12 Dec 2026 20:28:14 GMT",
+        "published_kst": "2026-12-13T05:28:14+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT25ZX0h2OFRrVVc3QWo0N1NZNTVEai11SWxPZnB0ZTJ3OEpBR01uNEs3aE4zdTdHUENVVTM2NUJMd2lmai10MmtUaldieC1NRWV5eExQVzRqeGxrN3N4WkM2dmpPbXBwMmZaVlRMSUx6R0kyYVBYeWo3TWc1aHRSQVhlY1R6eDBw0gGOAUFVX3lxTE1kRHh4bzRhWURRUEVxemo0M3FMUVdVWF9GVjZ0Zmd3enVNVkZWTmhvVEU1dFlLMmt6SkJIeDNMb3RBWE45YVRaMjJhWkh5RUxzLXJhakE2eS1FamNqS1BlNXNZM1g3aWFVMVJoN25ub2F6U0kxdU5sWS05RWthS010Qk9pVGZ4YzRxd2RvcWc?oc=5",
+        "summary": "White House reports Trump will sign trade deal with Vietnam during G20 summit The Hill White House reports Trump will sign trade deal with Vietnam during G20 summit - The Hill",
+        "published": "Sat, 12 Dec 2026 20:15:00 GMT",
+        "published_kst": "2026-12-13T05:15:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump signs bill that keeps the government open and averts shutdown - PBS",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk5aDdfMkRhUGE5cHlHaHJDbjBoZ283MkhoSnA3SUpIY1dmRF9HcGo2R01vdDhKUWhSamxVNmFUOW81ZkVDU05FMkYxOF9OSWJaOE9WYjZHc2ZXbFZqcGhPUjdVSU5iVWg1cEhvT2tRY3ZGVWd2aWxFdUR0X0owTDJ4eFhLU29lOWdVLU9oT0RNdHV4Q3ZBM0FEQUVoT21OcDVZNktIRlY?oc=5",
+        "summary": "Trump signs bill that keeps the government open and averts shutdown PBS Trump signs bill that keeps the government open and averts shutdown - PBS",
+        "published": "Sat, 12 Dec 2026 18:53:16 GMT",
+        "published_kst": "2026-12-13T03:53:16+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -19,55 +52,20 @@
         "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
         "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
         "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing. Principal customer: I haven’t been able to see my 401(k) for days.",
-        "published": "Sat, 12 Dec 2026 14:30:01 GMT",
-        "published_kst": "2026-12-12T23:30:01+09:00",
+        "published": "Sat, 12 Dec 2026 18:20:23 GMT",
+        "published_kst": "2026-12-13T03:20:23+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-        "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
-        "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid. New Medicaid work rules arrive in 2027.",
-        "published": "Sat, 12 Dec 2026 14:30:01 GMT",
-        "published_kst": "2026-12-12T23:30:01+09:00",
+        "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+        "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve. 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "published": "Sat, 12 Dec 2026 18:00:01 GMT",
+        "published_kst": "2026-12-13T03:00:01+09:00",
         "domain": "cnbc.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Economic update: U.S. jobs, unemployment & inflation - NEWS10 ABC",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbk5wd0Zya20yZ1hYbkZPWExNWkxiVDIwc2ZKdWVxbmRiZmNsRXhSYUlONVd6RDZuUmdHMTRTNF85NFZCR0NoTXhCcU0tOUtEbzhBLWFtTnZqSnh5SDNOdS1ON3RCS3FMX1YwYXhSTEVUdzNORGZhcTdadlMycXAtbkYxSXZlNnRrTzlRNzlKdw?oc=5",
-        "summary": "jobs, unemployment & inflation NEWS10 ABC Economic update: U.S. jobs, unemployment & inflation - NEWS10 ABC",
-        "published": "Sat, 12 Dec 2026 13:32:52 GMT",
-        "published_kst": "2026-12-12T22:32:52+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Bringing up baby … in the White House? AOC decided the US may not be ready - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQczJzWnhuM0E5SlZYM2lkc3VDeDhZYUhINEE0Q0ZIU2dGMjJDZG1sZDhYUEZiTTE1a0RZTEJhRG5QeW93SmxxaGxNZERadTZOX3ZEcm5qR1k5b3FranBZb20yLUZzdTkyN3JfSXlZRnAwbC1RSEJzT0w3a3d3VFIycEVfdUZDWVRFOGM1LWxhSDIzSmdadFc3TFc0N21lSXVJdDlpSEpR?oc=5",
-        "summary": "AOC decided the US may not be ready The Guardian Bringing up baby … in the White House? Bringing up baby … in the White House?",
-        "published": "Sat, 12 Dec 2026 13:02:00 GMT",
-        "published_kst": "2026-12-12T22:02:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
-        "summary": "US Senate passes funding bill that also gives Trump control over Copyright Office Reuters US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
-        "published": "Sat, 12 Dec 2026 12:15:30 GMT",
-        "published_kst": "2026-12-12T21:15:30+09:00",
-        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,33 +73,35 @@
     ],
     "kr": [
       {
-        "title": "국고처 5부 - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmJGMTJVNTFQZDhqRlNUa0hwUDJ4ajYwYTM2S3F0aTQ1TkZ3eEp1X2lnVDFOVVJheEtLVWNIQlRwZTRCSkc3TENiQzdyT0FQd21vU3VuWDQwei1SRGdvUlZtZFExQUxNdy1oUWV4Vms4SGhpdG40Mk5uT0J4Z1NmMEtqVFp6ZFc3R1ExdHk3MDNFcDZYRUxSTUVQQ3RMenZTUkhJ?oc=5",
-        "summary": "국고처 5부 한국경제TV 국고처 5부 - 한국경제TV",
-        "published": "Sat, 12 Dec 2026 13:03:39 GMT",
-        "published_kst": "2026-12-12T22:03:39+09:00",
+        "title": "\"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84WWwwbjhNN2hlb05TTEg4ZG5lU1o1alhfTW9vdjhnaWxoT0twZ3J1dzlTQlMtalVPNDRENWx1Y3JJal9OWGpaUWYtWmVIX0dCYzlseXo4dlgwZw?oc=5",
+        "summary": "\"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] 한국경제 \"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] - 한국경제",
+        "published": "Sat, 12 Dec 2026 21:00:04 GMT",
+        "published_kst": "2026-12-13T06:00:04+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "3500"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "박근혜 탄핵 10년, 지금은 '탄핵의 시대'…\"탄핵이 습관처럼 반복된다\" - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSXzJabUpScVpTaEQ2Q3pRMUUtX092b0NJd050Q2pqZDFleXNKT1FtLUhyRHA3MnJXYnJaYVNnX1Y5eVF4ajJlUGFVVTNFemE2aWxjQ2REWEY4Z3BocG00YmxVcGFoSTdsN1RIWDNLNHBkUnF2eU9nZ0JB?oc=5",
+        "summary": "박근혜 탄핵 10년, 지금은 '탄핵의 시대'…\"탄핵이 습관처럼 반복된다\" 조선일보 박근혜 탄핵 10년, 지금은 '탄핵의 시대'…\"탄핵이 습관처럼 반복된다\" - 조선일보",
+        "published": "Sat, 12 Dec 2026 20:00:00 GMT",
+        "published_kst": "2026-12-13T05:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmNDSG9uQUVVWjZxbXVacTRNNk9ZTm5uTE1pWU5QMjV2MEtsSmR1b1ZjWVNhRE4tNFJOdFNQZmltTjd0Q1N1RUVtZ2pfaDh0aTdhaE5IeFEwcVVtTzR6TDFIaERlSkRDelM5cGlONmE?oc=5",
-        "summary": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 굿모닝베트남미디어 [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
-        "published": "Sat, 12 Dec 2026 11:05:31 GMT",
-        "published_kst": "2026-12-12T20:05:31+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xanc4SHdFZEt0WEU0UE1FOXY3VTd6cFdEM2VJYV9SRHJJZHgwcU9IVHdVQmw4bU1ISzQ4UVFPbTNmWVBScEVFbTBOWnRzQkNkMHlZbWQxYzZKZzZ0RDN1NGVPWDNwVFY4QW9GWVhWVXZMMWQtLW53?oc=5",
-        "summary": "트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ 한국경제TV 트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ - 한국경제TV",
-        "published": "Sat, 12 Dec 2026 10:22:00 GMT",
-        "published_kst": "2026-12-12T19:22:00+09:00",
+        "title": "ICJ “대법원장 탄핵… 한국의 국제법상 의무에 명백히 배치” - 천지일보",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md3ppVzUtalFXRHFDT3RGSGg1aERHRTJWQlBqZ1FmaXAtUm5weEJBT19lSjNiRjNZa3FOUzVTUk0xNGw4UU1IWkJFdjhzblFGTGtoV3BWT01LaU9NRlo5S3NDcWJDMFVkOUE?oc=5",
+        "summary": "ICJ “대법원장 탄핵… 한국의 국제법상 의무에 명백히 배치” 천지일보 ICJ “대법원장 탄핵… 한국의 국제법상 의무에 명백히 배치” - 천지일보",
+        "published": "Sat, 12 Dec 2026 16:29:07 GMT",
+        "published_kst": "2026-12-13T01:29:07+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -110,22 +110,22 @@
     ],
     "world": [
       {
-        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5",
-        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic New Castle News US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
-        "published": "Sat, 12 Dec 2026 13:39:36 GMT",
-        "published_kst": "2026-12-12T22:39:36+09:00",
+        "title": "Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVktKeGFkVmdKeGR2WjVZaDBfNmo1VjNFOUxFZVdzM29VVU9xMEdSVnJNYjdabXV5d1g4amxhd3F2ZzFwMEhrMFo3c0FnYW1HTTdQOFRoRFYwLWRJaDd6Nm5yZ0FmM2huaEozVGdKdHcwc3cyUnZjcnJKUDBNUEZHMDBrOU9sLTFjaTRIVnVZQWN5LVFEejQ2dVhzNENUZHhITllEYnIxUEljNlRXbFltYmlRR2tBeDlUYmRVaVBUY25wU191LTRjUXNNNVBaWWpr?oc=5",
+        "summary": "Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
+        "published": "Sat, 12 Dec 2026 17:55:14 GMT",
+        "published_kst": "2026-12-13T02:55:14+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "OpenAI sets up first mainland China subsidiary - ET Manufacturing",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjRZSzQ3QlRkQTEyUFFvNE5iR2FaZkN0NUR1VUZKcDZTTlg1YThjS3YtYUtJalVxQ2k4Ym44UFBjT3h4Sk05US1HS1pzUXpYaS0ycGp1Z0w1VzdmdzlzbHdKR2F6ekxzOEJsUjdnUVN2YTlJMC1NVlQ0UFVPbzF6dmxldHB0bVZlWlU5X19SYU14VGg3Skswa0JxS21iaWpId1ZNT1Y1dFZ1YS02a0NWb3FUbXp4OWpyYmRUbNIBwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQQ?oc=5",
-        "summary": "OpenAI sets up first mainland China subsidiary ET Manufacturing OpenAI sets up first mainland China subsidiary - ET Manufacturing",
-        "published": "Sat, 12 Dec 2026 10:01:24 GMT",
-        "published_kst": "2026-12-12T19:01:24+09:00",
+        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5",
+        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic New Castle News US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
+        "published": "Sat, 12 Dec 2026 13:39:36 GMT",
+        "published_kst": "2026-12-12T22:39:36+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -144,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "We trimmed a number of trim positions and selectively bought the dip in other names. AI financing fears and a hawkish Fed hammer stocks. / 국고처 5부 한국경제TV 국고처 5부 - 한국경제TV / US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic New Castle News US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
+  "wrap_summary": "White House lowers expectations for Trump-Xi meeting in Miami Politico White House lowers expectations for Trump-Xi meeting in Miami - Politico / \"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] 한국경제 \"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] - 한국경제 / Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
   "invest_summary": ""
 }
