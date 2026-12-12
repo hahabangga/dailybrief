@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-12",
-  "generated_at_utc": "2026-12-12T11:32:43Z",
-  "cutoff_kst": "2026-12-12T20:32:00+09:00",
+  "date": "2026-12-13",
+  "generated_at_utc": "2026-12-12T16:10:26Z",
+  "cutoff_kst": "2026-12-13T01:10:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "A pro-business mayor is shaking up France’s presidential race",
-        "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-        "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\" A pro-business mayor is shaking up France’s presidential race",
-        "published": "Sat, 12 Dec 2026 11:17:34 GMT",
-        "published_kst": "2026-12-12T20:17:34+09:00",
+        "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+        "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+        "summary": "We trimmed a number of trim positions and selectively bought the dip in other names. AI financing fears and a hawkish Fed hammer stocks.",
+        "published": "Sat, 12 Dec 2026 15:33:14 GMT",
+        "published_kst": "2026-12-13T00:33:14+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-        "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-        "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow. Europe is betting on homegrown energy startups to power its AI ambitions",
-        "published": "Sat, 12 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-12T15:00:01+09:00",
+        "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+        "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+        "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing. Principal customer: I haven’t been able to see my 401(k) for days.",
+        "published": "Sat, 12 Dec 2026 14:30:01 GMT",
+        "published_kst": "2026-12-12T23:30:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. Sunscreen Regulation Looks Beyond Its Borders - The Regulatory Review",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVUpkTFNiOThlME5YTzA1bUtxcnJsdFVncHU0Z1pOTXZueHJaSHpSQ0ItM3RXMFpLRmJuUU1XOEdVZ2FRMVY4LW42LTlVV0JZVFNlNHlBYkdlbUNQNUNZV1o1MU1HeGZCU3pySjAwZGg2MVVPVXN2NWpVNHVBRWxWcGE5VlRqNU5KeC0zMzZnVlh5Y1pKX1VJRVc5YldpbDg?oc=5",
-        "summary": "Sunscreen Regulation Looks Beyond Its Borders The Regulatory Review U.S.",
-        "published": "Sat, 12 Dec 2026 05:15:08 GMT",
-        "published_kst": "2026-12-12T14:15:08+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump - Federal News Network",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUdiRHZ4WEpjLVh4OUNsUlRLdGdFMFZaaUJneF9kUzVtbFNpVzBDMzN5ZFBTWVRaUXNubmlEZ1lXTG05ZG9BMWtsR0s4UXNQUFhZVHk2ZDY2SkQ5OFo4THRpNjVELS1zeDk2bW8wUVN4NUFNV1IyLWQwTXZoRHlldUxjZnBTLThZX3pNVy1YbVhzcG5QMkthN2xNei1CNjhubllXa01xbDdvUm1nbTcyRVFKemQxbk1WM0lDZklGck5BQ3dzYjNXRDNIbnRubDJ6R0pLX1VR?oc=5",
-        "summary": "Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump Federal News Network Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump - Federal News Network",
-        "published": "Sat, 12 Dec 2026 04:55:05 GMT",
-        "published_kst": "2026-12-12T13:55:05+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing - Scotsman Guide",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGJkc191SVhKalFibE5VcDJaVXQzM1AzUEFPVjlDVXdiMWN3Z1JWQTBBTWMtSEY3a1hwSzR5ZGswSEJBV0ZTZ3JoMzAxNEpOR3lhVkhLeHd0LU01SE1oUVZxNGVMNGlWb0ExMjlWUDRycDVfWnF6UUNIcDAzZG1HUWgxdkd0d19XOVFYUlJxVzltZ29VTTVkMWo4WjdOcTZGRHc?oc=5",
-        "summary": "Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing Scotsman Guide Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing - Scotsman Guide",
-        "published": "Sat, 12 Dec 2026 04:04:35 GMT",
-        "published_kst": "2026-12-12T13:04:35+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-        "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "summary": "The government funding bill will extend funding at current levels through March 2027. Senate passes funding bill, averting government shutdown with hours to spare",
-        "published": "Sat, 12 Dec 2026 02:05:02 GMT",
-        "published_kst": "2026-12-12T11:05:02+09:00",
+        "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+        "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
+        "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid. New Medicaid work rules arrive in 2027.",
+        "published": "Sat, 12 Dec 2026 14:30:01 GMT",
+        "published_kst": "2026-12-12T23:30:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "2027"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "kr": [
+      },
       {
-        "title": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmNDSG9uQUVVWjZxbXVacTRNNk9ZTm5uTE1pWU5QMjV2MEtsSmR1b1ZjWVNhRE4tNFJOdFNQZmltTjd0Q1N1RUVtZ2pfaDh0aTdhaE5IeFEwcVVtTzR6TDFIaERlSkRDelM5cGlONmE?oc=5",
-        "summary": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 굿모닝베트남미디어 [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
-        "published": "Sat, 12 Dec 2026 11:05:31 GMT",
-        "published_kst": "2026-12-12T20:05:31+09:00",
+        "title": "Economic update: U.S. jobs, unemployment & inflation - NEWS10 ABC",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbk5wd0Zya20yZ1hYbkZPWExNWkxiVDIwc2ZKdWVxbmRiZmNsRXhSYUlONVd6RDZuUmdHMTRTNF85NFZCR0NoTXhCcU0tOUtEbzhBLWFtTnZqSnh5SDNOdS1ON3RCS3FMX1YwYXhSTEVUdzNORGZhcTdadlMycXAtbkYxSXZlNnRrTzlRNzlKdw?oc=5",
+        "summary": "jobs, unemployment & inflation NEWS10 ABC Economic update: U.S. jobs, unemployment & inflation - NEWS10 ABC",
+        "published": "Sat, 12 Dec 2026 13:32:52 GMT",
+        "published_kst": "2026-12-12T22:32:52+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "너도나도 심더니 ‘헐값’ 됐는데… 과일 가격 오르는 이유 [프라이스&] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92SGY2ZlBIS2hqMjdlTGo1SlpDeTJBb2kzemRtQzBXZnFzVFZ1ZUE4NlRXVnZ0WXlMNWg0U3VMdnVwY01Vb0MzcG9oRHRWY05EUVNtdzY4amFNdw?oc=5",
-        "summary": "너도나도 심더니 ‘헐값’ 됐는데… 과일 가격 오르는 이유 [프라이스&] 한국경제 너도나도 심더니 ‘헐값’ 됐는데… 과일 가격 오르는 이유 [프라이스&] - 한국경제",
-        "published": "Sat, 12 Dec 2026 11:00:02 GMT",
-        "published_kst": "2026-12-12T20:00:02+09:00",
+        "title": "Bringing up baby … in the White House? AOC decided the US may not be ready - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQczJzWnhuM0E5SlZYM2lkc3VDeDhZYUhINEE0Q0ZIU2dGMjJDZG1sZDhYUEZiTTE1a0RZTEJhRG5QeW93SmxxaGxNZERadTZOX3ZEcm5qR1k5b3FranBZb20yLUZzdTkyN3JfSXlZRnAwbC1RSEJzT0w3a3d3VFIycEVfdUZDWVRFOGM1LWxhSDIzSmdadFc3TFc0N21lSXVJdDlpSEpR?oc=5",
+        "summary": "AOC decided the US may not be ready The Guardian Bringing up baby … in the White House? Bringing up baby … in the White House?",
+        "published": "Sat, 12 Dec 2026 13:02:00 GMT",
+        "published_kst": "2026-12-12T22:02:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
+        "summary": "US Senate passes funding bill that also gives Trump control over Copyright Office Reuters US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
+        "published": "Sat, 12 Dec 2026 12:15:30 GMT",
+        "published_kst": "2026-12-12T21:15:30+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "kr": [
+      {
+        "title": "국고처 5부 - 한국경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmJGMTJVNTFQZDhqRlNUa0hwUDJ4ajYwYTM2S3F0aTQ1TkZ3eEp1X2lnVDFOVVJheEtLVWNIQlRwZTRCSkc3TENiQzdyT0FQd21vU3VuWDQwei1SRGdvUlZtZFExQUxNdy1oUWV4Vms4SGhpdG40Mk5uT0J4Z1NmMEtqVFp6ZFc3R1ExdHk3MDNFcDZYRUxSTUVQQ3RMenZTUkhJ?oc=5",
+        "summary": "국고처 5부 한국경제TV 국고처 5부 - 한국경제TV",
+        "published": "Sat, 12 Dec 2026 13:03:39 GMT",
+        "published_kst": "2026-12-12T22:03:39+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmNDSG9uQUVVWjZxbXVacTRNNk9ZTm5uTE1pWU5QMjV2MEtsSmR1b1ZjWVNhRE4tNFJOdFNQZmltTjd0Q1N1RUVtZ2pfaDh0aTdhaE5IeFEwcVVtTzR6TDFIaERlSkRDelM5cGlONmE?oc=5",
+        "summary": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 굿모닝베트남미디어 [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
+        "published": "Sat, 12 Dec 2026 11:05:31 GMT",
+        "published_kst": "2026-12-12T20:05:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -109,6 +109,17 @@
       }
     ],
     "world": [
+      {
+        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5",
+        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic New Castle News US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
+        "published": "Sat, 12 Dec 2026 13:39:36 GMT",
+        "published_kst": "2026-12-12T22:39:36+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "OpenAI sets up first mainland China subsidiary - ET Manufacturing",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjRZSzQ3QlRkQTEyUFFvNE5iR2FaZkN0NUR1VUZKcDZTTlg1YThjS3YtYUtJalVxQ2k4Ym44UFBjT3h4Sk05US1HS1pzUXpYaS0ycGp1Z0w1VzdmdzlzbHdKR2F6ekxzOEJsUjdnUVN2YTlJMC1NVlQ0UFVPbzF6dmxldHB0bVZlWlU5X19SYU14VGg3Skswa0JxS21iaWpId1ZNT1Y1dFZ1YS02a0NWb3FUbXp4OWpyYmRUbNIBwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQQ?oc=5",
@@ -130,20 +141,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Sustainable Aviation Fuel Pilot Reduces SAF Costs - Supply & Demand Chain Executive",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd0ZrVk13eEx3Q2xzRGs5RmFzTlR2RHVwcDNkY1MzUWNUUTFSVUVfN0dZdGs3OHFlaC1fX3JJQlFRM1VnS2JpaXpIX201c0l6bjYyc3FyeVYtakg0SGc1OEpwNVhYV1EyUkp6OUdTNFVRX3hvcEstbXN4M19QOThrTW5tOHBvNmpOeXpUaURveDFoM0VRRVFacWtadHpzYk4xT1VfdVp6SzJZMVdqOEZqUHdaMXVrVXo4cUFxS05WVWFoeFpBQVVCd0ZDSW84bk4wVmdrd1B6S1JZYmQ3ZkRULUMwcjJOcXhhd1NmM0h3?oc=5",
-        "summary": "Sustainable Aviation Fuel Pilot Reduces SAF Costs Supply & Demand Chain Executive Sustainable Aviation Fuel Pilot Reduces SAF Costs - Supply & Demand Chain Executive",
-        "published": "Fri, 11 Dec 2026 21:54:55 GMT",
-        "published_kst": "2026-12-12T06:54:55+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\" A pro-business mayor is shaking up France’s presidential race / [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 굿모닝베트남미디어 [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어 / OpenAI sets up first mainland China subsidiary ET Manufacturing OpenAI sets up first mainland China subsidiary - ET Manufacturing",
+  "wrap_summary": "We trimmed a number of trim positions and selectively bought the dip in other names. AI financing fears and a hawkish Fed hammer stocks. / 국고처 5부 한국경제TV 국고처 5부 - 한국경제TV / US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic New Castle News US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
   "invest_summary": ""
 }
