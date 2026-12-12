@@ -1,107 +1,111 @@
 {
   "date": "2026-12-12",
-  "generated_at_utc": "2026-12-11T22:29:04Z",
-  "cutoff_kst": "2026-12-12T07:29:00+09:00",
+  "generated_at_utc": "2026-12-12T03:07:13Z",
+  "cutoff_kst": "2026-12-12T12:07:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-        "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-        "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-        "published": "Fri, 11 Dec 2026 22:25:40 GMT",
-        "published_kst": "2026-12-12T07:25:40+09:00",
+        "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+        "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "summary": "The government funding bill will extend funding at current levels through March 2027. Senate passes funding bill, averting government shutdown with hours to spare",
+        "published": "Sat, 12 Dec 2026 02:05:02 GMT",
+        "published_kst": "2026-12-12T11:05:02+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Watch Inside Trump’s White House as Covid-19 Took Hold - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkdhOV9Ec2RCWUNBX1hVTjV6eWgycjF6cE9TeExUX2NJTktPRkYxbFBMLVhFWU94NGNwOU5kRG4xbWdTWjQ1Ny1jTmsweG9Ed24tZnlIY2tVX3ZXQUpoVVBYWjNDaUVHQ2hUc2xnR3d3dDBWTDJ2ZF9PSHFkd2FDQ0ZFMXNBOVIzY3dPai1SVFhKeXZuVEJvVkFWRzZYYmV3ZWdzdy1n?oc=5",
-        "summary": "Watch Inside Trump’s White House as Covid-19 Took Hold Bloomberg Watch Inside Trump’s White House as Covid-19 Took Hold - Bloomberg",
-        "published": "Fri, 11 Dec 2026 22:05:52 GMT",
-        "published_kst": "2026-12-12T07:05:52+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-        "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-        "summary": "The agency first cleared Foundayo for weight management in April. FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-        "published": "Fri, 11 Dec 2026 21:43:24 GMT",
-        "published_kst": "2026-12-12T06:43:24+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-        "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-        "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. Principal outage: What to know as millions of customers can’t access 401(k)s",
-        "published": "Fri, 11 Dec 2026 21:42:31 GMT",
-        "published_kst": "2026-12-12T06:42:31+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "2026 closes on growth resilience and tighter monetary policy - RBC",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm8wSjg2bnZoREstSTRIaVlmQjU1YmJWTFBvU2EwSVhzQjVmMDV6MTVfSi1kdGh4ZUtrTU0wNUszNXdSNHZSU3I1Z2dXTUw3TFZvY3UyQ28tREhBeURBenE2V01RMldqM0FRczRiT3lqM0hXZExBX1lsMFdmLVk0bE90ZmhrQVZ3WnJNbGRkdFNfRV9uUzJBV2RDd3pPY2RpTzl5YWNQSmNXaVpVUXk2X0RCREdQLS01VnNYYg?oc=5",
-        "summary": "2026 closes on growth resilience and tighter monetary policy RBC 2026 closes on growth resilience and tighter monetary policy - RBC",
-        "published": "Fri, 11 Dec 2026 21:34:40 GMT",
-        "published_kst": "2026-12-12T06:34:40+09:00",
-        "domain": "google.com",
         "key_figures": [
-          "2026"
+          "2027"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Investors seek balm in tech earnings after bruising week - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2lxZXFzMVV3X0ZXNFpJdVFwVm5QRk1ld21TX1dyVndhWTdfVUVUcHBwV0ozcDBmLWJHcGJicGt3MU9wcEJtbWk4SDBKcWVUUE1RMFBtcTA3aDlrd1VlaERBVkVlRDZ2c0o3SU5rblZBTUhZUU1ldzA4cDFyeHpjX3RtUm9vQ1pfZzFKaE1MSzRZYlM4RDZMbXZHWXdocVE?oc=5",
-        "summary": "Investors seek balm in tech earnings after bruising week Yahoo Finance Investors seek balm in tech earnings after bruising week - Yahoo Finance",
-        "published": "Fri, 11 Dec 2026 21:29:55 GMT",
-        "published_kst": "2026-12-12T06:29:55+09:00",
+        "title": "Congress approves 3-month funding patch, ending shutdown threat - Politico",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORk9ZN3hXbEk3UDA4TmFaNDFLVHFfS3VPRDQzdk1nMDFkMzdFUW9CT1JDaUJpZTJ4SHQ2SHpCaFNjRER5Si15MGpvWnFxVWJLNWVrSkxJZXM4OGlNN1JNbmUxeUU2dXlDM1YzRkFRWUxBVDF6VU8wM0t5Sm5SdWtxNVhhRQ?oc=5",
+        "summary": "Congress approves 3-month funding patch, ending shutdown threat Politico Congress approves 3-month funding patch, ending shutdown threat - Politico",
+        "published": "Sat, 12 Dec 2026 01:57:00 GMT",
+        "published_kst": "2026-12-12T10:57:00+09:00",
         "domain": "google.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Most feds to get 4-day weekend over Christmas - Federal News Network",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdmtPb2VSdm12cGduV0R6bXNVS2VpRS1QMkhqbzV2ZG1sb2VMNHMycGdIOE9YS0o1RWtUenpBbXZEdzdUd0ZzVFF5TWw0dXE2RVNISXNoN1h6eTdKYURHOVlnYUN2TWxYemZFZTJCOWRLaDhlTV9VNURzbkp1RnQ1Y2t3SFMySDZfeVV5c3d3cjJZTW9GMGxlNmNEOA?oc=5",
+        "summary": "Most feds to get 4-day weekend over Christmas Federal News Network Most feds to get 4-day weekend over Christmas - Federal News Network",
+        "published": "Sat, 12 Dec 2026 01:20:32 GMT",
+        "published_kst": "2026-12-12T10:20:32+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing - Scotsman Guide",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGJkc191SVhKalFibE5VcDJaVXQzM1AzUEFPVjlDVXdiMWN3Z1JWQTBBTWMtSEY3a1hwSzR5ZGswSEJBV0ZTZ3JoMzAxNEpOR3lhVkhLeHd0LU01SE1oUVZxNGVMNGlWb0ExMjlWUDRycDVfWnF6UUNIcDAzZG1HUWgxdkd0d19XOVFYUlJxVzltZ29VTTVkMWo4WjdOcTZGRHc?oc=5",
+        "summary": "Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing Scotsman Guide Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing - Scotsman Guide",
+        "published": "Sat, 12 Dec 2026 01:15:54 GMT",
+        "published_kst": "2026-12-12T10:15:54+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+        "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+        "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+        "published": "Sat, 12 Dec 2026 00:45:12 GMT",
+        "published_kst": "2026-12-12T09:45:12+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+        "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+        "summary": "broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both. rights to 2030 and 2034 World Cups",
+        "published": "Fri, 11 Dec 2026 23:39:15 GMT",
+        "published_kst": "2026-12-12T08:39:15+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2030",
+          "2034",
+          "$3.8"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "[최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FaUk5NWpJcUxRUHc1WHZ4blVRYzJha3ZkQkpDM3BiYzFrYnJEbkNzWmloYXc0YkhMVlBSMFVTeUEzVVllTkgycnZsWkVPc0QtMHhZWUpBZWtnLV9M?oc=5",
-        "summary": "[최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 뉴스핌 [최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
-        "published": "Fri, 11 Dec 2026 22:00:00 GMT",
-        "published_kst": "2026-12-12T07:00:00+09:00",
+        "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Oc3ZuUEh6cWpSSVYzLXVHSi1XODJSVEtteHdfVWhVQ0ZEdUw2Y2U0YmJodzdMU3hySWZYeEtLY3h4Vm5KQ1NQb2w2ZGc0SmxHb3ZTNkNlM0ZyZw?oc=5",
+        "summary": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치] 한국경제 아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치] - 한국경제",
+        "published": "Sat, 12 Dec 2026 01:00:02 GMT",
+        "published_kst": "2026-12-12T10:00:02+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "국고처 1부 - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFBxZ0EzMDFmQ3JTdHBIR0hfckJ2MlVXeExjekdzTWpDU3dpQjNrVGVhYWFwU2Z3MTJiZ2E5M1p4TjJLdnR0WjRuX3M2dXZEcF9qVUJEbGZ2cFhMNVpvZTVkRTZ3MFUzXzV1UmJLMUlJSzdWRk90WFkxdFd4UnNDVHljblNoYnd0S0M2Y01hZUU3RUIyV2l0TFVFWkFrd1N6NWxr?oc=5",
-        "summary": "국고처 1부 한국경제TV 국고처 1부 - 한국경제TV",
-        "published": "Fri, 11 Dec 2026 21:55:51 GMT",
-        "published_kst": "2026-12-12T06:55:51+09:00",
+        "title": "국고처 4부 - 한국경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVJNdXVuenZDVlJ0SGVDMVNlTnRTU2VxOUt6cy1hNVc2VnFBeGNlOFlHT296aGVVTWRHNnRJUi0yWDFHT0J6cUNGUGd0STlZd0l4NnR4aVVzRXJIbkRfUFBqZGdaSGc1V2FPZk5zMEtGak9fU2dvT1ptQ19maHBCSlVKal9ZTld5YVUzY1pMMDRhQjliaXNYc2g4cTdyV0sxQ2U0?oc=5",
+        "summary": "국고처 4부 한국경제TV 국고처 4부 - 한국경제TV",
+        "published": "Sat, 12 Dec 2026 00:56:53 GMT",
+        "published_kst": "2026-12-12T09:56:53+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xQ0k4dDRtM3FFWTJ4ZTB5WkNQeTJEMDMzLUo0ZW9mWUtlSDBiRjBxU096U3Qwd19NeEtmRnU5aFJJNVZzTmJfQ25RYm1EUzN6c0tjeFZtMkhOZw?oc=5",
-        "summary": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑] 한국경제 숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑] - 한국경제",
-        "published": "Fri, 11 Dec 2026 20:02:36 GMT",
-        "published_kst": "2026-12-12T05:02:36+09:00",
+        "title": "반도체만 믿는 대한민국, AI 거품이 꺼지면 무엇으로 버틸 것인가? - 시사매거진",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85bHVWVnc2NGJlSTRlQWVWQzdjOUVTNHRocjlBTkJSLTRSTHByWlJWZFlWRkxjWlgzOURiaDY0eWlrX1NFV1dadExUbHRWZ0hvU1ZNUzdjejFPamFvX2dRaFF3?oc=5",
+        "summary": "시사매거진 반도체만 믿는 대한민국, AI 거품이 꺼지면 무엇으로 버틸 것인가?",
+        "published": "Sat, 12 Dec 2026 00:00:23 GMT",
+        "published_kst": "2026-12-12T09:00:23+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -144,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada / [최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 뉴스핌 [최연혁 교수의 정치분석] ④말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌 / Sustainable Aviation Fuel Pilot Reduces SAF Costs Supply & Demand Chain Executive Sustainable Aviation Fuel Pilot Reduces SAF Costs - Supply & Demand Chain Executive",
+  "wrap_summary": "The government funding bill will extend funding at current levels through March 2027. Senate passes funding bill, averting government shutdown with hours to spare / 아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치] 한국경제 아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치] - 한국경제 / Sustainable Aviation Fuel Pilot Reduces SAF Costs Supply & Demand Chain Executive Sustainable Aviation Fuel Pilot Reduces SAF Costs - Supply & Demand Chain Executive",
   "invest_summary": ""
 }
