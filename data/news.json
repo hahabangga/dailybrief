@@ -1,15 +1,37 @@
 {
   "date": "2026-12-12",
-  "generated_at_utc": "2026-12-12T06:22:35Z",
-  "cutoff_kst": "2026-12-12T15:22:00+09:00",
+  "generated_at_utc": "2026-12-12T11:32:43Z",
+  "cutoff_kst": "2026-12-12T20:32:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "A pro-business mayor is shaking up France’s presidential race",
+        "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+        "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\" A pro-business mayor is shaking up France’s presidential race",
+        "published": "Sat, 12 Dec 2026 11:17:34 GMT",
+        "published_kst": "2026-12-12T20:17:34+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+        "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow. Europe is betting on homegrown energy startups to power its AI ambitions",
+        "published": "Sat, 12 Dec 2026 06:00:01 GMT",
+        "published_kst": "2026-12-12T15:00:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "U.S. Sunscreen Regulation Looks Beyond Its Borders - The Regulatory Review",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVUpkTFNiOThlME5YTzA1bUtxcnJsdFVncHU0Z1pOTXZueHJaSHpSQ0ItM3RXMFpLRmJuUU1XOEdVZ2FRMVY4LW42LTlVV0JZVFNlNHlBYkdlbUNQNUNZV1o1MU1HeGZCU3pySjAwZGg2MVVPVXN2NWpVNHVBRWxWcGE5VlRqNU5KeC0zMzZnVlh5Y1pKX1VJRVc5YldpbDg?oc=5",
         "summary": "Sunscreen Regulation Looks Beyond Its Borders The Regulatory Review U.S.",
-        "published": "Sat, 12 Dec 2026 05:15:25 GMT",
-        "published_kst": "2026-12-12T14:15:25+09:00",
+        "published": "Sat, 12 Dec 2026 05:15:08 GMT",
+        "published_kst": "2026-12-12T14:15:08+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -27,6 +49,17 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
+        "title": "Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing - Scotsman Guide",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGJkc191SVhKalFibE5VcDJaVXQzM1AzUEFPVjlDVXdiMWN3Z1JWQTBBTWMtSEY3a1hwSzR5ZGswSEJBV0ZTZ3JoMzAxNEpOR3lhVkhLeHd0LU01SE1oUVZxNGVMNGlWb0ExMjlWUDRycDVfWnF6UUNIcDAzZG1HUWgxdkd0d19XOVFYUlJxVzltZ29VTTVkMWo4WjdOcTZGRHc?oc=5",
+        "summary": "Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing Scotsman Guide Fed’s Lisa Cook wary of ‘ambush’ at high-stakes White House hearing - Scotsman Guide",
+        "published": "Sat, 12 Dec 2026 04:04:35 GMT",
+        "published_kst": "2026-12-12T13:04:35+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
         "title": "Senate passes funding bill, averting government shutdown with hours to spare",
         "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
         "summary": "The government funding bill will extend funding at current levels through March 2027. Senate passes funding bill, averting government shutdown with hours to spare",
@@ -38,76 +71,37 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Congress approves 3-month funding patch, ending shutdown threat - Politico",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORk9ZN3hXbEk3UDA4TmFaNDFLVHFfS3VPRDQzdk1nMDFkMzdFUW9CT1JDaUJpZTJ4SHQ2SHpCaFNjRER5Si15MGpvWnFxVWJLNWVrSkxJZXM4OGlNN1JNbmUxeUU2dXlDM1YzRkFRWUxBVDF6VU8wM0t5Sm5SdWtxNVhhRQ?oc=5",
-        "summary": "Congress approves 3-month funding patch, ending shutdown threat Politico Congress approves 3-month funding patch, ending shutdown threat - Politico",
-        "published": "Sat, 12 Dec 2026 01:57:00 GMT",
-        "published_kst": "2026-12-12T10:57:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-        "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-        "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-        "published": "Sat, 12 Dec 2026 00:45:12 GMT",
-        "published_kst": "2026-12-12T09:45:12+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-        "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-        "summary": "broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both. rights to 2030 and 2034 World Cups",
-        "published": "Fri, 11 Dec 2026 23:39:15 GMT",
-        "published_kst": "2026-12-12T08:39:15+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2030",
-          "2034",
-          "$3.8"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박 - 비즈한국",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rYjhlMVdEUjJ5cEhZSUszbzdYOVB6cm5WenhKaTBxQUZtbTl6aTFYMTVvczF5T3JHQnNTZGNTdHg5RHNNNmFfWlExdUJKUlh0aXVhb1NKRVcxZ2szTUJuZ0RVcWZrdXJ3NU1rc2p0NnBHM1BDdVF1SkFHYUhVUQ?oc=5",
-        "summary": "12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박 비즈한국 12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박 - 비즈한국",
-        "published": "Sat, 12 Dec 2026 05:33:12 GMT",
-        "published_kst": "2026-12-12T14:33:12+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "83%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "“당진시 경제회복지원금 근거 통계, 비교 시점 달라..위기 과장” - 당진신문",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wWUE0THNlaXNITDhRREY3bHdkVDVXSy1Za00wWW9EYjgxcU5UejBHYnhfZVY5M0pRRkluMllUaHlkUk9pMFBrSGFHdEx1a2I5cE0xa0daUWJPel9Ba1hRUHI5cGlmQk5K?oc=5",
-        "summary": "“당진시 경제회복지원금 근거 통계, 비교 시점 달라..위기 과장” 당진신문 “당진시 경제회복지원금 근거 통계, 비교 시점 달라..위기 과장” - 당진신문",
-        "published": "Sat, 12 Dec 2026 05:00:00 GMT",
-        "published_kst": "2026-12-12T14:00:00+09:00",
+        "title": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmNDSG9uQUVVWjZxbXVacTRNNk9ZTm5uTE1pWU5QMjV2MEtsSmR1b1ZjWVNhRE4tNFJOdFNQZmltTjd0Q1N1RUVtZ2pfaDh0aTdhaE5IeFEwcVVtTzR6TDFIaERlSkRDelM5cGlONmE?oc=5",
+        "summary": "[무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 굿모닝베트남미디어 [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어",
+        "published": "Sat, 12 Dec 2026 11:05:31 GMT",
+        "published_kst": "2026-12-12T20:05:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LT0M2R2tqeXpCdXFHUEF1SW5iRVE1azhQNDBMZmlGcWVCd2MtYU05cU5CMGtkUm1DdUE5cnZLN0VYV01NV1YtVDVhUlE2Z3Brb19GTUZjV3FiUQ?oc=5",
-        "summary": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기] 한국경제 트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기] - 한국경제",
-        "published": "Sat, 12 Dec 2026 03:57:34 GMT",
-        "published_kst": "2026-12-12T12:57:34+09:00",
+        "title": "너도나도 심더니 ‘헐값’ 됐는데… 과일 가격 오르는 이유 [프라이스&] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92SGY2ZlBIS2hqMjdlTGo1SlpDeTJBb2kzemRtQzBXZnFzVFZ1ZUE4NlRXVnZ0WXlMNWg0U3VMdnVwY01Vb0MzcG9oRHRWY05EUVNtdzY4amFNdw?oc=5",
+        "summary": "너도나도 심더니 ‘헐값’ 됐는데… 과일 가격 오르는 이유 [프라이스&] 한국경제 너도나도 심더니 ‘헐값’ 됐는데… 과일 가격 오르는 이유 [프라이스&] - 한국경제",
+        "published": "Sat, 12 Dec 2026 11:00:02 GMT",
+        "published_kst": "2026-12-12T20:00:02+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ - 한국경제TV",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xanc4SHdFZEt0WEU0UE1FOXY3VTd6cFdEM2VJYV9SRHJJZHgwcU9IVHdVQmw4bU1ISzQ4UVFPbTNmWVBScEVFbTBOWnRzQkNkMHlZbWQxYzZKZzZ0RDN1NGVPWDNwVFY4QW9GWVhWVXZMMWQtLW53?oc=5",
+        "summary": "트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ 한국경제TV 트럼프의 금리 인하 압박에도…연준 이사는 ＇삭제 버튼＇ - 한국경제TV",
+        "published": "Sat, 12 Dec 2026 10:22:00 GMT",
+        "published_kst": "2026-12-12T19:22:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -115,6 +109,28 @@
       }
     ],
     "world": [
+      {
+        "title": "OpenAI sets up first mainland China subsidiary - ET Manufacturing",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjRZSzQ3QlRkQTEyUFFvNE5iR2FaZkN0NUR1VUZKcDZTTlg1YThjS3YtYUtJalVxQ2k4Ym44UFBjT3h4Sk05US1HS1pzUXpYaS0ycGp1Z0w1VzdmdzlzbHdKR2F6ekxzOEJsUjdnUVN2YTlJMC1NVlQ0UFVPbzF6dmxldHB0bVZlWlU5X19SYU14VGg3Skswa0JxS21iaWpId1ZNT1Y1dFZ1YS02a0NWb3FUbXp4OWpyYmRUbNIBwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQQ?oc=5",
+        "summary": "OpenAI sets up first mainland China subsidiary ET Manufacturing OpenAI sets up first mainland China subsidiary - ET Manufacturing",
+        "published": "Sat, 12 Dec 2026 10:01:24 GMT",
+        "published_kst": "2026-12-12T19:01:24+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "o9, LG and Maersk: Top 5 Supply Chain Stories - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUzRERDBRZWFEWmxaMTBkSldzWUR0OXNZc2Z6S3RnVnQwYl84cVJOZURmYWpBdW05RG5Va2l4M3hVd0w2XzNLaGtDcFdSOURQbGg5bjJwbHhTRXM1M09Mc2piMFhobDd6a0xhaHo0RjYtSURSWVQtLUEwangwZGN2UGF3VS1FYW82a1Uw?oc=5",
+        "summary": "o9, LG and Maersk: Top 5 Supply Chain Stories Supply Chain Digital o9, LG and Maersk: Top 5 Supply Chain Stories - Supply Chain Digital",
+        "published": "Sat, 12 Dec 2026 08:30:00 GMT",
+        "published_kst": "2026-12-12T17:30:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Sustainable Aviation Fuel Pilot Reduces SAF Costs - Supply & Demand Chain Executive",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd0ZrVk13eEx3Q2xzRGs5RmFzTlR2RHVwcDNkY1MzUWNUUTFSVUVfN0dZdGs3OHFlaC1fX3JJQlFRM1VnS2JpaXpIX201c0l6bjYyc3FyeVYtakg0SGc1OEpwNVhYV1EyUkp6OUdTNFVRX3hvcEstbXN4M19QOThrTW5tOHBvNmpOeXpUaURveDFoM0VRRVFacWtadHpzYk4xT1VfdVp6SzJZMVdqOEZqUHdaMXVrVXo4cUFxS05WVWFoeFpBQVVCd0ZDSW84bk4wVmdrd1B6S1JZYmQ3ZkRULUMwcjJOcXhhd1NmM0h3?oc=5",
@@ -125,31 +141,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Team NEO pitches aerospace supply chain, workforce to draw more companies to the region - Crain's Cleveland Business",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT1BuUXhZZ2VVaXZ2Qkota0RiVDVxRFBIRUlNRnpnNG1Nems1VzVsOU5uY2NZdS0wYlhiak13TVctb2hRcTRXSlVqSklscDZ3eWwyWFhzSFl3bHlGZG5Jd2tRTzB6OGRFZVhpX1RkbEowNVBrVFFrNVBlZEg5RnoyUVZhY3FDNXNVOWNiblRiclQyQzVkX0lXVzJTVWFGQQ?oc=5",
-        "summary": "Team NEO pitches aerospace supply chain, workforce to draw more companies to the region Crain's Cleveland Business Team NEO pitches aerospace supply chain, workforce to draw more companies to the region - Crain's Cleveland Business",
-        "published": "Fri, 11 Dec 2026 18:55:00 GMT",
-        "published_kst": "2026-12-12T03:55:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Medtronic may exit lower-growth China segments amid pricing pressure - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdzU4bTlXU1dHSmlabUlUMnZQMlJERHZVZTlSTHhRM21BT3NHZmZLU0hLakl1YzhlWVktZkRuSVpnYXJFYVN5RHBMTG9iVUxnSDNCbXRldzJJdjd3RDlUd2F2cEZYeGgzWktZMGJQTTFLNXU3cUE1bnFFRnpIU3FCNnNxOWJuVmNFbmJrMTU0QVp3ZkNNX01XM2tueWk2UVl4LUtEOWwySXJab0diNDQ5R05wN1lWMU1IdUlldjFDUC1oeldKd0RmNkhOV3RNZ2dYaHdQYm1nZw?oc=5",
-        "summary": "Medtronic may exit lower-growth China segments amid pricing pressure Reuters Medtronic may exit lower-growth China segments amid pricing pressure - Reuters",
-        "published": "Fri, 11 Dec 2026 17:23:59 GMT",
-        "published_kst": "2026-12-12T02:23:59+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Sunscreen Regulation Looks Beyond Its Borders The Regulatory Review U.S. / 12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박 비즈한국 12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박 - 비즈한국 / Sustainable Aviation Fuel Pilot Reduces SAF Costs Supply & Demand Chain Executive Sustainable Aviation Fuel Pilot Reduces SAF Costs - Supply & Demand Chain Executive",
+  "wrap_summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\" A pro-business mayor is shaking up France’s presidential race / [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 굿모닝베트남미디어 [무역] 12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파 - 굿모닝베트남미디어 / OpenAI sets up first mainland China subsidiary ET Manufacturing OpenAI sets up first mainland China subsidiary - ET Manufacturing",
   "invest_summary": ""
 }
