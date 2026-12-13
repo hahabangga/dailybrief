@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generated_at_utc": "2026-12-13T01:54:47Z",
-  "cutoff_kst": "2026-12-13T10:54:00+09:00",
+  "generated_at_utc": "2026-12-13T05:04:57Z",
+  "cutoff_kst": "2026-12-13T14:04:00+09:00",
   "regions": {
     "us": [
       {
@@ -21,6 +21,17 @@
         "summary": "The White House’s SAVE America Act promotion violated anti-lobbying laws Democracy Docket The White House’s SAVE America Act promotion violated anti-lobbying laws - Democracy Docket",
         "published": "Sat, 12 Dec 2026 21:53:04 GMT",
         "published_kst": "2026-12-13T06:53:04+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown - Time Magazine",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTd1TE1BdHVXV0lRUGhieHRjaFFTUDdsOUplUHVYTzZPSWYzV3JfSFdFWG43MEJNTEx2ZEtCWGxseFVxR2w0WWtDUDBPLS1rNk5HaXF4NzJqTnRsXzFnN1lfYXN1VGRLUExOOWlNbktmZjVIbUtCR21MWGw1UlpJc1BOc0x4RE95QUVXZHluNEpvdGNGYU5URFNZdTNSLVdlbG5qVQ?oc=5",
+        "summary": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown Time Magazine Trump Signs Stopgap Funding Bill to Prevent Government Shutdown - Time Magazine",
+        "published": "Sat, 12 Dec 2026 21:12:27 GMT",
+        "published_kst": "2026-12-13T06:12:27+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -49,17 +60,6 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT25ZX0h2OFRrVVc3QWo0N1NZNTVEai11SWxPZnB0ZTJ3OEpBR01uNEs3aE4zdTdHUENVVTM2NUJMd2lmai10MmtUaldieC1NRWV5eExQVzRqeGxrN3N4WkM2dmpPbXBwMmZaVlRMSUx6R0kyYVBYeWo3TWc1aHRSQVhlY1R6eDBw0gGOAUFVX3lxTE1kRHh4bzRhWURRUEVxemo0M3FMUVdVWF9GVjZ0Zmd3enVNVkZWTmhvVEU1dFlLMmt6SkJIeDNMb3RBWE45YVRaMjJhWkh5RUxzLXJhakE2eS1FamNqS1BlNXNZM1g3aWFVMVJoN25ub2F6U0kxdU5sWS05RWthS010Qk9pVGZ4YzRxd2RvcWc?oc=5",
-        "summary": "White House reports Trump will sign trade deal with Vietnam during G20 summit The Hill White House reports Trump will sign trade deal with Vietnam during G20 summit - The Hill",
-        "published": "Sat, 12 Dec 2026 20:15:00 GMT",
-        "published_kst": "2026-12-13T05:15:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
         "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
         "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
         "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing. Principal customer: I haven’t been able to see my 401(k) for days.",
@@ -73,37 +73,35 @@
     ],
     "kr": [
       {
-        "title": "엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBSXU1YW9zRDVMWHVkdFh0R1BYbXpUWkRScnZ1NHVXZTJPc3RIMlFnNHR4SUN2VTc5YUE0c1g4SkZRanNzSEZBYXd4dGZZRTVzZXZyNy0zejNzdw?oc=5",
-        "summary": "엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” 브릿지경제 엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제",
-        "published": "Sun, 13 Dec 2026 01:35:00 GMT",
-        "published_kst": "2026-12-13T10:35:00+09:00",
+        "title": "한한국 세계평화작가, 20m 대작 ‘전광통합도’ 내년 1월 국회서 특별전 - 뉴스코리아",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93a1lmdlo2aGRDc0E2emRlSWVIRWo4ZVc2T2ItS1lDdHh4Tkt4VEc3Qzk3NTVVYUtOSmU5QW5HaWJvdlQ4MTNqaEFBMS1PSE5HQjBlQWY3VFhPOWZuWVY2cjBubi1TS3N6TTJmZThB?oc=5",
+        "summary": "한한국 세계평화작가, 20m 대작 ‘전광통합도’ 내년 1월 국회서 특별전 뉴스코리아 한한국 세계평화작가, 20m 대작 ‘전광통합도’ 내년 1월 국회서 특별전 - 뉴스코리아",
+        "published": "Sun, 13 Dec 2026 04:59:39 GMT",
+        "published_kst": "2026-12-13T13:59:39+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의 - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04MkFadGtia29hVkZJbVdIcW8zVE0zMUVyM3pzVDh3WHVSNmVyaHNzazExbmU0RzdLOUxGVUpZbC02WmFXcDV6MEdsbHZsNWZ1d3pCcUVwMHEtUm_SAWBBVV95cUxPZ18zOV9SN1M2SllQcWVVd2ZqeXFPWktkU0FHVzRFWGhOdmxXY1Izd1phQUxaZXRNNHQ3SUMtZ25HRnA2bHVEcTN2Ym9XNVFVUURUZHFLS0psNFJSUTg3Zy0?oc=5",
-        "summary": "[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의 연합뉴스 [경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의 - 연합뉴스",
-        "published": "Sun, 13 Dec 2026 01:12:02 GMT",
-        "published_kst": "2026-12-13T10:12:02+09:00",
+        "title": "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WdGNoOHBFcGU2QVp1MXM2VTJqajM3YXFfVm9EdjhXNVJsSkk2YjFfaExxRVlIZ1BvRGd0cXVTcXRWUUlkWUhpekhGVXZRUktzMXpwc0xpRkpSdw?oc=5",
+        "summary": "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\" 한국경제 오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\" - 한국경제",
+        "published": "Sun, 13 Dec 2026 04:57:25 GMT",
+        "published_kst": "2026-12-13T13:57:25+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수 - 경제타임스",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUXJuUnJyajM0TjVPeFBYU3M5RTBHMm9sNkxRWkh2MWt0MXBVRTNDYlhEaDZ2T1NnZlh1ZERBbXFEZnJ4Vm5yNmdoOTNjRXBnZnBV?oc=5",
-        "summary": "[전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수 경제타임스 [전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수 - 경제타임스",
-        "published": "Sun, 13 Dec 2026 01:03:56 GMT",
-        "published_kst": "2026-12-13T10:03:56+09:00",
+        "title": "헤럴드경제 이홍석 기자, 한국ESG대상 개인 부문 최우수상 - 브릿지경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBScGYzUVdnWDh6YjVnM1ZEV1hTbDdRdi13QTR4bTlUUmttV2dObDZSeGpOV1dyTGZLdUxsMURJX25EVGxkampzX2p2bkVQWTFvZFFyaHVDYTVMdw?oc=5",
+        "summary": "헤럴드경제 이홍석 기자, 한국ESG대상 개인 부문 최우수상 브릿지경제 헤럴드경제 이홍석 기자, 한국ESG대상 개인 부문 최우수상 - 브릿지경제",
+        "published": "Sun, 13 Dec 2026 04:36:00 GMT",
+        "published_kst": "2026-12-13T13:36:00+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "3%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
@@ -144,6 +142,6 @@
       }
     ]
   },
-  "wrap_summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March. Trump signs funding bill to avoid government shutdown / 엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” 브릿지경제 엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제 / Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
+  "wrap_summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March. Trump signs funding bill to avoid government shutdown / 한한국 세계평화작가, 20m 대작 ‘전광통합도’ 내년 1월 국회서 특별전 뉴스코리아 한한국 세계평화작가, 20m 대작 ‘전광통합도’ 내년 1월 국회서 특별전 - 뉴스코리아 / Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
   "invest_summary": ""
 }
