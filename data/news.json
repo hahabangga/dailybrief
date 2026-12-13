@@ -1,9 +1,31 @@
 {
   "date": "2026-12-13",
-  "generated_at_utc": "2026-12-12T21:06:42Z",
-  "cutoff_kst": "2026-12-13T06:06:00+09:00",
+  "generated_at_utc": "2026-12-13T01:54:47Z",
+  "cutoff_kst": "2026-12-13T10:54:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "Trump signs funding bill to avoid government shutdown",
+        "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March. Trump signs funding bill to avoid government shutdown",
+        "published": "Sat, 12 Dec 2026 22:01:53 GMT",
+        "published_kst": "2026-12-13T07:01:53+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The White House’s SAVE America Act promotion violated anti-lobbying laws - Democracy Docket",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2tvZFdIRU9WbGhvNnhNMkQyTWhlUVBiX2xRVjdNTUFQWWlFSTZ6WERkdWJNRDBfZjJ3dVBuN1FtX0lTWGt1NTVvaUNFdW9CTXZQdjQ3dU1xYTZ0VDgwY21uSzJrbUo5c2pOZms4ekZDZ0NuRGRGUVVGd2VjN1hTT0g5QnR6Q2l2WnFPUFZ3YjhuNVVpa2h5TXItRURvVDlaZy04cXFUSzg0TUdQQ3dwaERqUndRZ1k?oc=5",
+        "summary": "The White House’s SAVE America Act promotion violated anti-lobbying laws Democracy Docket The White House’s SAVE America Act promotion violated anti-lobbying laws - Democracy Docket",
+        "published": "Sat, 12 Dec 2026 21:53:04 GMT",
+        "published_kst": "2026-12-13T06:53:04+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "White House lowers expectations for Trump-Xi meeting in Miami - Politico",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5",
@@ -38,17 +60,6 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump signs bill that keeps the government open and averts shutdown - PBS",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk5aDdfMkRhUGE5cHlHaHJDbjBoZ283MkhoSnA3SUpIY1dmRF9HcGo2R01vdDhKUWhSamxVNmFUOW81ZkVDU05FMkYxOF9OSWJaOE9WYjZHc2ZXbFZqcGhPUjdVSU5iVWg1cEhvT2tRY3ZGVWd2aWxFdUR0X0owTDJ4eFhLU29lOWdVLU9oT0RNdHV4Q3ZBM0FEQUVoT21OcDVZNktIRlY?oc=5",
-        "summary": "Trump signs bill that keeps the government open and averts shutdown PBS Trump signs bill that keeps the government open and averts shutdown - PBS",
-        "published": "Sat, 12 Dec 2026 18:53:16 GMT",
-        "published_kst": "2026-12-13T03:53:16+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
         "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
         "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
         "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing. Principal customer: I haven’t been able to see my 401(k) for days.",
@@ -58,52 +69,41 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-        "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve. 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "published": "Sat, 12 Dec 2026 18:00:01 GMT",
-        "published_kst": "2026-12-13T03:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "\"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84WWwwbjhNN2hlb05TTEg4ZG5lU1o1alhfTW9vdjhnaWxoT0twZ3J1dzlTQlMtalVPNDRENWx1Y3JJal9OWGpaUWYtWmVIX0dCYzlseXo4dlgwZw?oc=5",
-        "summary": "\"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] 한국경제 \"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] - 한국경제",
-        "published": "Sat, 12 Dec 2026 21:00:04 GMT",
-        "published_kst": "2026-12-13T06:00:04+09:00",
+        "title": "엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBSXU1YW9zRDVMWHVkdFh0R1BYbXpUWkRScnZ1NHVXZTJPc3RIMlFnNHR4SUN2VTc5YUE0c1g4SkZRanNzSEZBYXd4dGZZRTVzZXZyNy0zejNzdw?oc=5",
+        "summary": "엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” 브릿지경제 엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제",
+        "published": "Sun, 13 Dec 2026 01:35:00 GMT",
+        "published_kst": "2026-12-13T10:35:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의 - 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04MkFadGtia29hVkZJbVdIcW8zVE0zMUVyM3pzVDh3WHVSNmVyaHNzazExbmU0RzdLOUxGVUpZbC02WmFXcDV6MEdsbHZsNWZ1d3pCcUVwMHEtUm_SAWBBVV95cUxPZ18zOV9SN1M2SllQcWVVd2ZqeXFPWktkU0FHVzRFWGhOdmxXY1Izd1phQUxaZXRNNHQ3SUMtZ25HRnA2bHVEcTN2Ym9XNVFVUURUZHFLS0psNFJSUTg3Zy0?oc=5",
+        "summary": "[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의 연합뉴스 [경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의 - 연합뉴스",
+        "published": "Sun, 13 Dec 2026 01:12:02 GMT",
+        "published_kst": "2026-12-13T10:12:02+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수 - 경제타임스",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUXJuUnJyajM0TjVPeFBYU3M5RTBHMm9sNkxRWkh2MWt0MXBVRTNDYlhEaDZ2T1NnZlh1ZERBbXFEZnJ4Vm5yNmdoOTNjRXBnZnBV?oc=5",
+        "summary": "[전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수 경제타임스 [전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수 - 경제타임스",
+        "published": "Sun, 13 Dec 2026 01:03:56 GMT",
+        "published_kst": "2026-12-13T10:03:56+09:00",
         "domain": "google.com",
         "key_figures": [
-          "3500"
+          "3%"
         ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "박근혜 탄핵 10년, 지금은 '탄핵의 시대'…\"탄핵이 습관처럼 반복된다\" - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSXzJabUpScVpTaEQ2Q3pRMUUtX092b0NJd050Q2pqZDFleXNKT1FtLUhyRHA3MnJXYnJaYVNnX1Y5eVF4ajJlUGFVVTNFemE2aWxjQ2REWEY4Z3BocG00YmxVcGFoSTdsN1RIWDNLNHBkUnF2eU9nZ0JB?oc=5",
-        "summary": "박근혜 탄핵 10년, 지금은 '탄핵의 시대'…\"탄핵이 습관처럼 반복된다\" 조선일보 박근혜 탄핵 10년, 지금은 '탄핵의 시대'…\"탄핵이 습관처럼 반복된다\" - 조선일보",
-        "published": "Sat, 12 Dec 2026 20:00:00 GMT",
-        "published_kst": "2026-12-13T05:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "ICJ “대법원장 탄핵… 한국의 국제법상 의무에 명백히 배치” - 천지일보",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md3ppVzUtalFXRHFDT3RGSGg1aERHRTJWQlBqZ1FmaXAtUm5weEJBT19lSjNiRjNZa3FOUzVTUk0xNGw4UU1IWkJFdjhzblFGTGtoV3BWT01LaU9NRlo5S3NDcWJDMFVkOUE?oc=5",
-        "summary": "ICJ “대법원장 탄핵… 한국의 국제법상 의무에 명백히 배치” 천지일보 ICJ “대법원장 탄핵… 한국의 국제법상 의무에 명백히 배치” - 천지일보",
-        "published": "Sat, 12 Dec 2026 16:29:07 GMT",
-        "published_kst": "2026-12-13T01:29:07+09:00",
-        "domain": "google.com",
-        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
@@ -144,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "White House lowers expectations for Trump-Xi meeting in Miami Politico White House lowers expectations for Trump-Xi meeting in Miami - Politico / \"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] 한국경제 \"근로계약서 안썼네\"...식당만 취업해 3500만원 뜯은 부부[사장님 고충백서] - 한국경제 / Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
+  "wrap_summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March. Trump signs funding bill to avoid government shutdown / 엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” 브릿지경제 엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제 / Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
   "invest_summary": ""
 }
