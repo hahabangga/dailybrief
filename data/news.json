@@ -1,118 +1,144 @@
 {
-  "date": "2026-12-13",
-  "generated_at_utc": "2026-12-13T09:18:07Z",
-  "cutoff_kst": "2026-12-13T18:18:00+09:00",
+  "date": "2026-12-14",
+  "generated_at_utc": "2026-12-13T15:09:13Z",
+  "cutoff_kst": "2026-12-14T00:09:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-        "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-        "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks. Now investors want to know what it’ll do with its Iran war windfall",
-        "published": "Sun, 13 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-13T15:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Auto industry slump gives booming defense sector a hiring boost",
-        "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-        "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC. Auto industry slump gives booming defense sector a hiring boost",
-        "published": "Sun, 13 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-13T15:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "SNL Throws a White House Christmas Party—Without Trump - LateNighter",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX01fTTV4eW9jQWFaZmFIZE96WWd1dlFzQUhhWlVJWHFSRUtKeHdrMmFsS29PR0h0Znp0OWI1SHVNYTc2VDE3Tk1HR3FyZWxwVVFLUS16OU5IWjhYZGZrZ3VNR3hNenJfX3kyb21kbDBMYWtNb0JzaFhkQy1idGVQZA?oc=5",
-        "summary": "SNL Throws a White House Christmas Party—Without Trump LateNighter SNL Throws a White House Christmas Party—Without Trump - LateNighter",
-        "published": "Sun, 13 Dec 2026 05:33:20 GMT",
-        "published_kst": "2026-12-13T14:33:20+09:00",
+        "title": "Stephen Miller confronts West Wing staff exodus after midterms - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnVrTFgtbDBLOGxXdXk5UVozdHkxWGhPZXVTZEYxOEpLR2k2NGtzN1ZQem9QZFpmdlMwdXg4WXQ3WHlGTWNXSU5IN2NIS1YtTFJLdFpOOFRwU01KVlcyVHR1ZVpXODRxc0lnTVBSU2dkUDhPR2kyOERxaEl4R0V1V3pqemJ0TE1zNmxDTkpBMVdIcllvb1hmMWI3Ul9pX0ZaZ3dKc09MbmRJQTVvRlNXdS1XNUk?oc=5",
+        "summary": "Stephen Miller confronts West Wing staff exodus after midterms The Washington Post Stephen Miller confronts West Wing staff exodus after midterms - The Washington Post",
+        "published": "Sun, 13 Dec 2026 15:06:06 GMT",
+        "published_kst": "2026-12-14T00:06:06+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump signs funding bill to avoid government shutdown",
-        "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-        "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March. Trump signs funding bill to avoid government shutdown",
-        "published": "Sat, 12 Dec 2026 22:01:53 GMT",
-        "published_kst": "2026-12-13T07:01:53+09:00",
+        "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+        "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+        "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing. Principal customer: I haven’t been able to see my 401(k) for days.",
+        "published": "Sun, 13 Dec 2026 15:00:07 GMT",
+        "published_kst": "2026-12-14T00:00:07+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "The White House’s SAVE America Act promotion violated anti-lobbying laws - Democracy Docket",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2tvZFdIRU9WbGhvNnhNMkQyTWhlUVBiX2xRVjdNTUFQWWlFSTZ6WERkdWJNRDBfZjJ3dVBuN1FtX0lTWGt1NTVvaUNFdW9CTXZQdjQ3dU1xYTZ0VDgwY21uSzJrbUo5c2pOZms4ekZDZ0NuRGRGUVVGd2VjN1hTT0g5QnR6Q2l2WnFPUFZ3YjhuNVVpa2h5TXItRURvVDlaZy04cXFUSzg0TUdQQ3dwaERqUndRZ1k?oc=5",
-        "summary": "The White House’s SAVE America Act promotion violated anti-lobbying laws Democracy Docket The White House’s SAVE America Act promotion violated anti-lobbying laws - Democracy Docket",
-        "published": "Sat, 12 Dec 2026 21:53:04 GMT",
-        "published_kst": "2026-12-13T06:53:04+09:00",
+        "title": "SNL invites a special guest to a Trumpless White House Christmas party - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnc2MWQxYWk2NTB5TkFpT0RadjgyQjFmaEt1RU84QWFPbXl1Ql9JTnN4T0FZRWJjb0hKcGVrc1hDVVItNXZvVF9IeDNsLUJRUUplZ0lxUG5yZkItbzV1WVBobUU1TkVONzJVVXd5dFdoNEJwc1FPQnFCNERXY1pBeGhRMGFSdlU4WXZrdW1JMG5RdlF3Q0ZRcGRrRHJFYUxfVVlIcXZLUFEzTEdUZEN1Q3lkbzQ2QUJvTERJRVBaWks?oc=5",
+        "summary": "SNL invites a special guest to a Trumpless White House Christmas party The Washington Post SNL invites a special guest to a Trumpless White House Christmas party - The Washington Post",
+        "published": "Sun, 13 Dec 2026 14:28:35 GMT",
+        "published_kst": "2026-12-13T23:28:35+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House lowers expectations for Trump-Xi meeting in Miami - Politico",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5",
-        "summary": "White House lowers expectations for Trump-Xi meeting in Miami Politico White House lowers expectations for Trump-Xi meeting in Miami - Politico",
-        "published": "Sat, 12 Dec 2026 20:29:00 GMT",
-        "published_kst": "2026-12-13T05:29:00+09:00",
+        "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3VIWGdGQjYyQS1iU3VVT0s1S3BISENsczVrZF9TamhfV0ZyTGVseXFaV3ZVempuTkI2b0dySS13eDF1RGlCSTVDTWFpb3l6cDZBVXRkTFQ2bE5EbkI1QlZyZ3FFb1lvbUZCMS1VR3NxWGNKQWlXV1ZvR2h1R2dBcVRVTlMxVXQ3M2ljcXRKc0NRSl9iUW9CTjd1aXUzWDdNMVFZOXZ1TTVCVWNuZnd3alZpMG9TNDQ0WWN2R2F3V1pITGNHRi15Y0FJVnNiTkp6U1HSAdcBQVVfeXFMTVhWM1c5OHY3OFM3RDBLVElnOEw5NllZdEItRW1uLWNONWhya3dSRnRGYldOS3l4NER2NUVHLUNTR2dIUUs2R2lWeFVQOXN1RmpzMkVLdVk3WGE2MzlJRTU4RlhYQ291bmZ4R2lPa0hzYWlNY2MzaUZnZW5MQ2JQdzlCZkNQYVp6RlZBVnhyc18weGU4cG4wRlpIa1Iwd0hEQjg0THNPaFNUaWJzaUYzRWlGSzlRbko1SDdEd25lZW00aE54RXM2dFNjZy1NYnkyQzR2TWp2d2s?oc=5",
+        "summary": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance Business Standard Gold, silver may stay volatile ahead of US inflation data, Fed guidance - Business Standard",
+        "published": "Sun, 13 Dec 2026 14:14:10 GMT",
+        "published_kst": "2026-12-13T23:14:10+09:00",
         "domain": "google.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+        "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+        "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+        "published": "Sun, 13 Dec 2026 13:40:54 GMT",
+        "published_kst": "2026-12-13T22:40:54+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+        "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+        "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor. Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+        "published": "Sun, 13 Dec 2026 13:37:55 GMT",
+        "published_kst": "2026-12-13T22:37:55+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wNDY5eG5sQjRLNXFfRTNkMWc2SEZfSFhfOERIbFd3LWZvZ0tNTlZrLU1IN25nbGE0eXRSMklZOXp0WEQ0VHowUzd2Y05DTDBhUm8zZncyQjZPUQ?oc=5",
-        "summary": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' 한국경제 로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' - 한국경제",
-        "published": "Sun, 13 Dec 2026 09:12:48 GMT",
-        "published_kst": "2026-12-13T18:12:48+09:00",
+        "title": "\"잘하고 계세요♥\"…한준호 청문회 문자 논란에 입 열었다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RaHBqQV9oMEE3OExYM054TlNFSXVjMXlUSF9CY2JxMVROVFBsQ3A1R2Vqc1FUMTl2NTgwQTcxU2RvTFVaSzRpWEFOM1haZlZQNkJEdFlzc053dw?oc=5",
+        "summary": "\"잘하고 계세요♥\"…한준호 청문회 문자 논란에 입 열었다 한국경제 \"잘하고 계세요♥\"…한준호 청문회 문자 논란에 입 열었다 - 한국경제",
+        "published": "Sun, 13 Dec 2026 12:36:12 GMT",
+        "published_kst": "2026-12-13T21:36:12+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VEZPbUJqZks0X0NjT2RRVEhpT3NfQzRGNXJiTjV1VVNwdE9YUXZJS29EcjhDcHV2YTlYOEI4S29HSENQQmFLX3F2ZUxoVHd4Q1RGaGJEdGI2dw?oc=5",
-        "summary": "불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나 한국경제 불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나 - 한국경제",
-        "published": "Sun, 13 Dec 2026 09:03:47 GMT",
-        "published_kst": "2026-12-13T18:03:47+09:00",
+        "title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전 - 경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QMmxGNk8yZzRReFBQU0dKV3R1VW15bEFDYUFxMzRiTVdYVWs1dzRxc1NfaVZvdFNJcXVWdngwVUUtMS02MzdNV1Y1RHU4WXhaVEo0OUJDeWg5QQ?oc=5",
+        "summary": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전 경향신문 한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전 - 경향신문",
+        "published": "Sun, 13 Dec 2026 12:01:00 GMT",
+        "published_kst": "2026-12-13T21:01:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "외국인 주택 11만호 넘어…해외는 세금, 한국은 허가제 - 자본시장뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JdE1Yc2JEanM4QkZaUGp1LU9HdUlPQ0RsMDBGSVZwZF95VDd5QzBLaDA2Vk9hTnhMSW9YREhpMXhYZ2dtVV8xcXBXU0FUbXRjZ1FrVHp5Y1dZV0pvcm9ETFRxVTRjd0ZH?oc=5",
-        "summary": "외국인 주택 11만호 넘어…해외는 세금, 한국은 허가제 자본시장뉴스 외국인 주택 11만호 넘어…해외는 세금, 한국은 허가제 - 자본시장뉴스",
-        "published": "Sun, 13 Dec 2026 09:00:00 GMT",
-        "published_kst": "2026-12-13T18:00:00+09:00",
+        "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKeDFtWi1Dbno1ZlE3QkIycmhOS2FIdWV5QmRIZWQ0NkVFNjFwV2xjdUxIZFJOb3RxWWdTLTAwdmNLYjRmdW13cmFsLVhxWHA3Nm5uMF9PXzUzQQ?oc=5",
+        "summary": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터] 한국경제 폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터] - 한국경제",
+        "published": "Sun, 13 Dec 2026 11:00:01 GMT",
+        "published_kst": "2026-12-13T20:00:01+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "4135"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
+        "title": "GEP Acquires PureCode AI Engineering Team To Advance Agentic Procurement And Supply Chain Platform - Pulse 2.0",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQalFIT2YwOExKVXlwUUdzMW51aDFjXzFWY2hoTUJ5dm5NMUNLSkdCTlRqTDBWaHJQNDBUcm5EdVdhOWFlc2ZWMUcwa2ExQWl0QXp4dWNBTFRsN3VoSVFtenJ0MUwxbWxpUDVLNzJNRjNKWkVjRHQwYkpLem0taUEyQkViMXA4d01oejJtZDhGQVZZYWcybExPajh1b1NKV29ZczlMR2xLWHh4YmdEZjJPS3pMZkUwV0VxY2c?oc=5",
+        "summary": "GEP Acquires PureCode AI Engineering Team To Advance Agentic Procurement And Supply Chain Platform Pulse 2.0 GEP Acquires PureCode AI Engineering Team To Advance Agentic Procurement And Supply Chain Platform - Pulse 2.0",
+        "published": "Sun, 13 Dec 2026 14:20:01 GMT",
+        "published_kst": "2026-12-13T23:20:01+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Syria has won sanctions relief. Can Sharaa make it pay off for Syrians? - Al-Monitor",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmdLQzZubkhHR2JrckNybndpZF80RFAzZFozME9uWk9vdXRYdmJIXzYxeE94LVZvSVJNQUF3czYzU2FWUW1TSjhFaUQtTHRCdHQ4WWlJZmRoUW5YaFRfTFVmVFo4MUdqcWxOUEU2dlFDMGpOUTVxQmFYVUpJV2laRmtMQ2ktc3NtenNRZWNaMkt4NnZsVld5cHVSWHV0SHYtbks1ZHdCMEJxQQ?oc=5",
+        "summary": "Can Sharaa make it pay off for Syrians? Al-Monitor Syria has won sanctions relief.",
+        "published": "Sun, 13 Dec 2026 09:09:18 GMT",
+        "published_kst": "2026-12-13T18:09:18+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
         "title": "Pharmaceutical Supply Chain Security Research: A Bibliometric Analysis of Trends, Themes, and Global Participation (2005–2025) - Cureus",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdXp2SXVqNlNXa01renRaUHB1Z0JpTWVFMTBLMmNtT1lHeThUaTBhNGc1amJBU1M0QXFfSnNUVndwZjBMbDhQUlFVUE9RWElTYTUtSDlOclp3WXpITXRpWXgxdHZpQk4xVER2RFYyRHZIRDh3ZnE2WXBxZmRFckthWU5CQ244UDFyRjlBQTdscURLaEhXZFVUVko0NjhNWVR0RElhdnFDd2ZOSjVwdDBBRGthMTNFTGtjeTE3MFlvYUpxY29tR01Nb3JkMDk0MmY2b3RRWE5YSTVUdHJZU1BJa3ZFeGRBcHJhemZqOWdaNnpzSVUxbFJqSjdlcHFmNnV2WDF0VmN4bnM1X00?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdml2a0lVeFVrdGpwOHI3NUNJMmdyV0szUmhnYzRpdlJqOG83OWo1RUJyVTNaZ2JBdkpTQThDY0JHU0VENFZmZ19lTHhsVjZ0eGM1VWNGUl8xVGVoSXdjdGRmUXdlZ1ZXekRNTnpya2FmUjEtdVVxTXFYODBzS3FaZzN3SDJwVm9veVh6NW9saEgyLW1HSWtyMHdBcEc4NzBJY2ZlQVZ2U3FCUHo4SW1wN1FLZHlFRFBOdkdVQ3htODJTZmdLZzZpQ0ZqX2k2U1M0U3NkTFdMTzVPYlc1aDdZdUE0cHVGZUJxZmM5d29wYmYzQQ?oc=5",
         "summary": "Pharmaceutical Supply Chain Security Research: A Bibliometric Analysis of Trends, Themes, and Global Participation (2005–2025) Cureus Pharmaceutical Supply Chain Security Research: A Bibliometric Analysis of Trends, Themes, and Global Participation (2005–2025) - Cureus",
-        "published": "Sun, 13 Dec 2026 05:58:06 GMT",
-        "published_kst": "2026-12-13T14:58:06+09:00",
+        "published": "Sun, 13 Dec 2026 05:58:07 GMT",
+        "published_kst": "2026-12-13T14:58:07+09:00",
         "domain": "google.com",
         "key_figures": [
           "2005",
@@ -120,31 +146,9 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVktKeGFkVmdKeGR2WjVZaDBfNmo1VjNFOUxFZVdzM29VVU9xMEdSVnJNYjdabXV5d1g4amxhd3F2ZzFwMEhrMFo3c0FnYW1HTTdQOFRoRFYwLWRJaDd6Nm5yZ0FmM2huaEozVGdKdHcwc3cyUnZjcnJKUDBNUEZHMDBrOU9sLTFjaTRIVnVZQWN5LVFEejQ2dVhzNENUZHhITllEYnIxUEljNlRXbFltYmlRR2tBeDlUYmRVaVBUY25wU191LTRjUXNNNVBaWWpr?oc=5",
-        "summary": "Early Threat Detection for Supply Chain Networks Supply & Demand Chain Executive Early Threat Detection for Supply Chain Networks - Supply & Demand Chain Executive",
-        "published": "Sat, 12 Dec 2026 17:55:14 GMT",
-        "published_kst": "2026-12-13T02:55:14+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5",
-        "summary": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic New Castle News US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - New Castle News",
-        "published": "Sat, 12 Dec 2026 13:39:36 GMT",
-        "published_kst": "2026-12-12T22:39:36+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks. Now investors want to know what it’ll do with its Iran war windfall / 로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' 한국경제 로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' - 한국경제 / Pharmaceutical Supply Chain Security Research: A Bibliometric Analysis of Trends, Themes, and Global Participation (2005–2025) Cureus Pharmaceutical Supply Chain Security Research: A Bibliometric Analysis of Trends, Themes, and Global Participation (2005–2025) - Cureus",
+  "wrap_summary": "Stephen Miller confronts West Wing staff exodus after midterms The Washington Post Stephen Miller confronts West Wing staff exodus after midterms - The Washington Post / \"잘하고 계세요♥\"…한준호 청문회 문자 논란에 입 열었다 한국경제 \"잘하고 계세요♥\"…한준호 청문회 문자 논란에 입 열었다 - 한국경제 / GEP Acquires PureCode AI Engineering Team To Advance Agentic Procurement And Supply Chain Platform Pulse 2.0 GEP Acquires PureCode AI Engineering Team To Advance Agentic Procurement And Supply Chain Platform - Pulse 2.0",
   "invest_summary": ""
 }
