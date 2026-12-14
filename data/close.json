@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "values": {
     "SPX": 7066.17,
     "IXIC": 23587.96,
     "DJI": 48993.88,
-    "KOSPI": 5064.32
+    "KOSPI": 5131.24
   },
   "source": "yfinance (Yahoo)"
 }
