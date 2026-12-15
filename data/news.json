@@ -1,138 +1,61 @@
 {
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-15T15:47:46Z",
-  "cutoff_kst": "2026-12-16T00:47:00+09:00",
+  "generated_at_utc": "2026-12-15T20:56:30Z",
+  "cutoff_kst": "2026-12-16T05:56:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-        "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-        "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products. Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-        "published": "Tue, 15 Dec 2026 15:45:20 GMT",
-        "published_kst": "2026-12-16T00:45:20+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2027",
-          "$5"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-        "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained. Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-        "published": "Tue, 15 Dec 2026 15:45:12 GMT",
-        "published_kst": "2026-12-16T00:45:12+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "0.1%",
-          "0.4%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Burchett Opens Hearing on Eliminating Fraud in SBA Programs - House.gov",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejhncXE3N1V3XzhILTBzbDMxMVE3OXhZalpDQ0VON1RoM192b1FDVTlpMWZMWjdFTjY0Q0lwWFEzbDhWdldzNzRJOWhBNFRhOXc1bjhXdVhGQ2dIeDZzSk1OeVJfZjhDb1FMQVpJaHBWTEo2b0Zja0VaazNkQl9QVV9WVmdkOEVhbDF2SVNpeG1HT3hhTmRpcnZtSG8?oc=5",
-        "summary": "Burchett Opens Hearing on Eliminating Fraud in SBA Programs House.gov Burchett Opens Hearing on Eliminating Fraud in SBA Programs - House.gov",
-        "published": "Tue, 15 Dec 2026 15:42:12 GMT",
-        "published_kst": "2026-12-16T00:42:12+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-        "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-        "summary": "Tesla said European Union countries had voted in favor of its assisted driving. Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-        "published": "Tue, 15 Dec 2026 15:24:59 GMT",
-        "published_kst": "2026-12-16T00:24:59+09:00",
+        "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+        "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+        "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota. Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+        "published": "Tue, 15 Dec 2026 20:49:39 GMT",
+        "published_kst": "2026-12-16T05:49:39+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US wholesale inflation falls 0.1% in November, but core PPI rises 0.4%, above economists' estimates | Hindustan Times - Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLXVlQU5aMWRlMldDbTdfN3JkcHFyVmpqRFVwMEpCeGJFOWVJc2FRUmJGVzVtbEZpblBPaG1EbWVyYkhDd0U2STBxUkd3VjJjSUlGR21XLWpsVzl3M01XOVJ2eXVmTU5NTHg5M1NQU0RiQU05X3h1MXFTWndWTXBlMzJUa19XUGlTMC1wbVRRcm1uRmhRRE9GdXlORjBNMTZaZkpuYnVOeDhyX0IxYjdjQWVLSkVUaGVNWjlCQ1R0WWRCNUpFUWZPMnRQOTVUNjBFYi1GRno1bDJjZ0NfUlBpYUgxRlFBMlBoV1RIZEVWUGRBcE81VlB4NdIB_gFBVV95cUxPY3JITTdKbkxsSXd3SGVmS3lCSTgxXzhzV3RrcFFRN2VpbFJob1I0VmVKYktEM3FpMWVvSEMwYjk2ZzB1OFVhZUJidENpVFBkZHBVUkxwbGZaejRVS2ppOEdJQm5iOVdsaWRKNjlFc2hkeDlJa1JBSGsxQi0yeEY5S2d3Y2FacE1HUXpmVlZMdm1JS09heXRWaFRSU2N6LWRQdTVXQk1ncFdvNjh2cGpMTTcydFVkbXFKeFhCejQ5MjR1NWRfV1NpNFRhVTZ6N1BQVGQ1UXJjeDE1bGEzM2pvTjJNS2hHdjJYZS10cG9RT2dMZFZUbmdrRHRJUEdkUQ?oc=5",
-        "summary": "US wholesale inflation falls 0.1% in November, but core PPI rises 0.4%, above economists' estimates | Hindustan Times Hindustan Times US wholesale inflation falls 0.1% in November, but core PPI rises 0.4%, above economists' estimates | Hindustan Times - Hindustan Times",
-        "published": "Tue, 15 Dec 2026 15:01:12 GMT",
-        "published_kst": "2026-12-16T00:01:12+09:00",
-        "domain": "google.com",
+        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike. New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "published": "Tue, 15 Dec 2026 20:34:26 GMT",
+        "published_kst": "2026-12-16T05:34:26+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+        "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+        "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office. IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+        "published": "Tue, 15 Dec 2026 20:28:45 GMT",
+        "published_kst": "2026-12-16T05:28:45+09:00",
+        "domain": "cnbc.com",
         "key_figures": [
-          "0.1%",
-          "0.4%"
+          "2022"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows - MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNclBMMTFWNzh1bmJIR3dyVU1KTU9pM0hNS051RU1HZmNiSWNYa3h4dzNXS2JaOWNMeUFFM0dOU0FrNGRubldrSDExbjViSTZkOHdVN3ctWkxELXFpRDdMdk45dk1FblBBeTZ2OTBNa0EyZHNhNTVnN0JBSmlNTENXeWhSODdvYlFueWxZMG1Zc1B5aFJ3ZU12YllRSmM4ak9TVV9JcWVsellPenF3dWpMRV9UUkE4UVNGUXAyNkhoVmRGU2g0b3NlUElSOFRnUQ?oc=5",
-        "summary": "inflation, wholesale-price report shows MarketWatch AI boom adds to stubborn U.S. inflation, wholesale-price report shows - MarketWatch",
-        "published": "Tue, 15 Dec 2026 14:48:00 GMT",
-        "published_kst": "2026-12-15T23:48:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "kr": [
-      {
-        "title": "\"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waEJRalVkOWVwNTVueW1sMjZwYUdpMmp5WU03bWtGSFVJei1uUTFnRHJzaXFQUmVpRmo3N0RvSXIwejlIT05JOEYzWTMtbnFEcTZsbG1NbF9WUQ?oc=5",
-        "summary": "\"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처' 한국경제 \"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처' - 한국경제",
-        "published": "Tue, 15 Dec 2026 15:32:00 GMT",
-        "published_kst": "2026-12-16T00:32:00+09:00",
+        "title": "6 Key Takeaways | Briefing on US federal and State Data Center Regulation and Industry Development - JD Supra",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVZYcmdoSXhwdGJ2N29GVEItTzVORzlHWXc4RjZYcFZJNXo2NGU3NGpyNUVQZXZ6aHFoRDMzeFlBdHg1WFk4anBDWTRuVnJFaW9nR01zc1V2RHdZTU9oc3JndDRvWXlCUkpqX2hmbEpMeWlaX2ZQZ05qbkREVGpPdjYyU2dab2JR?oc=5",
+        "summary": "6 Key Takeaways | Briefing on US federal and State Data Center Regulation and Industry Development JD Supra 6 Key Takeaways | Briefing on US federal and State Data Center Regulation and Industry Development - JD Supra",
+        "published": "Tue, 15 Dec 2026 20:26:41 GMT",
+        "published_kst": "2026-12-16T05:26:41+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "'대북송금 수사' 박상용, 면직 처분 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MjNCZjgxN3VOY29qWHYzQXFTcHFoenpyMERleEU2dW8wOEhoUmlEbm9OT0FlSEdWMnJTZERFSEo2MmMwUUdFckY5ZWlIekZNN0xLSHR1ZWVuQQ?oc=5",
-        "summary": "'대북송금 수사' 박상용, 면직 처분 한국경제 '대북송금 수사' 박상용, 면직 처분 - 한국경제",
-        "published": "Tue, 15 Dec 2026 15:05:00 GMT",
-        "published_kst": "2026-12-16T00:05:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[새의자] 이제영 한국정치커뮤니케이션학회장 - 강원도민일보",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9heW9VMjE4X1pnZW4yclF2UEF2TmhwS1V5QjdCaVhlQUVDWml3M0RyYW9IUFdILVJodmk4LWZRQXdSMEt6UkFDdkxHMTM5M3BCV2FpRExOT0JxTlZvMG0xalpSNTlld2s?oc=5",
-        "summary": "[새의자] 이제영 한국정치커뮤니케이션학회장 강원도민일보 [새의자] 이제영 한국정치커뮤니케이션학회장 - 강원도민일보",
-        "published": "Tue, 15 Dec 2026 15:02:02 GMT",
-        "published_kst": "2026-12-16T00:02:02+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
-      {
-        "title": "Miebach Expands North American Leadership with Appointment of Supply Chain and Transportation Executive Daniel Vendette - Akron Beacon Journal",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRnZmQ0ZyRjcyV0pNSU9SSlZpbFVZWXF1U0VpeW5BZkFmc1h5UmhmaURoTU1YZmxtNmJaNGJxWGRvXzJkblZxcHNfV0ZWOEUzVi1LQTQtQUExajNhb043OWJROXhLaHNaTS1TaFlXTkZzTHdITEVfRHRvOW1ONkJjS1R2bkNMQWxLRWtGRWJxX3Fyc1V0R3RONjNDNTRvbUVzcVpZUnhXT2YyOXViNDFndVBFbF9sS2d4emsydnlpbEFUQ3ZwaWx2TWRjSTJHWGxUWnpncnRQWDd2cVNMdjZETnphYXNRZHpfMnFxc3cyaE84YThIRE5ENGpjZGRUdEprNlVJRU9VXzU?oc=5",
-        "summary": "Miebach Expands North American Leadership with Appointment of Supply Chain and Transportation Executive Daniel Vendette Akron Beacon Journal Miebach Expands North American Leadership with Appointment of Supply Chain and Transportation Executive Daniel Vendette - Akron Beacon Journal",
-        "published": "Tue, 15 Dec 2026 15:05:49 GMT",
-        "published_kst": "2026-12-16T00:05:49+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027 - Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcmJDT09OblMwUWxRcnUtTzhaR3Q3R3o1MUxfRXI4VWlOTmFlNDdNMlE2M0dlTWpkb2tOSl95ei1GVHhva0hucUNzZEN3YWJRX3ZQVDIwNmlqc0o2ejZxOVhEZ1U2MzZJa2JyNi1xamRKZHVUTHV1ZFhxbVpobzlzNVRVSGpQRmVjMnpwQjkxdFgwYXh4NV8ycjFtOE1TY0w2alZqN05mOXo4RlpmZ3p2TDhmNVRpNm14RTVRRjlGbjV1RGhhaGdBVjg5a3BMdkdPeHBFRlBBQkRuNnBhZGJKQXRpM1lzYWtOYm9SdDV5VlRqRkNGSHc?oc=5",
-        "summary": "AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027 Morningstar AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027 - Morningstar",
-        "published": "Tue, 15 Dec 2026 14:02:00 GMT",
-        "published_kst": "2026-12-15T23:02:00+09:00",
+        "title": "What’s ahead for the US in 2027 and beyond for inflation, Fed rate cuts, and more - Morningstar Australia",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVItY3pjaWRsb0tGZTBPMmVFOUZxUXhWcjYyTXcwTzZ2OHZYWFBqOE1aLXhvN1VhRE5HdW5CbTRqclB6N3FJcHFyS0xMbDVlR3BTTE1OaUtjdFBiYlJWRkJTWE9lU3NfLUVWTWxONEREOW1QdGhMNjE4SzFTTmE2TjJPX2p2ZmtYakNnOUlEYTkybXNGWnBOWWZ3?oc=5",
+        "summary": "What’s ahead for the US in 2027 and beyond for inflation, Fed rate cuts, and more Morningstar Australia What’s ahead for the US in 2027 and beyond for inflation, Fed rate cuts, and more - Morningstar Australia",
+        "published": "Tue, 15 Dec 2026 20:20:39 GMT",
+        "published_kst": "2026-12-16T05:20:39+09:00",
         "domain": "google.com",
         "key_figures": [
           "2027"
@@ -141,20 +64,88 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Neos by Argon & Co Named a 2026 Supply Chainer Awards Winner for Supply Chain Planning and Systems Integration - The Detroit News",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObm9NVXhsdUl0ck1vZld3OEE5b01NZ1JLWjI3UDV5VTRBcmpscnExZ0E2NUdIRnBJX2ExcGRRN2FLVi1NT1o2YVRBdUpSRFFjZC1WUy1EVWhsbWlMdkFqa2Qxdm1hOW9qcDlJV0R2aFhiZE5fWXBmSC1FcHBnekVqazkzV21sU2ZtMTBIY2tET3VpN3hGc1VFaGZxcXYtczNYQ2dLenlRbTh0WVpvVExYbVBrZUxfVmlFUUQ2VjFES1RxRGRKcXNhYlF0c3VUTU5mQUZVdjVYd3FHbGZVNi1uSFg3VEMwV2FEQ2owclZ2RDNmMGN6SFQ4?oc=5",
-        "summary": "Neos by Argon & Co Named a 2026 Supply Chainer Awards Winner for Supply Chain Planning and Systems Integration The Detroit News Neos by Argon & Co Named a 2026 Supply Chainer Awards Winner for Supply Chain Planning and Systems Integration - The Detroit News",
-        "published": "Tue, 15 Dec 2026 13:38:40 GMT",
-        "published_kst": "2026-12-15T22:38:40+09:00",
+        "title": "Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3RGbUdzY0FndjVZbjVHY1RiUUV3Vm1scjU0NkhsTDM1YmpnOTlaSTRiSWtmaFFhbUJjQzZmanl0Wl9LanZGX1ljZExqSmdrN19LWUNhTTFRZFQ2dmN0NEJYb1ljZ01wNDlHSFNrOHJfbnVrRDVDRmw3cExEVnNTbnkwczRvNlJHVE0zR1g2Q056ald1TnRxNURKNnp6RjMyU1pYMThYc2hqQQ?oc=5",
+        "summary": "Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy Bloomberg.com Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy - Bloomberg.com",
+        "published": "Tue, 15 Dec 2026 20:08:51 GMT",
+        "published_kst": "2026-12-16T05:08:51+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "kr": [
+      {
+        "title": "[포토] 한화생명 '사람 살리는 금융' 동참 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Lcll4MHRENkFPajZ6eFRid1lCRDNYSzJXRzVpbmNZQkZXLU04M0tvVEpHa21EMzlWVmFsNlFSSGttU1ozb3pSSklQeHZwdzUxQUdpcUVJdmNPQQ?oc=5",
+        "summary": "[포토] 한화생명 '사람 살리는 금융' 동참 한국경제 [포토] 한화생명 '사람 살리는 금융' 동참 - 한국경제",
+        "published": "Tue, 15 Dec 2026 20:31:43 GMT",
+        "published_kst": "2026-12-16T05:31:43+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[12-15 경제 뉴스 클리핑] - 한국증권신문",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12bm1ZU2tUTzFEaDV1d2drVmFSNWs4ZFNhMjFvLXNDZEdIcEhZbnNnRWJKd3JIWExHQzhzcGdGRUxTdXBKamZPWmhaT01raVZ3V3FremFOM3p6N0pvSGdSUndiSVZES1c1Q1VF?oc=5",
+        "summary": "[12-15 경제 뉴스 클리핑] 한국증권신문 [12-15 경제 뉴스 클리핑] - 한국증권신문",
+        "published": "Tue, 15 Dec 2026 20:28:57 GMT",
+        "published_kst": "2026-12-16T05:28:57+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[분석] 한국에 수출한 물량 빼고 보고한 中 석도강판 업체…무역위, 통관자료 대조해 파악 - 철강금속신문",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aX1RQcEs1NlJSbk1hWkJXZ0xhZXhwVnlnWlRtbUw0ckI5a0NqSDN3Rmc5M29ZYjhuSDZFN0YxN1JCbG1HNExOUDJJQU43Uld0VXlnbFVQSnp6NlcwNGxRVUVaT0lLRXJpSWc?oc=5",
+        "summary": "[분석] 한국에 수출한 물량 빼고 보고한 中 석도강판 업체…무역위, 통관자료 대조해 파악 철강금속신문 [분석] 한국에 수출한 물량 빼고 보고한 中 석도강판 업체…무역위, 통관자료 대조해 파악 - 철강금속신문",
+        "published": "Tue, 15 Dec 2026 20:00:00 GMT",
+        "published_kst": "2026-12-16T05:00:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "world": [
+      {
+        "title": "Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGcVdyTHkzU0VNNzl4QTZVTjNGdGJTSGNIaWNnTVRLTjNyMFFPbUdaNDNSLWV2Q3Z5NkNOZXB1cEpuR1VETmVoSTB6QUk2ZVpnVUV4VmdYYWlzQmlUQXYyc0t0bTZuNHhwemNkUWNidEh4ZXJ2eXVn?oc=5",
+        "summary": "Mexico Seeks Stronger Aerospace Supply Chain MEXICONOW Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
+        "published": "Tue, 15 Dec 2026 19:09:08 GMT",
+        "published_kst": "2026-12-16T04:09:08+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Breakthrough Strengthens Marine Fuel Recovery with Searoutes Acquisition - Supply & Demand Chain Executive",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeWdjclBLTmlRYW05d2VyZlNoTEc4SW1SQkEwR1BLNExMeGloQjdRazNVNURQLWh0SkxvMWRNOHcya25Nc1NBZlA4YllHR3VWXzFRNG8tVmNUaVhDbW9aaFhCNGhvXzYtc0d6M3ZmQlVic2pRWWJmSF8xc0lONV9GY0dEVlNIOEZkNkg4MXAzcXAxNU1LeXM2VGFrUGk3UklmWGpoVjl6R0JWZ2hUa2dlYkJkR2pISVpDTXpuR3pLZFVmMlJnRVluTEdHZWdVaE16U19WXzFwRHdPdjg5Y2xTcA?oc=5",
+        "summary": "Breakthrough Strengthens Marine Fuel Recovery with Searoutes Acquisition Supply & Demand Chain Executive Breakthrough Strengthens Marine Fuel Recovery with Searoutes Acquisition - Supply & Demand Chain Executive",
+        "published": "Tue, 15 Dec 2026 17:58:20 GMT",
+        "published_kst": "2026-12-16T02:58:20+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "How Supply Chain Leaders Are Cutting Scope 3 Emissions - ESG News",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NR1dHSzVmRlZqWDVLVGp0eEtROE8zTF9DRVI4ZGdUSTFpYnlJXzRNcEFNaTgtSzNfaTJaMHBENEUtQVA3VFRpOG80dGdBODZ1RUVqaDdITmxCNC0xUy05ejBWME9FVVE4MHc2TDRWY1dwaFJESWc?oc=5",
+        "summary": "How Supply Chain Leaders Are Cutting Scope 3 Emissions ESG News How Supply Chain Leaders Are Cutting Scope 3 Emissions - ESG News",
+        "published": "Tue, 15 Dec 2026 17:40:10 GMT",
+        "published_kst": "2026-12-16T02:40:10+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products. Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations / \"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처' 한국경제 \"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처' - 한국경제 / Miebach Expands North American Leadership with Appointment of Supply Chain and Transportation Executive Daniel Vendette Akron Beacon Journal Miebach Expands North American Leadership with Appointment of Supply Chain and Transportation Executive Daniel Vendette - Akron Beacon Journal",
+  "wrap_summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota. Border Patrol agent charged with murder of Alex Pretti in Minneapolis / [포토] 한화생명 '사람 살리는 금융' 동참 한국경제 [포토] 한화생명 '사람 살리는 금융' 동참 - 한국경제 / Mexico Seeks Stronger Aerospace Supply Chain MEXICONOW Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
   "invest_summary": ""
 }
