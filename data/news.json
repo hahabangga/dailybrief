@@ -1,73 +1,75 @@
 {
   "date": "2026-12-17",
-  "generated_at_utc": "2026-12-16T19:50:13Z",
-  "cutoff_kst": "2026-12-17T04:50:00+09:00",
+  "generated_at_utc": "2026-12-16T21:32:33Z",
+  "cutoff_kst": "2026-12-17T06:32:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUZyNmo5MVFBaE9MVlZLdFhhSFExTjI5M0JiaE9ubUttejJaX3VXLVNRQ3p4dUlOUU9PSVZ5ZG9lbkZBSmJJS2hzS0R0b2lwWUdnSTItSjhWQ2xQc2JxUmUzMVUtN3NfWUVMOE9MZVE2YTVlRjdGZWFMUVJfZHhzQjkyRktpQm9WZWtzV1kwczBkN3I1UXBTamhnd19zX1BQU1cxOWxsSTJhN1BFdi01OWpkb0djclZsb25OWVR2OThPRTVnZkhoSlFycjBaeFJBTmh6MW5ybw?oc=5",
-        "summary": "House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing The Washington Post House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing - The Washington Post",
-        "published": "Wed, 16 Dec 2026 19:48:34 GMT",
-        "published_kst": "2026-12-17T04:48:34+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-        "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-        "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI. Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-        "published": "Wed, 16 Dec 2026 19:46:38 GMT",
-        "published_kst": "2026-12-17T04:46:38+09:00",
+        "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+        "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "published": "Wed, 16 Dec 2026 21:29:28 GMT",
+        "published_kst": "2026-12-17T06:29:28+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-        "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-        "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage. Principal CEO: Signs ‘AI was involved’ in cyberattack",
-        "published": "Wed, 16 Dec 2026 19:45:51 GMT",
-        "published_kst": "2026-12-17T04:45:51+09:00",
+        "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+        "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+        "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000. Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+        "published": "Wed, 16 Dec 2026 21:18:51 GMT",
+        "published_kst": "2026-12-17T06:18:51+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "I Bond Rate Rises to 5.51% Through April 2027 - US Inflation Calculator",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0ZhNVlrdWtqWGllbG5jeVh4Vkl0OWM3bVZaTERndXFBWFFkRmRwMVliYmNqSUlsXy1fS0dOYXVrQzBYd2tJaUI0WC1QaDN6MlBHcjQ2eExTZlZESVJJLWp3Q2ZjU0hsSUZHdk1MdDU4YUNUcHM3VV9NVTh3bFBMRzBLY2ZyR0NkdklrNQ?oc=5",
-        "summary": "I Bond Rate Rises to 5.51% Through April 2027 US Inflation Calculator I Bond Rate Rises to 5.51% Through April 2027 - US Inflation Calculator",
-        "published": "Wed, 16 Dec 2026 19:44:39 GMT",
-        "published_kst": "2026-12-17T04:44:39+09:00",
-        "domain": "google.com",
         "key_figures": [
-          "5.51%",
-          "2027"
+          "50%",
+          "$25",
+          "$100",
+          "60%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-        "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-        "summary": "A lot is going right for Micron and its stock lately. Micron's big Apple memory deal is the latest in a string of wins.",
-        "published": "Wed, 16 Dec 2026 19:42:05 GMT",
-        "published_kst": "2026-12-17T04:42:05+09:00",
+        "title": "House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUZyNmo5MVFBaE9MVlZLdFhhSFExTjI5M0JiaE9ubUttejJaX3VXLVNRQ3p4dUlOUU9PSVZ5ZG9lbkZBSmJJS2hzS0R0b2lwWUdnSTItSjhWQ2xQc2JxUmUzMVUtN3NfWUVMOE9MZVE2YTVlRjdGZWFMUVJfZHhzQjkyRktpQm9WZWtzV1kwczBkN3I1UXBTamhnd19zX1BQU1cxOWxsSTJhN1BFdi01OWpkb0djclZsb25OWVR2OThPRTVnZkhoSlFycjBaeFJBTmh6MW5ybw?oc=5",
+        "summary": "House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing The Washington Post House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing - The Washington Post",
+        "published": "Wed, 16 Dec 2026 21:18:35 GMT",
+        "published_kst": "2026-12-17T06:18:35+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+        "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+        "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. Howard Lutnick will testify Thursday.",
+        "published": "Wed, 16 Dec 2026 21:15:47 GMT",
+        "published_kst": "2026-12-17T06:15:47+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "What can a Democrat-controlled Congress do with Trump in the White House? : Fresh Air - NPR",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTNVWDFiNzRaaGZScWw5UVVhb3V6YU9OWi1JTnVTWlF6cUptOW9Pak5OeHJFYkt3SmhnYm1MM0IwdzRnNzd6Vll6QXNZT09BR1d6c1dRcHdXZnBHWWcxb3NJRUJwUFVPRVJmYm40c2FTNk5udzY2aUtKX1d6RkVSby1ic0NsbGctdVJubEJzNkI1VGF1RmVMelZNbW9oblhYWmdTeXpZSDRCc3BnQVJFc3JtWnQya25E?oc=5",
-        "summary": ": Fresh Air NPR What can a Democrat-controlled Congress do with Trump in the White House? : Fresh Air - NPR",
-        "published": "Wed, 16 Dec 2026 19:40:22 GMT",
-        "published_kst": "2026-12-17T04:40:22+09:00",
+        "title": "Trump administration launches hub to track AI's effect on U.S. jobs - Quartz",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42SkJUYXdFZHJDcEY2RDQ5MzhyR25xQlQ3WEszaWlOMTh5N09ONjRMTWZBZXZPMlNmWWVRbXRaVlAtU0VGUXBJMm5DN3JlQlIyS1NwSlBoT191ZXNWZm1Jb3RYLWtnT1hycEphMHNfcmhOZV8yUmc?oc=5",
+        "summary": "jobs Quartz Trump administration launches hub to track AI's effect on U.S.",
+        "published": "Wed, 16 Dec 2026 20:58:40 GMT",
+        "published_kst": "2026-12-17T05:58:40+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "What does Trump's new power over the Copyright Office mean for AI? - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
+        "summary": "Reuters What does Trump's new power over the Copyright Office mean for AI?",
+        "published": "Wed, 16 Dec 2026 20:44:26 GMT",
+        "published_kst": "2026-12-17T05:44:26+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -76,33 +78,35 @@
     ],
     "kr": [
       {
-        "title": "미 상의, 한국 독과점 규제 강화안 철회 촉구 - MBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0REtId3B1LUttbHdmS0YzRlFnRkNKU1BCcC1jTDB0eVhwcHNQcmpvVWxTa3YtLW0welFNelhNWEt2T2dhcUxoUWJlOXZsd0s0VDlHb09YU0d4S2FvbGVWYjVLbkFScHdJRG5ZcjlpSzBYdVhkbUHSAXZBVV95cUxOVXk3TWV2cElTNjRVbG1mZkxQWGIzbFVTWU44U0M1VWl2eV9yQXE0ajFsbXd0aXZLaHpVU0drNG9mMG9xOGs5OV9FRFZLc0VrYmJjMk5kYlU5c0M0NkdfV0NHUmJpS0FzNEZxSW5wWGhkYXAzc05R?oc=5",
-        "summary": "미 상의, 한국 독과점 규제 강화안 철회 촉구 MBC 뉴스 미 상의, 한국 독과점 규제 강화안 철회 촉구 - MBC 뉴스",
-        "published": "Wed, 16 Dec 2026 19:14:16 GMT",
-        "published_kst": "2026-12-17T04:14:16+09:00",
+        "title": "\"너도나도 일본 가더니…\" 하락장서 주가 30% 훌쩍 날았다 [종목+] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaWWRnMFk0MXIwTmIzdjRXQXd3UGJVVVVuMnVWS2hZWjgwNXotOXQwU1JiTThjUmk5MFMxQ0dSbEItZnhnNDZINTR1eUFIN3ZiQ09Pc2xLMjlzQQ?oc=5",
+        "summary": "\"너도나도 일본 가더니…\" 하락장서 주가 30% 훌쩍 날았다 [종목+] 한국경제 \"너도나도 일본 가더니…\" 하락장서 주가 30% 훌쩍 날았다 [종목+] - 한국경제",
+        "published": "Wed, 16 Dec 2026 21:30:04 GMT",
+        "published_kst": "2026-12-17T06:30:04+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "30%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "李대통령, 페루 리마 도착…K잠수함 수출 물꼬 틀까 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50TFFxc2NBVkwxbHVNU3RyWkpTdEQzcllHVThveVRUNDE1bmxTaTQxU2hVQmdfUUdpbDZOeWFNekVtSXRkeDJRMVJIVkhVbF84RXVTc1ZkWU5TQQ?oc=5",
+        "summary": "李대통령, 페루 리마 도착…K잠수함 수출 물꼬 틀까 한국경제 李대통령, 페루 리마 도착…K잠수함 수출 물꼬 틀까 - 한국경제",
+        "published": "Wed, 16 Dec 2026 21:19:58 GMT",
+        "published_kst": "2026-12-17T06:19:58+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "최태원 \"대한민국 경제 남은 시간 5년… '제조 AX'가 생존 열쇠\" - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92TkhzR0NtUG1GSEZ4Z2VEWllqWFpvQWFUX1pLTldTLXVsMEJ1MGlSVG05emZhS085WFpVbXg0MUc4LS0wWkNLQ1EtZTVibkZ5SE55cjlBSHViS0FveGsyV0V3YmRzeTdqbFFWZ9IBckFVX3lxTE1kU1FHaHR0R1kwMU9VYThCMzFPdnd0TjZ2S2kxbUVjNWpLLVVrYXpZa0psWVdQWWRKMkhJa0dDVVRIWjAtZWFncDlZYXJMbS1GNVBSTTc0NDNaQk80bkZZU2g1M1l0ZTlyRElGaHRYQ2RQUQ?oc=5",
-        "summary": "최태원 \"대한민국 경제 남은 시간 5년… '제조 AX'가 생존 열쇠\" 머니투데이 최태원 \"대한민국 경제 남은 시간 5년… '제조 AX'가 생존 열쇠\" - 머니투데이",
-        "published": "Wed, 16 Dec 2026 19:00:00 GMT",
-        "published_kst": "2026-12-17T04:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUpDQjFacnJLc1JwMVN5ZUtXelUwNXBCVGZTQjFUM1VIZUtobmY4d19lYlU0RkdwaXVLNWY0UzZjLVFjNnFRdzBWdDhReU9RZkpjanJIYVluVFcxMG41X0k2TGg4NXpjNUZ5WGFVbXRfTzJQRC1FeHRsV250b3U5Z2VlZWYwckpPanRycWZ5V0NUT3pyeGxRcW1PblczcDY0SjBV?oc=5",
-        "summary": "No.1 경제·증권 채널 : @HKWOWTV 한국경제TV No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
-        "published": "Wed, 16 Dec 2026 18:53:17 GMT",
-        "published_kst": "2026-12-17T03:53:17+09:00",
+        "title": "30년 넘은 아파트 285만가구, 한국은 규제에 묶이고 독일은 112만가구 늘린다 - 파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nbkpWaGhreGRRT1liZktKWmtBeVRESU91MkMxbWotRE1jZnFLcVMwbFdjSUZOX1ZLOTJMX2R4Y0d2UDE1MEhTUk5vbGtDYzRQUGdrQXBlNXYwZw?oc=5",
+        "summary": "30년 넘은 아파트 285만가구, 한국은 규제에 묶이고 독일은 112만가구 늘린다 파이낸셜뉴스 30년 넘은 아파트 285만가구, 한국은 규제에 묶이고 독일은 112만가구 늘린다 - 파이낸셜뉴스",
+        "published": "Wed, 16 Dec 2026 21:00:00 GMT",
+        "published_kst": "2026-12-17T06:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -110,6 +114,19 @@
       }
     ],
     "world": [
+      {
+        "title": "Air cargo spot rates spike 32% YoY in November - Supply Chain Dive",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkZQLWhDLVdqNnhfQlNJdlU5RU16VnFuTzdNN3RKQVhZV2VrRHBvRU5jaDVlSDh6cDgwRXFkZTg1V0JvRE5ScFRKZF9tR2N5N0VTaWdkeWZJX1RYRFVoUWY5bElXaWhhVFlxb3FRcFgzMWw2aUd5Y2FRZzRCNEFfc2tfNFp0dVloNzZBOXdZZ21HR0s0?oc=5",
+        "summary": "Air cargo spot rates spike 32% YoY in November Supply Chain Dive Air cargo spot rates spike 32% YoY in November - Supply Chain Dive",
+        "published": "Wed, 16 Dec 2026 21:18:38 GMT",
+        "published_kst": "2026-12-17T06:18:38+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "32%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Neglected carbon leakage across global metal recycling supply chains - Nature",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wV0hWem5kNk5ZOVZnem1ialhhZU80ZDVMbGhwY3JNNWw5bjY4UTlGZ0lwNVNVeWhKNklrb095VnFENVdCYkg5MXNWX19NZDFXLUs5X3g5bENlOHdySko0?oc=5",
@@ -133,20 +150,9 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Pima Global Supply Chain Index: Connecting local businesses to international opportunities - Pima County, AZ (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnUta0xfbWFKdDNuQzBPM3pBSlRrUE85SjA4Z3hzdEt5Z3Y1eXJOWTg4VTdHWlVzalRSMUdkTzg0bEU3eW1HeWZvY3dCY0lkYmVWd2xQbEJpMG1VZXV4YjVoSEd3U2ViYThyODgtZHlWSVQtVHBHNm1CRU9GYkJyeHZtR2liMG9aT0I3V2FUbjhLdw?oc=5",
-        "summary": "Pima Global Supply Chain Index: Connecting local businesses to international opportunities Pima County, AZ (.gov) Pima Global Supply Chain Index: Connecting local businesses to international opportunities - Pima County, AZ (.gov)",
-        "published": "Wed, 16 Dec 2026 16:52:30 GMT",
-        "published_kst": "2026-12-17T01:52:30+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing The Washington Post House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing - The Washington Post / 미 상의, 한국 독과점 규제 강화안 철회 촉구 MBC 뉴스 미 상의, 한국 독과점 규제 강화안 철회 촉구 - MBC 뉴스 / Neglected carbon leakage across global metal recycling supply chains Nature Neglected carbon leakage across global metal recycling supply chains - Nature",
+  "wrap_summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement / \"너도나도 일본 가더니…\" 하락장서 주가 30% 훌쩍 날았다 [종목+] 한국경제 \"너도나도 일본 가더니…\" 하락장서 주가 30% 훌쩍 날았다 [종목+] - 한국경제 / Air cargo spot rates spike 32% YoY in November Supply Chain Dive Air cargo spot rates spike 32% YoY in November - Supply Chain Dive",
   "invest_summary": ""
 }
