@@ -1,74 +1,72 @@
 {
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-15T20:56:30Z",
-  "cutoff_kst": "2026-12-16T05:56:00+09:00",
+  "generated_at_utc": "2026-12-16T01:38:16Z",
+  "cutoff_kst": "2026-12-16T10:38:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+        "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+        "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations. Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+        "published": "Wed, 16 Dec 2026 01:30:39 GMT",
+        "published_kst": "2026-12-16T10:30:39+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "11.5%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
         "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
         "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota. Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-        "published": "Tue, 15 Dec 2026 20:49:39 GMT",
-        "published_kst": "2026-12-16T05:49:39+09:00",
+        "published": "Wed, 16 Dec 2026 01:16:48 GMT",
+        "published_kst": "2026-12-16T10:16:48+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike. New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "published": "Tue, 15 Dec 2026 20:34:26 GMT",
-        "published_kst": "2026-12-16T05:34:26+09:00",
+        "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+        "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+        "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+        "published": "Wed, 16 Dec 2026 01:14:13 GMT",
+        "published_kst": "2026-12-16T10:14:13+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-        "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
-        "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office. IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-        "published": "Tue, 15 Dec 2026 20:28:45 GMT",
-        "published_kst": "2026-12-16T05:28:45+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2022"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "6 Key Takeaways | Briefing on US federal and State Data Center Regulation and Industry Development - JD Supra",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVZYcmdoSXhwdGJ2N29GVEItTzVORzlHWXc4RjZYcFZJNXo2NGU3NGpyNUVQZXZ6aHFoRDMzeFlBdHg1WFk4anBDWTRuVnJFaW9nR01zc1V2RHdZTU9oc3JndDRvWXlCUkpqX2hmbEpMeWlaX2ZQZ05qbkREVGpPdjYyU2dab2JR?oc=5",
-        "summary": "6 Key Takeaways | Briefing on US federal and State Data Center Regulation and Industry Development JD Supra 6 Key Takeaways | Briefing on US federal and State Data Center Regulation and Industry Development - JD Supra",
-        "published": "Tue, 15 Dec 2026 20:26:41 GMT",
-        "published_kst": "2026-12-16T05:26:41+09:00",
+        "title": "House passes bill to codify an AI research resource - FedScoop",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAydHN1dHNCekRkYjFWcEZSYmtYM2RnTWNmcFFndGVyRUNUN2h1T2ltXzR1NEN1eko3MzZzeGFva3ZoWmV0Y0EyTzR4RDBWMjhUTFgycmVGNUV3UVBaVmR0OUNmVlBZdXRWb05KVlM0V19GUTk5MjNLWkY5S3ZSZw?oc=5",
+        "summary": "House passes bill to codify an AI research resource FedScoop House passes bill to codify an AI research resource - FedScoop",
+        "published": "Tue, 15 Dec 2026 23:57:58 GMT",
+        "published_kst": "2026-12-16T08:57:58+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "What’s ahead for the US in 2027 and beyond for inflation, Fed rate cuts, and more - Morningstar Australia",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVItY3pjaWRsb0tGZTBPMmVFOUZxUXhWcjYyTXcwTzZ2OHZYWFBqOE1aLXhvN1VhRE5HdW5CbTRqclB6N3FJcHFyS0xMbDVlR3BTTE1OaUtjdFBiYlJWRkJTWE9lU3NfLUVWTWxONEREOW1QdGhMNjE4SzFTTmE2TjJPX2p2ZmtYakNnOUlEYTkybXNGWnBOWWZ3?oc=5",
-        "summary": "What’s ahead for the US in 2027 and beyond for inflation, Fed rate cuts, and more Morningstar Australia What’s ahead for the US in 2027 and beyond for inflation, Fed rate cuts, and more - Morningstar Australia",
-        "published": "Tue, 15 Dec 2026 20:20:39 GMT",
-        "published_kst": "2026-12-16T05:20:39+09:00",
+        "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
+        "summary": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation Bloomberg Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
+        "published": "Tue, 15 Dec 2026 23:44:58 GMT",
+        "published_kst": "2026-12-16T08:44:58+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3RGbUdzY0FndjVZbjVHY1RiUUV3Vm1scjU0NkhsTDM1YmpnOTlaSTRiSWtmaFFhbUJjQzZmanl0Wl9LanZGX1ljZExqSmdrN19LWUNhTTFRZFQ2dmN0NEJYb1ljZ01wNDlHSFNrOHJfbnVrRDVDRmw3cExEVnNTbnkwczRvNlJHVE0zR1g2Q056ald1TnRxNURKNnp6RjMyU1pYMThYc2hqQQ?oc=5",
-        "summary": "Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy Bloomberg.com Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy - Bloomberg.com",
-        "published": "Tue, 15 Dec 2026 20:08:51 GMT",
-        "published_kst": "2026-12-16T05:08:51+09:00",
+        "title": "NTSB advocates for Congress to pass ROTOR Act as it stalls in House - NBC4 Washington",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVJZUmp4cGZ6RUM4LTh0OU4xTDl5bWJYS3RjaU1LVnczTHY3bHRJMFJFa01oQkR1c1NQckRrYUtGTTBVR3RqekQyYWtTSGhIRmRZRnE4RE9Rc0NRanFZMWVFRVAzQ3BSZnZoWWJPN2J3MXBsbHBtalRzSzJ4Q3ZUWkMxZDkyS3Bld3lwTS1XcDNfV0txM2lqOFFiSFJEcGhCZVA0cXZpMTFGNmJtbzRxLTlIODVlazIyNzRhbmExZmFLMGZrLXdCQ2ZBOHnSAdQBQVVfeXFMUG1RMVZSelVPaDIyUkh2aThiTmxYR045TWVxcDNJUEMyZzVTUnZMUnFDR3RydHFXU1REZm1yYUhmelhKMjRNRHVEOUxDSkJxdF83cmltNFFObGNxRW9KX2NOUW1WMjBOZEIzMi1CVWVHa28yYi11LTl3RFNfVEFWWGlGMEMyZ1dmTDBKMnBjbndTNi1YREo5RFNsbFNKVHVNR1FVZi04TTlHZGVRcU9Pa0tiWmYwZEhBTEJVT2RPSUFEcWJsM1FDT3hWRXdweHZoemNqbnM?oc=5",
+        "summary": "NTSB advocates for Congress to pass ROTOR Act as it stalls in House NBC4 Washington NTSB advocates for Congress to pass ROTOR Act as it stalls in House - NBC4 Washington",
+        "published": "Tue, 15 Dec 2026 23:14:55 GMT",
+        "published_kst": "2026-12-16T08:14:55+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -77,57 +75,61 @@
     ],
     "kr": [
       {
-        "title": "[포토] 한화생명 '사람 살리는 금융' 동참 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Lcll4MHRENkFPajZ6eFRid1lCRDNYSzJXRzVpbmNZQkZXLU04M0tvVEpHa21EMzlWVmFsNlFSSGttU1ozb3pSSklQeHZwdzUxQUdpcUVJdmNPQQ?oc=5",
-        "summary": "[포토] 한화생명 '사람 살리는 금융' 동참 한국경제 [포토] 한화생명 '사람 살리는 금융' 동참 - 한국경제",
-        "published": "Tue, 15 Dec 2026 20:31:43 GMT",
-        "published_kst": "2026-12-16T05:31:43+09:00",
+        "title": "한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 - 한국안전뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CNzdjU0RFbGRubVo3QjhhZnQxSWQwakduX2drcTRfYzlQUmNLWlhWVWhFNjY3Q0RpcDVFVnZwOG40N1dYZ3ptTXk4aTVXSjIwV3d5MEdFNVdadlFG?oc=5",
+        "summary": "한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 한국안전뉴스 한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 - 한국안전뉴스",
+        "published": "Wed, 16 Dec 2026 01:19:20 GMT",
+        "published_kst": "2026-12-16T10:19:20+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[12-15 경제 뉴스 클리핑] - 한국증권신문",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12bm1ZU2tUTzFEaDV1d2drVmFSNWs4ZFNhMjFvLXNDZEdIcEhZbnNnRWJKd3JIWExHQzhzcGdGRUxTdXBKamZPWmhaT01raVZ3V3FremFOM3p6N0pvSGdSUndiSVZES1c1Q1VF?oc=5",
-        "summary": "[12-15 경제 뉴스 클리핑] 한국증권신문 [12-15 경제 뉴스 클리핑] - 한국증권신문",
-        "published": "Tue, 15 Dec 2026 20:28:57 GMT",
-        "published_kst": "2026-12-16T05:28:57+09:00",
+        "title": "한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최 - CNB뉴스",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Y3p5NDYxd2piMkhRSXdSRHljaUtrYlBlTnI4ektUaG9OVG1fYWNpdzE5dkNVY1VnNzZRUlJsUFd0UU9iMFF5TWV4VWRDZVlxeHV3a3ZIeU95WTZrWjM2SWtlbXhkbEFYTlk4?oc=5",
+        "summary": "한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최 CNB뉴스 한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최 - CNB뉴스",
+        "published": "Wed, 16 Dec 2026 01:06:52 GMT",
+        "published_kst": "2026-12-16T10:06:52+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[분석] 한국에 수출한 물량 빼고 보고한 中 석도강판 업체…무역위, 통관자료 대조해 파악 - 철강금속신문",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aX1RQcEs1NlJSbk1hWkJXZ0xhZXhwVnlnWlRtbUw0ckI5a0NqSDN3Rmc5M29ZYjhuSDZFN0YxN1JCbG1HNExOUDJJQU43Uld0VXlnbFVQSnp6NlcwNGxRVUVaT0lLRXJpSWc?oc=5",
-        "summary": "[분석] 한국에 수출한 물량 빼고 보고한 中 석도강판 업체…무역위, 통관자료 대조해 파악 철강금속신문 [분석] 한국에 수출한 물량 빼고 보고한 中 석도강판 업체…무역위, 통관자료 대조해 파악 - 철강금속신문",
-        "published": "Tue, 15 Dec 2026 20:00:00 GMT",
-        "published_kst": "2026-12-16T05:00:00+09:00",
+        "title": "시몬스 임직원, 이천 취약계층에 연탄 1000장 전달 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZHFDcUdoMXlxRFZFb3dwb3prNTMwMU1KaWpUejlhb01nb1VrV3dURDdPTm5XYy1SUjc4dGFfa1BmcWRjd0VZelY4NUVUa1g1cTNQSkZLdnR6QQ?oc=5",
+        "summary": "시몬스 임직원, 이천 취약계층에 연탄 1000장 전달 한국경제 시몬스 임직원, 이천 취약계층에 연탄 1000장 전달 - 한국경제",
+        "published": "Wed, 16 Dec 2026 01:06:38 GMT",
+        "published_kst": "2026-12-16T10:06:38+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "1000"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGcVdyTHkzU0VNNzl4QTZVTjNGdGJTSGNIaWNnTVRLTjNyMFFPbUdaNDNSLWV2Q3Z5NkNOZXB1cEpuR1VETmVoSTB6QUk2ZVpnVUV4VmdYYWlzQmlUQXYyc0t0bTZuNHhwemNkUWNidEh4ZXJ2eXVn?oc=5",
-        "summary": "Mexico Seeks Stronger Aerospace Supply Chain MEXICONOW Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
-        "published": "Tue, 15 Dec 2026 19:09:08 GMT",
-        "published_kst": "2026-12-16T04:09:08+09:00",
+        "title": "COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments - Asia Food Journal",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0JnTVdJVWVjTnlMelMyS3hleDJ5Unk1Zkp2a3M1NkdCdENfUlhLMVY0a21XYS1kZlV0UjVpYWhwR1RGNkpFaHVGaHZqdkxmMll1TElfUEg5NEtIM3FKdXVQd21mTUlJdHZrRjFweWxRRnFuVHMxVk52RDgteGRfUlZFSWFhTU5SMWZuLTRnVGp2N01lXzMwNXRhWHZ4bTd3T3BCbklWWXhPelI3Q2dCVGxrWDZQOXVod3M0TTA1QWpEdGMxczRaVS04MHlpdFMwcUFDSC1fcHA?oc=5",
+        "summary": "COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments Asia Food Journal COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments - Asia Food Journal",
+        "published": "Wed, 16 Dec 2026 00:43:41 GMT",
+        "published_kst": "2026-12-16T09:43:41+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Breakthrough Strengthens Marine Fuel Recovery with Searoutes Acquisition - Supply & Demand Chain Executive",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeWdjclBLTmlRYW05d2VyZlNoTEc4SW1SQkEwR1BLNExMeGloQjdRazNVNURQLWh0SkxvMWRNOHcya25Nc1NBZlA4YllHR3VWXzFRNG8tVmNUaVhDbW9aaFhCNGhvXzYtc0d6M3ZmQlVic2pRWWJmSF8xc0lONV9GY0dEVlNIOEZkNkg4MXAzcXAxNU1LeXM2VGFrUGk3UklmWGpoVjl6R0JWZ2hUa2dlYkJkR2pISVpDTXpuR3pLZFVmMlJnRVluTEdHZWdVaE16U19WXzFwRHdPdjg5Y2xTcA?oc=5",
-        "summary": "Breakthrough Strengthens Marine Fuel Recovery with Searoutes Acquisition Supply & Demand Chain Executive Breakthrough Strengthens Marine Fuel Recovery with Searoutes Acquisition - Supply & Demand Chain Executive",
-        "published": "Tue, 15 Dec 2026 17:58:20 GMT",
-        "published_kst": "2026-12-16T02:58:20+09:00",
+        "title": "Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGcVdyTHkzU0VNNzl4QTZVTjNGdGJTSGNIaWNnTVRLTjNyMFFPbUdaNDNSLWV2Q3Z5NkNOZXB1cEpuR1VETmVoSTB6QUk2ZVpnVUV4VmdYYWlzQmlUQXYyc0t0bTZuNHhwemNkUWNidEh4ZXJ2eXVn?oc=5",
+        "summary": "Mexico Seeks Stronger Aerospace Supply Chain MEXICONOW Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
+        "published": "Tue, 15 Dec 2026 19:09:08 GMT",
+        "published_kst": "2026-12-16T04:09:08+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -146,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota. Border Patrol agent charged with murder of Alex Pretti in Minneapolis / [포토] 한화생명 '사람 살리는 금융' 동참 한국경제 [포토] 한화생명 '사람 살리는 금융' 동참 - 한국경제 / Mexico Seeks Stronger Aerospace Supply Chain MEXICONOW Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
+  "wrap_summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations. Japan exports growth in November sharply misses estimates, imports overshoot expectations / 한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 한국안전뉴스 한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 - 한국안전뉴스 / COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments Asia Food Journal COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments - Asia Food Journal",
   "invest_summary": ""
 }
