@@ -1,29 +1,62 @@
 {
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T01:38:16Z",
-  "cutoff_kst": "2026-12-16T10:38:00+09:00",
+  "generated_at_utc": "2026-12-16T04:41:49Z",
+  "cutoff_kst": "2026-12-16T13:41:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-        "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-        "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations. Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-        "published": "Wed, 16 Dec 2026 01:30:39 GMT",
-        "published_kst": "2026-12-16T10:30:39+09:00",
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "published": "Wed, 16 Dec 2026 04:13:32 GMT",
+        "published_kst": "2026-12-16T13:13:32+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump Admin. Officials Speak to White House Reporters - C-SPAN",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnpYdVlYNFlfMzA3eEZqS2pOb2JYb2lYY2RZaVc5bHVyNHJPVWloS2tSNVRTX3NUWDN4bFdvOWdoNDlVdURVRVhjaXdCNGIzdjNzTHlmeVVqUkctWnh0ejJta3RzdmRpZEhsbHZYaGlnR0JMNlFVRDhjSXFEOE9KUjY4ZlRtQ1RMU3dHVVpYTFhPcVo1VGJORHBNVE8yRWFzMWhTQ2ozZWFzdw?oc=5",
+        "summary": "Officials Speak to White House Reporters C-SPAN Trump Admin.",
+        "published": "Wed, 16 Dec 2026 04:10:31 GMT",
+        "published_kst": "2026-12-16T13:10:31+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "U.S. real hourly earnings fall 0.7% as prices outpace pay gains - Outsource Accelerator",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rdV9IMHFzWERsOWtHV2JZeUswdThGN2otLXItalFucXJkZjZVcTI3UUpiaEdwT254NElNTGNpVXBlajZQZ0lQY3ZWVzVPb0RMdy1YQU03QUlnMWxoV1FlcHNyYjFHaXVVaEdXY0dMUnFiaGtjR2o0cA?oc=5",
+        "summary": "real hourly earnings fall 0.7% as prices outpace pay gains Outsource Accelerator U.S.",
+        "published": "Wed, 16 Dec 2026 04:00:00 GMT",
+        "published_kst": "2026-12-16T13:00:00+09:00",
+        "domain": "google.com",
         "key_figures": [
-          "11.5%"
+          "0.7%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-        "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-        "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota. Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-        "published": "Wed, 16 Dec 2026 01:16:48 GMT",
-        "published_kst": "2026-12-16T10:16:48+09:00",
+        "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+        "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+        "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+        "published": "Wed, 16 Dec 2026 03:40:23 GMT",
+        "published_kst": "2026-12-16T12:40:23+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House correspondents dig into Trump’s rant about corruption - CNN",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY1NSV1JTd1BiNEFHLUhhejVQQlpBVURWbnh3TlJIQkJYcVBjdXNuVzNDY01Ib3VQaTFoN2w4ZVlMdXhfVGF5M1A5aDZJTGhOdjhUd09OaDdEVXd3Q01GdXh3NFhRYjc4ZUpDSGZhLTlfTnZzMV9DSEJFRzN6cFpMbFBBZlNERVp5eVNCQXJUSV9VeWJYUmFmbktjNmZRUmlsVjFnRUlnbDFXU1d0eU5iSUQxUmVYbkozZXpjRld3SENpeG05SFJrZmlNOExjd0JfZ2NXWDJXQkNnOEJ2UE9ETVhBWVVzeU9IWmpjV09QVlFjUQ?oc=5",
+        "summary": "White House correspondents dig into Trump’s rant about corruption CNN White House correspondents dig into Trump’s rant about corruption - CNN",
+        "published": "Wed, 16 Dec 2026 03:33:51 GMT",
+        "published_kst": "2026-12-16T12:33:51+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -32,42 +65,9 @@
         "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
         "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
         "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-        "published": "Wed, 16 Dec 2026 01:14:13 GMT",
-        "published_kst": "2026-12-16T10:14:13+09:00",
+        "published": "Wed, 16 Dec 2026 02:54:29 GMT",
+        "published_kst": "2026-12-16T11:54:29+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "House passes bill to codify an AI research resource - FedScoop",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAydHN1dHNCekRkYjFWcEZSYmtYM2RnTWNmcFFndGVyRUNUN2h1T2ltXzR1NEN1eko3MzZzeGFva3ZoWmV0Y0EyTzR4RDBWMjhUTFgycmVGNUV3UVBaVmR0OUNmVlBZdXRWb05KVlM0V19GUTk5MjNLWkY5S3ZSZw?oc=5",
-        "summary": "House passes bill to codify an AI research resource FedScoop House passes bill to codify an AI research resource - FedScoop",
-        "published": "Tue, 15 Dec 2026 23:57:58 GMT",
-        "published_kst": "2026-12-16T08:57:58+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-        "summary": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation Bloomberg Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-        "published": "Tue, 15 Dec 2026 23:44:58 GMT",
-        "published_kst": "2026-12-16T08:44:58+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "NTSB advocates for Congress to pass ROTOR Act as it stalls in House - NBC4 Washington",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVJZUmp4cGZ6RUM4LTh0OU4xTDl5bWJYS3RjaU1LVnczTHY3bHRJMFJFa01oQkR1c1NQckRrYUtGTTBVR3RqekQyYWtTSGhIRmRZRnE4RE9Rc0NRanFZMWVFRVAzQ3BSZnZoWWJPN2J3MXBsbHBtalRzSzJ4Q3ZUWkMxZDkyS3Bld3lwTS1XcDNfV0txM2lqOFFiSFJEcGhCZVA0cXZpMTFGNmJtbzRxLTlIODVlazIyNzRhbmExZmFLMGZrLXdCQ2ZBOHnSAdQBQVVfeXFMUG1RMVZSelVPaDIyUkh2aThiTmxYR045TWVxcDNJUEMyZzVTUnZMUnFDR3RydHFXU1REZm1yYUhmelhKMjRNRHVEOUxDSkJxdF83cmltNFFObGNxRW9KX2NOUW1WMjBOZEIzMi1CVWVHa28yYi11LTl3RFNfVEFWWGlGMEMyZ1dmTDBKMnBjbndTNi1YREo5RFNsbFNKVHVNR1FVZi04TTlHZGVRcU9Pa0tiWmYwZEhBTEJVT2RPSUFEcWJsM1FDT3hWRXdweHZoemNqbnM?oc=5",
-        "summary": "NTSB advocates for Congress to pass ROTOR Act as it stalls in House NBC4 Washington NTSB advocates for Congress to pass ROTOR Act as it stalls in House - NBC4 Washington",
-        "published": "Tue, 15 Dec 2026 23:14:55 GMT",
-        "published_kst": "2026-12-16T08:14:55+09:00",
-        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,44 +75,62 @@
     ],
     "kr": [
       {
-        "title": "한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 - 한국안전뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CNzdjU0RFbGRubVo3QjhhZnQxSWQwakduX2drcTRfYzlQUmNLWlhWVWhFNjY3Q0RpcDVFVnZwOG40N1dYZ3ptTXk4aTVXSjIwV3d5MEdFNVdadlFG?oc=5",
-        "summary": "한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 한국안전뉴스 한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 - 한국안전뉴스",
-        "published": "Wed, 16 Dec 2026 01:19:20 GMT",
-        "published_kst": "2026-12-16T10:19:20+09:00",
+        "title": "최태원 \"한국 경제 절체절명의 5년…새판 설계해야\" - 글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVTJSbTY1Tk5LNURZeTBLN0RVY3ZRUjY3V3VGLVU4Uy1tTFZRR0J4VmZuYzVienNKbWYxaXJLY05kaXNJR2ZhQ1dBeG1LeFlmTFJnX0hHaEpteTNiYWx0VjctQzgwVGo3NDB6emsxa05TOE13eUVOQjJQOU9OTEpsMkZmeDc?oc=5",
+        "summary": "최태원 \"한국 경제 절체절명의 5년…새판 설계해야\" 글로벌이코노믹 최태원 \"한국 경제 절체절명의 5년…새판 설계해야\" - 글로벌이코노믹",
+        "published": "Wed, 16 Dec 2026 04:32:33 GMT",
+        "published_kst": "2026-12-16T13:32:33+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최 - CNB뉴스",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Y3p5NDYxd2piMkhRSXdSRHljaUtrYlBlTnI4ektUaG9OVG1fYWNpdzE5dkNVY1VnNzZRUlJsUFd0UU9iMFF5TWV4VWRDZVlxeHV3a3ZIeU95WTZrWjM2SWtlbXhkbEFYTlk4?oc=5",
-        "summary": "한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최 CNB뉴스 한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최 - CNB뉴스",
-        "published": "Wed, 16 Dec 2026 01:06:52 GMT",
-        "published_kst": "2026-12-16T10:06:52+09:00",
+        "title": "백선희 의원, 내일 국회서 ‘한국 복지국가 성취와 과제’ 토론회 개최 - BBS 불교방송",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44X25vWlVrOWFIZ0x3TGhnWTVaSF9ZTnc5aHdrMVpJOUdQTGs2RWl2WWp3RERlblQ1Z2d0Yk9sS0p2VzcxUVJBZUJhdEt0U1RPT1lCNmlyalNSaDRMTTZlZHVJLVVkQkh2anpV?oc=5",
+        "summary": "백선희 의원, 내일 국회서 ‘한국 복지국가 성취와 과제’ 토론회 개최 BBS 불교방송 백선희 의원, 내일 국회서 ‘한국 복지국가 성취와 과제’ 토론회 개최 - BBS 불교방송",
+        "published": "Wed, 16 Dec 2026 04:11:10 GMT",
+        "published_kst": "2026-12-16T13:11:10+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "시몬스 임직원, 이천 취약계층에 연탄 1000장 전달 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZHFDcUdoMXlxRFZFb3dwb3prNTMwMU1KaWpUejlhb01nb1VrV3dURDdPTm5XYy1SUjc4dGFfa1BmcWRjd0VZelY4NUVUa1g1cTNQSkZLdnR6QQ?oc=5",
-        "summary": "시몬스 임직원, 이천 취약계층에 연탄 1000장 전달 한국경제 시몬스 임직원, 이천 취약계층에 연탄 1000장 전달 - 한국경제",
-        "published": "Wed, 16 Dec 2026 01:06:38 GMT",
-        "published_kst": "2026-12-16T10:06:38+09:00",
+        "title": "반도체 호황 속 한국 경제의 기회와 위기 - 미래경제문화포럼 - 강남내일신문",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EQU90TGt3ZzVXMEI4SjEyWm1PYWpNRTRzUVJMazRCY1hhVXJMbjBtSWxXYzRoZ2pvX1RKUFVRN0hqOENoTnFMNVZybzVpM29vci1uRXAwaGZpVGMwRmktQXZ3RndqUnBINGw0?oc=5",
+        "summary": "반도체 호황 속 한국 경제의 기회와 위기 - 미래경제문화포럼 강남내일신문 반도체 호황 속 한국 경제의 기회와 위기 - 미래경제문화포럼 - 강남내일신문",
+        "published": "Wed, 16 Dec 2026 03:58:35 GMT",
+        "published_kst": "2026-12-16T12:58:35+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "1000"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
+      {
+        "title": "India-US interim trade deal to strengthen India's global supply chain integration, unlock medium-term... - Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN3RFVDFZU0x5THhJcFdCWVg4LXZQZzVqdlZ5QjZBamRCV0VEekp5YVFTVnFQLWoycGJGQy1CT1lESXJ6MHJHM2VmSUVsLU1SaS02RUc3dWtYVDB0d3g4aFhnOGpBVk5ZczFfcXJLLV9zLUE4NUJzOFZwQVk1V0MzNUNGNi1JZi1IYjNjQ3VLemJtQ0VhWEE5WDRnSmRjZFRLVjVGZFp6WTlZV3BnZUFhcG9KNFJ1THJEbDdJaG4tek8zNUNCV1dUa0hTMjlCc1UtVFlOM2FPUERZeWk4b2xPLTZ1U21MX3lSRlJORXJUSTBrSGRYUlJrYmpKdG5NdHfSAYQCQVVfeXFMTXMxMEYxYXh0VXc1T3lWOElwLTJhQ21fTXlNMmJuMTBCeFZlWGc5b3BIMUhmZ0JFTl8yeDYycWItUjhoV2VIakNOOHFUVVNzdEVFYUZ0TFV3YVBHNi01bnItOTU1RDV0UjVlX2YzWjRVRWVQX0p3NXJ0ZEhIZ2VWV0RXMXNMUmhXNlhRNkpnd2JMbDhsc0tVR09tZFpKdDZ2a1hLMGIxbkx1Rmg5Vnl1SDgtcVNNWDlVVnY1dGlwaS1QZUhsdF9tMGxwdG82X0pIcnlHTDRTVUp6UVNodVdGX2tpUHRaMmN5MDF0dEwtd0NFSENzOXhnZ2JBTUZ5cWlndGF6WVo?oc=5",
+        "summary": "Moneycontrol.com India-US interim trade deal to strengthen India's global supply chain integration, unlock medium-term...",
+        "published": "Wed, 16 Dec 2026 04:21:07 GMT",
+        "published_kst": "2026-12-16T13:21:07+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives - The Federal",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXFJNUlUeHpGa1F2VnVTd09UTmFDNWtwUXhFZVZ4cXlSZWRfNjJJUk92U3ZjQW1aZDg1SjRvNXFhZ18ybnNWQ21JTVlGNEpJekhjc2lIaGZEM2drZXVacjJrck5iQ0tzT3VuRC01MUFBVlVJNjJNcTJXc0JZcTEzVWl4UzRYTElWTWx2eW1nTW56aDZGa2dQWmN2aE9Ea3BMUDhLdkY0Ri1JclFjM3NCVWZzQlA5YW9kdU9uODZFNTBlTTI4NXc?oc=5",
+        "summary": "Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives The Federal Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives - The Federal",
+        "published": "Wed, 16 Dec 2026 03:21:05 GMT",
+        "published_kst": "2026-12-16T12:21:05+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments - Asia Food Journal",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0JnTVdJVWVjTnlMelMyS3hleDJ5Unk1Zkp2a3M1NkdCdENfUlhLMVY0a21XYS1kZlV0UjVpYWhwR1RGNkpFaHVGaHZqdkxmMll1TElfUEg5NEtIM3FKdXVQd21mTUlJdHZrRjFweWxRRnFuVHMxVk52RDgteGRfUlZFSWFhTU5SMWZuLTRnVGp2N01lXzMwNXRhWHZ4bTd3T3BCbklWWXhPelI3Q2dCVGxrWDZQOXVod3M0TTA1QWpEdGMxczRaVS04MHlpdFMwcUFDSC1fcHA?oc=5",
@@ -123,31 +141,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGcVdyTHkzU0VNNzl4QTZVTjNGdGJTSGNIaWNnTVRLTjNyMFFPbUdaNDNSLWV2Q3Z5NkNOZXB1cEpuR1VETmVoSTB6QUk2ZVpnVUV4VmdYYWlzQmlUQXYyc0t0bTZuNHhwemNkUWNidEh4ZXJ2eXVn?oc=5",
-        "summary": "Mexico Seeks Stronger Aerospace Supply Chain MEXICONOW Mexico Seeks Stronger Aerospace Supply Chain - MEXICONOW",
-        "published": "Tue, 15 Dec 2026 19:09:08 GMT",
-        "published_kst": "2026-12-16T04:09:08+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "How Supply Chain Leaders Are Cutting Scope 3 Emissions - ESG News",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NR1dHSzVmRlZqWDVLVGp0eEtROE8zTF9DRVI4ZGdUSTFpYnlJXzRNcEFNaTgtSzNfaTJaMHBENEUtQVA3VFRpOG80dGdBODZ1RUVqaDdITmxCNC0xUy05ejBWME9FVVE4MHc2TDRWY1dwaFJESWc?oc=5",
-        "summary": "How Supply Chain Leaders Are Cutting Scope 3 Emissions ESG News How Supply Chain Leaders Are Cutting Scope 3 Emissions - ESG News",
-        "published": "Tue, 15 Dec 2026 17:40:10 GMT",
-        "published_kst": "2026-12-16T02:40:10+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations. Japan exports growth in November sharply misses estimates, imports overshoot expectations / 한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 한국안전뉴스 한국 경제 ‘고성장·고물가·고금리’ 3중 압박 현실화 - 한국안전뉴스 / COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments Asia Food Journal COFCO International and CP Vietnam advance sustainable soy supply chain with verified DCF soybean meal shipments - Asia Food Journal",
+  "wrap_summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say / 최태원 \"한국 경제 절체절명의 5년…새판 설계해야\" 글로벌이코노믹 최태원 \"한국 경제 절체절명의 5년…새판 설계해야\" - 글로벌이코노믹 / Moneycontrol.com India-US interim trade deal to strengthen India's global supply chain integration, unlock medium-term...",
   "invest_summary": ""
 }
