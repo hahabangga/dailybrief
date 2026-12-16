@@ -1,73 +1,71 @@
 {
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T06:21:05Z",
-  "cutoff_kst": "2026-12-16T15:21:00+09:00",
+  "generated_at_utc": "2026-12-16T09:38:29Z",
+  "cutoff_kst": "2026-12-16T18:38:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+        "title": "US inflation: falling energy prices mask renewed pressures - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnFvcF8xRXR0R3ZyV3NrNUlmeU9qM2hfdXNfalB5NG5KOGxDVVZ4R01kTHdpa211aFF2UjMxTFZCaURGWjNFUUpsbTFlNktRMDZ4MnZ6U1VzT0N1N1lqYUhXV0hYdTNPQVM0SUxWVThYZVBjTUNMSmdSVWhES2pyUEZDWXhNcHZSOTRmdmNNNms5LXZRRE9rMTUyeGxTRDh2YXBnS096QzFtbjVsNzd2aGFFQmZvMlpRbFpkNXVHVlVwM2tEdzlCTktNQ2k?oc=5",
+        "summary": "US inflation: falling energy prices mask renewed pressures marketscreener.com US inflation: falling energy prices mask renewed pressures - marketscreener.com",
+        "published": "Wed, 16 Dec 2026 09:30:50 GMT",
+        "published_kst": "2026-12-16T18:30:50+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Global markets trade mixed amid hotter-than-expected US producer inflation - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMk4yNDhMa3NQRjY4TV9oRlZHVktqU2NFdUNGMUVucjltV3U1bDB1SmRMNFZfc3hydm1MTnVGc3JkVnViWmpyYzVRSHlRaVZEMlNLLU1sRkJ5REVYY3dFYnIzSzJkTnE1QW9tOUh4cWF1TWVlQ0lxZjUyXzZFNk5NeUtnMTRLaFVxdHRsUjRoVGhlOWVCZWhOcjBBV2VWSTVNa0pmWmpjLXN5RDZ2Q1JncU1SOVpvUQ?oc=5",
+        "summary": "Global markets trade mixed amid hotter-than-expected US producer inflation Anadolu Ajansı Global markets trade mixed amid hotter-than-expected US producer inflation - Anadolu Ajansı",
+        "published": "Wed, 16 Dec 2026 09:30:41 GMT",
+        "published_kst": "2026-12-16T18:30:41+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "U.S. House Members Call on DOT to Review California Tire Replacement Regulation - Specialty Equipment Market Association (SEMA)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGx4YkJGTVB6WmEwSlVJRVp0d0V0T0NPcjJlWGpHZTRKOXRvTVdZQ0lSSkh6aUl5NEt6RXVNX0dLanV2dktHUnlETkMySnRHdWJLMWdlcUdxbjV2cXVTSE1lU3diR3hvbGJUQmNtQzRxWW5jSC1sVVVCWGRrSDNVQTJBWFlnVmVOQ3hxSFZRMkVFTm1lWTU3NHkwS2RNSnBFam03M280eE1sNjZCQkV4QXQxQ1I0SGtT?oc=5",
+        "summary": "House Members Call on DOT to Review California Tire Replacement Regulation Specialty Equipment Market Association (SEMA) U.S.",
+        "published": "Wed, 16 Dec 2026 08:28:17 GMT",
+        "published_kst": "2026-12-16T17:28:17+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+        "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+        "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+        "published": "Wed, 16 Dec 2026 07:58:06 GMT",
+        "published_kst": "2026-12-16T16:58:06+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+        "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+        "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions. Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+        "published": "Wed, 16 Dec 2026 07:34:44 GMT",
+        "published_kst": "2026-12-16T16:34:44+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
         "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-        "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong. Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
-        "published": "Wed, 16 Dec 2026 05:00:22 GMT",
-        "published_kst": "2026-12-16T14:00:22+09:00",
+        "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong. ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+        "published": "Wed, 16 Dec 2026 07:26:47 GMT",
+        "published_kst": "2026-12-16T16:26:47+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-        "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "published": "Wed, 16 Dec 2026 04:13:32 GMT",
-        "published_kst": "2026-12-16T13:13:32+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump Admin. Officials Speak to White House Reporters - C-SPAN",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnpYdVlYNFlfMzA3eEZqS2pOb2JYb2lYY2RZaVc5bHVyNHJPVWloS2tSNVRTX3NUWDN4bFdvOWdoNDlVdURVRVhjaXdCNGIzdjNzTHlmeVVqUkctWnh0ejJta3RzdmRpZEhsbHZYaGlnR0JMNlFVRDhjSXFEOE9KUjY4ZlRtQ1RMU3dHVVpYTFhPcVo1VGJORHBNVE8yRWFzMWhTQ2ozZWFzdw?oc=5",
-        "summary": "Officials Speak to White House Reporters C-SPAN Trump Admin.",
-        "published": "Wed, 16 Dec 2026 04:10:31 GMT",
-        "published_kst": "2026-12-16T13:10:31+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "U.S. real hourly earnings fall 0.7% as prices outpace pay gains - Outsource Accelerator",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rdV9IMHFzWERsOWtHV2JZeUswdThGN2otLXItalFucXJkZjZVcTI3UUpiaEdwT254NElNTGNpVXBlajZQZ0lQY3ZWVzVPb0RMdy1YQU03QUlnMWxoV1FlcHNyYjFHaXVVaEdXY0dMUnFiaGtjR2o0cA?oc=5",
-        "summary": "real hourly earnings fall 0.7% as prices outpace pay gains Outsource Accelerator U.S.",
-        "published": "Wed, 16 Dec 2026 04:00:00 GMT",
-        "published_kst": "2026-12-16T13:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "0.7%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-        "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-        "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-        "published": "Wed, 16 Dec 2026 03:40:23 GMT",
-        "published_kst": "2026-12-16T12:40:23+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "White House correspondents dig into Trump’s rant about corruption - CNN",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY1NSV1JTd1BiNEFHLUhhejVQQlpBVURWbnh3TlJIQkJYcVBjdXNuVzNDY01Ib3VQaTFoN2w4ZVlMdXhfVGF5M1A5aDZJTGhOdjhUd09OaDdEVXd3Q01GdXh3NFhRYjc4ZUpDSGZhLTlfTnZzMV9DSEJFRzN6cFpMbFBBZlNERVp5eVNCQXJUSV9VeWJYUmFmbktjNmZRUmlsVjFnRUlnbDFXU1d0eU5iSUQxUmVYbkozZXpjRld3SENpeG05SFJrZmlNOExjd0JfZ2NXWDJXQkNnOEJ2UE9ETVhBWVVzeU9IWmpjV09QVlFjUQ?oc=5",
-        "summary": "White House correspondents dig into Trump’s rant about corruption CNN White House correspondents dig into Trump’s rant about corruption - CNN",
-        "published": "Wed, 16 Dec 2026 03:33:51 GMT",
-        "published_kst": "2026-12-16T12:33:51+09:00",
-        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,78 +73,77 @@
     ],
     "kr": [
       {
-        "title": "최태원 “한국 경제에 남은 시간 5년…60년 성장 공식 바꿔야” - 미주중앙일보",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LN19ZUUhXaFFfYklYTVhxWW9ySm5RRnprVDB2Mnc1RXVCNUhUTjN2aDVvMFNfRWpSNXVNOEJoUVgtczYtUnZzaGEtajRrRndyUzJ4RDBtS0l0ZGZja1pBWXZB?oc=5",
-        "summary": "최태원 “한국 경제에 남은 시간 5년…60년 성장 공식 바꿔야” 미주중앙일보 최태원 “한국 경제에 남은 시간 5년…60년 성장 공식 바꿔야” - 미주중앙일보",
-        "published": "Wed, 16 Dec 2026 06:14:00 GMT",
-        "published_kst": "2026-12-16T15:14:00+09:00",
+        "title": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KU3J2UHpQY2YtV3BLQ2ZWcEczYW5wMDB2U205dzhoNU1uZVdpOVlPZUd3Zk5lZ3puVWxlRTV2Zm1HLVU0UWY5SkZ6aG80ZWh4cmJNTEdPMlhIUQ?oc=5",
+        "summary": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" 한국경제 최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" - 한국경제",
+        "published": "Wed, 16 Dec 2026 09:19:27 GMT",
+        "published_kst": "2026-12-16T18:19:27+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "CJ올리브영, 한국수출입은행과 상생협약… '수출 K뷰티' 지원 - 한국일보",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFekhBX3VFbWRvR29ETU94WHIwU2VUNl9KWWJsblR6MVJtUWRISGpQQmE0OUpnNXg2VDAwdHJuOE1RTmVwUXhQNWRLRHB6M21YZkNQbWRjTm1Xdk04dFBTM3Utc0t0Sm9iT3FRd2xn0gFzQVVfeXFMTlJTS2pZM1hQaXpfR01rbFZvZ0RkMmtpZjJxZWZEZzV2bVZlSU9ST3llQW5jR1haSmpCZ2ZrbVcxeU1YYzdFckptQmpWNHlUVVVLYVZTc0NRYVV6YVVpSDNCYzhpTjFsWnhQRm5DMkNKREZfQQ?oc=5",
-        "summary": "CJ올리브영, 한국수출입은행과 상생협약… '수출 K뷰티' 지원 한국일보 CJ올리브영, 한국수출입은행과 상생협약… '수출 K뷰티' 지원 - 한국일보",
-        "published": "Wed, 16 Dec 2026 05:56:00 GMT",
-        "published_kst": "2026-12-16T14:56:00+09:00",
+        "title": "황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yTDloNnFPbVhZbTBhOGpxM3dWaC1PUEc2UDB3ekZTZmowcThSenhaTF96QnpTV2FSenZWNERzdi1lNXktSUphSHB3UzFFMUJpRlFIdUtseDFpUQ?oc=5",
+        "summary": "황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\" 한국경제 황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\" - 한국경제",
+        "published": "Wed, 16 Dec 2026 09:04:54 GMT",
+        "published_kst": "2026-12-16T18:04:54+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국지엠 내수 비중 5년 새 23%→3% 추락 \"수출 하청기지 우려\" - 인천투데이",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XRUZmclFId21RRWxUZTFnc2R6TV9TZlhCNGpEM2U3VzFqdEpTTlRQLU9wTzd4eEpQR0ZUWk9GbDFPRTN2aWJIemVBcmJsQ2NVdzdXX3FOeDJ6a2M2ZmxVRy1YdVN6SWE1VTJtT01CRi0?oc=5",
-        "summary": "한국지엠 내수 비중 5년 새 23%→3% 추락 \"수출 하청기지 우려\" 인천투데이 한국지엠 내수 비중 5년 새 23%→3% 추락 \"수출 하청기지 우려\" - 인천투데이",
-        "published": "Wed, 16 Dec 2026 05:50:52 GMT",
-        "published_kst": "2026-12-16T14:50:52+09:00",
+        "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRDV3WWRNYVA2dFBGU0c5UVgxR3pUY19VUVFlVVBtTkNVTnFNcmtTWDl3YlRwOE55WWRIRjBjV19KMXNwSzhGckQ0SzdFcGcxNWZUdFRrdHgwdw?oc=5",
+        "summary": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY] 한국경제 해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY] - 한국경제",
+        "published": "Wed, 16 Dec 2026 09:01:20 GMT",
+        "published_kst": "2026-12-16T18:01:20+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "23%",
-          "3%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "Trump expands US trade and supply chain ties across Asia at G20 - Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1hDaElXUXFMU3RPN1REQk1OdjhOVkFUaTNNSzdhZDFoSm01ZTdxNFYwSndIMzNkQlR6RE9WZlpqRTBtYlRzbUprWU1TaHhqOG5WOHpHZkVLVVlpZ25IamFwS3o4bTRWR19vRzBTWExBNEFYbm41Q3pZMmpEYjBVSlNWU3NOMllN0gGcAUFVX3lxTE05OEFZMVNQMG1TWkhiUVk0cDM3MThjNFlzU0FHN0tEV2J2WFpMY2xzakZiUVB4MHh5X0FvX2h5dmdrSklMQ3VTMUh2SnYtS1B0bV9xZG9EVFZpVlY3dEs0WlNZXzdpMjd5bEx3RVBFUThqNmxqeGxhX2JjelRwYXNOSWJTaVV5MkpWRU1tOUZfQ1V2SHJXeFl4cjZUXw?oc=5",
-        "summary": "Trump expands US trade and supply chain ties across Asia at G20 Chosunbiz Trump expands US trade and supply chain ties across Asia at G20 - Chosunbiz",
-        "published": "Wed, 16 Dec 2026 04:47:00 GMT",
-        "published_kst": "2026-12-16T13:47:00+09:00",
+        "title": "Gartner Ranks Supply Chain Consultancies as AI Lags Promise - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalZIeXdxLUtRSUxGSWpuYm9GWThPX2xkWTBjaktLTlFwZVJTZVBXVXBwdUEtVVFLQXRGTW1YTlc3SWRsZTdzZzdCNG5VTUJxZFc0UFAxdDVPY3d1eldrSmtpUTMwY284Q0xBTnc3a2hkME5Rdnc2amRVVy1hNEpXSnpzQXp4eS1jdm1SdTFrLTVnUDFBZ29FMkgwN29FdHFFRXlGRjVrTnJISEI3ZG4ybmlWT183TlpXUEE?oc=5",
+        "summary": "Gartner Ranks Supply Chain Consultancies as AI Lags Promise Supply Chain Digital Gartner Ranks Supply Chain Consultancies as AI Lags Promise - Supply Chain Digital",
+        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "published_kst": "2026-12-16T17:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "India-US interim trade deal to strengthen India's global supply chain integration, unlock medium-term... - Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN3RFVDFZU0x5THhJcFdCWVg4LXZQZzVqdlZ5QjZBamRCV0VEekp5YVFTVnFQLWoycGJGQy1CT1lESXJ6MHJHM2VmSUVsLU1SaS02RUc3dWtYVDB0d3g4aFhnOGpBVk5ZczFfcXJLLV9zLUE4NUJzOFZwQVk1V0MzNUNGNi1JZi1IYjNjQ3VLemJtQ0VhWEE5WDRnSmRjZFRLVjVGZFp6WTlZV3BnZUFhcG9KNFJ1THJEbDdJaG4tek8zNUNCV1dUa0hTMjlCc1UtVFlOM2FPUERZeWk4b2xPLTZ1U21MX3lSRlJORXJUSTBrSGRYUlJrYmpKdG5NdHfSAYQCQVVfeXFMTXMxMEYxYXh0VXc1T3lWOElwLTJhQ21fTXlNMmJuMTBCeFZlWGc5b3BIMUhmZ0JFTl8yeDYycWItUjhoV2VIakNOOHFUVVNzdEVFYUZ0TFV3YVBHNi01bnItOTU1RDV0UjVlX2YzWjRVRWVQX0p3NXJ0ZEhIZ2VWV0RXMXNMUmhXNlhRNkpnd2JMbDhsc0tVR09tZFpKdDZ2a1hLMGIxbkx1Rmg5Vnl1SDgtcVNNWDlVVnY1dGlwaS1QZUhsdF9tMGxwdG82X0pIcnlHTDRTVUp6UVNodVdGX2tpUHRaMmN5MDF0dEwtd0NFSENzOXhnZ2JBTUZ5cWlndGF6WVo?oc=5",
-        "summary": "Moneycontrol.com India-US interim trade deal to strengthen India's global supply chain integration, unlock medium-term...",
-        "published": "Wed, 16 Dec 2026 04:21:07 GMT",
-        "published_kst": "2026-12-16T13:21:07+09:00",
+        "title": "Supply chain efficiency will define next export advantage - Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUzZzNDJScjVEWHl5WnlWdXM1endKNmpzM3hoZlNCd3VPc1NKdEZ3d051TnhENFhoQzJxT0xfVlk0eTQ5bE53MW5ESEVDc2w2QnExVG1XNDNYTWNkaUZxODFLZVBLd2xPb3BBUjdhVFlJbi1TT3JCUGlDX3p3eG1tY2Uwb1I2N1dvWDBzSUdqenBRU3NMc3AtUnNBaVpwOXUybl9PLUMzYXE1ZXZsYnlUMnhCMTN1bUJBTG04X3hvczh1ZzNtWF9r?oc=5",
+        "summary": "Supply chain efficiency will define next export advantage Hindustan Times Supply chain efficiency will define next export advantage - Hindustan Times",
+        "published": "Wed, 16 Dec 2026 06:27:57 GMT",
+        "published_kst": "2026-12-16T15:27:57+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives - The Federal",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXFJNUlUeHpGa1F2VnVTd09UTmFDNWtwUXhFZVZ4cXlSZWRfNjJJUk92U3ZjQW1aZDg1SjRvNXFhZ18ybnNWQ21JTVlGNEpJekhjc2lIaGZEM2drZXVacjJrck5iQ0tzT3VuRC01MUFBVlVJNjJNcTJXc0JZcTEzVWl4UzRYTElWTWx2eW1nTW56aDZGa2dQWmN2aE9Ea3BMUDhLdkY0Ri1JclFjM3NCVWZzQlA5YW9kdU9uODZFNTBlTTI4NXc?oc=5",
-        "summary": "Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives The Federal Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives - The Federal",
-        "published": "Wed, 16 Dec 2026 03:21:05 GMT",
-        "published_kst": "2026-12-16T12:21:05+09:00",
+        "title": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNemtsRXp2QTh5ZE1vX1o5X0ZGaEZ1RmZ1RXNaRzFLTTNnTkEyLWtKNF9JNTE0d2FOT0RrU1hfTjZqU0k2bENETy01c2Z4SHlpU3ZVZFNHa0REWXp1S3VZTGpTcUJQeXpQUWJyN0VZSXZSSEJWbGgtWHk2bDN3V3Q1V2xLNUxmUE9sUmtaWnJENUNLN1UxRzROYnlhcVNWcjRvLW0wNHlmNzJwRC0tbmpOV2ZKc2UxQ0NvTXB6WWJHa0hhczRwUFMyV3lja2ZpVlJGY3U0ZWRIUjFBbExoWmtORmVtY1RfMWpDR05nNUtOMmdOdFBkeFE?oc=5",
+        "summary": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers S&P Global COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global",
+        "published": "Wed, 16 Dec 2026 05:23:53 GMT",
+        "published_kst": "2026-12-16T14:23:53+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong. Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war / 최태원 “한국 경제에 남은 시간 5년…60년 성장 공식 바꿔야” 미주중앙일보 최태원 “한국 경제에 남은 시간 5년…60년 성장 공식 바꿔야” - 미주중앙일보 / Trump expands US trade and supply chain ties across Asia at G20 Chosunbiz Trump expands US trade and supply chain ties across Asia at G20 - Chosunbiz",
+  "wrap_summary": "US inflation: falling energy prices mask renewed pressures marketscreener.com US inflation: falling energy prices mask renewed pressures - marketscreener.com / 최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" 한국경제 최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" - 한국경제 / Gartner Ranks Supply Chain Consultancies as AI Lags Promise Supply Chain Digital Gartner Ranks Supply Chain Consultancies as AI Lags Promise - Supply Chain Digital",
   "invest_summary": ""
 }
