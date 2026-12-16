@@ -1,71 +1,75 @@
 {
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T09:38:29Z",
-  "cutoff_kst": "2026-12-16T18:38:00+09:00",
+  "generated_at_utc": "2026-12-16T12:56:48Z",
+  "cutoff_kst": "2026-12-16T21:56:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "US inflation: falling energy prices mask renewed pressures - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnFvcF8xRXR0R3ZyV3NrNUlmeU9qM2hfdXNfalB5NG5KOGxDVVZ4R01kTHdpa211aFF2UjMxTFZCaURGWjNFUUpsbTFlNktRMDZ4MnZ6U1VzT0N1N1lqYUhXV0hYdTNPQVM0SUxWVThYZVBjTUNMSmdSVWhES2pyUEZDWXhNcHZSOTRmdmNNNms5LXZRRE9rMTUyeGxTRDh2YXBnS096QzFtbjVsNzd2aGFFQmZvMlpRbFpkNXVHVlVwM2tEdzlCTktNQ2k?oc=5",
-        "summary": "US inflation: falling energy prices mask renewed pressures marketscreener.com US inflation: falling energy prices mask renewed pressures - marketscreener.com",
-        "published": "Wed, 16 Dec 2026 09:30:50 GMT",
-        "published_kst": "2026-12-16T18:30:50+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Global markets trade mixed amid hotter-than-expected US producer inflation - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMk4yNDhMa3NQRjY4TV9oRlZHVktqU2NFdUNGMUVucjltV3U1bDB1SmRMNFZfc3hydm1MTnVGc3JkVnViWmpyYzVRSHlRaVZEMlNLLU1sRkJ5REVYY3dFYnIzSzJkTnE1QW9tOUh4cWF1TWVlQ0lxZjUyXzZFNk5NeUtnMTRLaFVxdHRsUjRoVGhlOWVCZWhOcjBBV2VWSTVNa0pmWmpjLXN5RDZ2Q1JncU1SOVpvUQ?oc=5",
-        "summary": "Global markets trade mixed amid hotter-than-expected US producer inflation Anadolu Ajansı Global markets trade mixed amid hotter-than-expected US producer inflation - Anadolu Ajansı",
-        "published": "Wed, 16 Dec 2026 09:30:41 GMT",
-        "published_kst": "2026-12-16T18:30:41+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "U.S. House Members Call on DOT to Review California Tire Replacement Regulation - Specialty Equipment Market Association (SEMA)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGx4YkJGTVB6WmEwSlVJRVp0d0V0T0NPcjJlWGpHZTRKOXRvTVdZQ0lSSkh6aUl5NEt6RXVNX0dLanV2dktHUnlETkMySnRHdWJLMWdlcUdxbjV2cXVTSE1lU3diR3hvbGJUQmNtQzRxWW5jSC1sVVVCWGRrSDNVQTJBWFlnVmVOQ3hxSFZRMkVFTm1lWTU3NHkwS2RNSnBFam03M280eE1sNjZCQkV4QXQxQ1I0SGtT?oc=5",
-        "summary": "House Members Call on DOT to Review California Tire Replacement Regulation Specialty Equipment Market Association (SEMA) U.S.",
-        "published": "Wed, 16 Dec 2026 08:28:17 GMT",
-        "published_kst": "2026-12-16T17:28:17+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-        "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-        "published": "Wed, 16 Dec 2026 07:58:06 GMT",
-        "published_kst": "2026-12-16T16:58:06+09:00",
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "published": "Wed, 16 Dec 2026 12:55:28 GMT",
+        "published_kst": "2026-12-16T21:55:28+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-        "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-        "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions. Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-        "published": "Wed, 16 Dec 2026 07:34:44 GMT",
-        "published_kst": "2026-12-16T16:34:44+09:00",
+        "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+        "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
+        "summary": "Rory McIlroy will team up with golf course architect Gil Hanse to design a new championship course for the 2031 Ryder Cup at Camiral on Spain's Costa Brava. Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+        "published": "Wed, 16 Dec 2026 12:53:55 GMT",
+        "published_kst": "2026-12-16T21:53:55+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2031"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+        "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+        "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures. Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+        "published": "Wed, 16 Dec 2026 12:48:14 GMT",
+        "published_kst": "2026-12-16T21:48:14+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-        "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-        "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong. ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-        "published": "Wed, 16 Dec 2026 07:26:47 GMT",
-        "published_kst": "2026-12-16T16:26:47+09:00",
-        "domain": "cnbc.com",
+        "title": "Byron Donalds picks White House lawyer Gineen Bresso for Secretary of State - Florida Politics",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUFDd29pNm1aUVIxMFA5QU1sZTZDNmdMM2k3RUJaX0pfY0o1QlBaaC1WbDd1SDNjb29MN05LWm5hRDVNUFFfblF6Y21pQ2FYSVpwbDIwa0pRMHZwUUctUm05RkZCQk5XbW54TEhzYTkxOVJHS1VYR3l2dEFCQXlCZnNWOFBLYWJPcVRkdUhYNWdIbWN1ZEVGLW0yWFNMLUE3QUVuV2lnUE04TlVqNkZDekVoUmZVQnZ4YnRZMw?oc=5",
+        "summary": "Byron Donalds picks White House lawyer Gineen Bresso for Secretary of State Florida Politics Byron Donalds picks White House lawyer Gineen Bresso for Secretary of State - Florida Politics",
+        "published": "Wed, 16 Dec 2026 12:30:09 GMT",
+        "published_kst": "2026-12-16T21:30:09+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUNDd3FCbTZLUWt6bFk4T2V0RXh4VDh2aDJZak9EMUZGMVRzckVHOEFmemJuLTdlSmpTS1g0akxBN0hmaWlldlVVTktVQ1N4dHkySjZfNVVqREhScWsxcGJ4VGV1WGg1Sk5uRVJGV0l6TUMwMGpGNWNkY203bnlQbjBHaElVZWRyc3pLVQ?oc=5",
+        "summary": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates Forbes Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates - Forbes",
+        "published": "Wed, 16 Dec 2026 12:07:56 GMT",
+        "published_kst": "2026-12-16T21:07:56+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "3.6%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Softer US PPI inflation unlikely to knock the Fed off course as strong core prices give hawks - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYnNaQU5VdzdKN25uZ0hfc29URExKRG5hZEdLdTFjWnd0MFQzNGxnRmIyWEROU1Q0d1RtMDNRdk9sSUlTeVFzM0ttX0tBZGlQRmZ1VGZ6dWtjZk85a1pwc1RJWlVvTEFMSFBOUWxVb1RDa2VPbHF0OUx2Wi1wUG9GaVFpemF0OEdwai1hT3ZLY2NlQjFCNy0xb3ZzYXRlRXg0cUlaWDdlZ2xudE9BYnJyajRNRENnelhpa3ZsYjFhSl8tbl9XTWlpN3pUNGlLZnJNV3dtbTI5UQ?oc=5",
+        "summary": "Softer US PPI inflation unlikely to knock the Fed off course as strong core prices give hawks FXStreet Softer US PPI inflation unlikely to knock the Fed off course as strong core prices give hawks - FXStreet",
+        "published": "Wed, 16 Dec 2026 12:06:59 GMT",
+        "published_kst": "2026-12-16T21:06:59+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -73,33 +77,33 @@
     ],
     "kr": [
       {
-        "title": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KU3J2UHpQY2YtV3BLQ2ZWcEczYW5wMDB2U205dzhoNU1uZVdpOVlPZUd3Zk5lZ3puVWxlRTV2Zm1HLVU0UWY5SkZ6aG80ZWh4cmJNTEdPMlhIUQ?oc=5",
-        "summary": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" 한국경제 최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" - 한국경제",
-        "published": "Wed, 16 Dec 2026 09:19:27 GMT",
-        "published_kst": "2026-12-16T18:19:27+09:00",
+        "title": "“내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 - 강원일보",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWXVhakVSY3lhb3FJQU1vcnF5QzAyR0IxWlBQdTNnRnRyc0RuYlBxNGZQUnhRWHlJS1E0TG5ETjNrUVlHMnJjRWRDTWFQLUwzdy1NNGE3ZE8ta00?oc=5",
+        "summary": "“내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 강원일보 “내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 - 강원일보",
+        "published": "Wed, 16 Dec 2026 10:15:56 GMT",
+        "published_kst": "2026-12-16T19:15:56+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yTDloNnFPbVhZbTBhOGpxM3dWaC1PUEc2UDB3ekZTZmowcThSenhaTF96QnpTV2FSenZWNERzdi1lNXktSUphSHB3UzFFMUJpRlFIdUtseDFpUQ?oc=5",
-        "summary": "황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\" 한국경제 황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\" - 한국경제",
-        "published": "Wed, 16 Dec 2026 09:04:54 GMT",
-        "published_kst": "2026-12-16T18:04:54+09:00",
+        "title": "판도라 (판을 읽는 도파민 라이브) - 한국경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFRBQ0pRRGE5ZWVCdDh2WEEtWEFsYVlLbXZ0Z1JwcWtEaFBnTWtzYTJvWEtER0ZMWGxTejFrRW5nX2RuX19KaXBMSXdHZHdmamZBdUF2eGd3X0R2S2xzdUVjR214ZTV3VEF0VU5GMTN4VjR0WVRoOFB4WG5XSl9tMzk4X2xHMU95eDFYLVNicjFiSUNQUV8zSXh2M3piV1VvSFZn?oc=5",
+        "summary": "판도라 (판을 읽는 도파민 라이브) 한국경제TV 판도라 (판을 읽는 도파민 라이브) - 한국경제TV",
+        "published": "Wed, 16 Dec 2026 10:06:41 GMT",
+        "published_kst": "2026-12-16T19:06:41+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRDV3WWRNYVA2dFBGU0c5UVgxR3pUY19VUVFlVVBtTkNVTnFNcmtTWDl3YlRwOE55WWRIRjBjV19KMXNwSzhGckQ0SzdFcGcxNWZUdFRrdHgwdw?oc=5",
-        "summary": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY] 한국경제 해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY] - 한국경제",
-        "published": "Wed, 16 Dec 2026 09:01:20 GMT",
-        "published_kst": "2026-12-16T18:01:20+09:00",
+        "title": "반도체 호황인데 한국 경제는 강해졌나[우보세] - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWEd4dUtPUDhweHhiU2JhZmQzQzBCQjlBbHdfNy1YeVlYUk1MOVJjajZBRlVQeElfcWw3YVNMaEF0Nl9BSkxqZEpWb3ZUb3doeVkzc0MzVC1KeE9XMklSTXNjVUl2dVRjTGJLWdIBckFVX3lxTE9VTlFZaGFkb29XMmE0ZDdNZXJ6dEFnbWhFdzJnN1dYbGdScHdLaWNxekV0c3lPOUhscHJTTmdHZ0dNWGxIUnFtQ3Z0N2FMZ3ZzMW50NGJIdDJrR3B2ck9kTHQ3XzlDS1dFdTY0dUVFRm80UQ?oc=5",
+        "summary": "반도체 호황인데 한국 경제는 강해졌나[우보세] 머니투데이 반도체 호황인데 한국 경제는 강해졌나[우보세] - 머니투데이",
+        "published": "Wed, 16 Dec 2026 09:07:28 GMT",
+        "published_kst": "2026-12-16T18:07:28+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -108,42 +112,40 @@
     ],
     "world": [
       {
-        "title": "Gartner Ranks Supply Chain Consultancies as AI Lags Promise - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalZIeXdxLUtRSUxGSWpuYm9GWThPX2xkWTBjaktLTlFwZVJTZVBXVXBwdUEtVVFLQXRGTW1YTlc3SWRsZTdzZzdCNG5VTUJxZFc0UFAxdDVPY3d1eldrSmtpUTMwY284Q0xBTnc3a2hkME5Rdnc2amRVVy1hNEpXSnpzQXp4eS1jdm1SdTFrLTVnUDFBZ29FMkgwN29FdHFFRXlGRjVrTnJISEI3ZG4ybmlWT183TlpXUEE?oc=5",
-        "summary": "Gartner Ranks Supply Chain Consultancies as AI Lags Promise Supply Chain Digital Gartner Ranks Supply Chain Consultancies as AI Lags Promise - Supply Chain Digital",
-        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
-        "published_kst": "2026-12-16T17:00:00+09:00",
+        "title": "How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFBmSGFCX1FKa3RBeXd6UWhWemZZNUVZNHg1X2J3MXR6U2RMWWliSlRuZFdJY1hxcUR4YWhIX0c2M1V0X2pCN1l3a09EQzV5MWRyVWQySUY4TEhGZldPQXU0ejFBVmRqUE9HVWZiTjJ5RTFjak5LUTF1SFdOWTZiQmQ2dHhJaTJfWE5qelpPM2tpb1dZeV9TbDR3?oc=5",
+        "summary": "How GXO is Matching Warehouse Robots to Client Growth Supply Chain Digital How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
+        "published": "Wed, 16 Dec 2026 12:30:52 GMT",
+        "published_kst": "2026-12-16T21:30:52+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Supply chain efficiency will define next export advantage - Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUzZzNDJScjVEWHl5WnlWdXM1endKNmpzM3hoZlNCd3VPc1NKdEZ3d051TnhENFhoQzJxT0xfVlk0eTQ5bE53MW5ESEVDc2w2QnExVG1XNDNYTWNkaUZxODFLZVBLd2xPb3BBUjdhVFlJbi1TT3JCUGlDX3p3eG1tY2Uwb1I2N1dvWDBzSUdqenBRU3NMc3AtUnNBaVpwOXUybl9PLUMzYXE1ZXZsYnlUMnhCMTN1bUJBTG04X3hvczh1ZzNtWF9r?oc=5",
-        "summary": "Supply chain efficiency will define next export advantage Hindustan Times Supply chain efficiency will define next export advantage - Hindustan Times",
-        "published": "Wed, 16 Dec 2026 06:27:57 GMT",
-        "published_kst": "2026-12-16T15:27:57+09:00",
+        "title": "Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off - Bioengineer.org",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTBiQlZ2Wi14ZzYxb1pxZDlBVE5GUFBtcUpVcFRuUDEwV0FremZRTXpSY25uUDhBNU0teG84My1OM0VUQ19Td0N3QVkwNExnZEt2eGwwQmFZeVBKbEJfMGw3RnB6M19ON2JvSjRYOG9FZHgzdWdQblZOMTRLekFURFRzTXdVR3diNXdOQ1FZYldYcm41LVRj?oc=5",
+        "summary": "Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off Bioengineer.org Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off - Bioengineer.org",
+        "published": "Wed, 16 Dec 2026 11:48:45 GMT",
+        "published_kst": "2026-12-16T20:48:45+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNemtsRXp2QTh5ZE1vX1o5X0ZGaEZ1RmZ1RXNaRzFLTTNnTkEyLWtKNF9JNTE0d2FOT0RrU1hfTjZqU0k2bENETy01c2Z4SHlpU3ZVZFNHa0REWXp1S3VZTGpTcUJQeXpQUWJyN0VZSXZSSEJWbGgtWHk2bDN3V3Q1V2xLNUxmUE9sUmtaWnJENUNLN1UxRzROYnlhcVNWcjRvLW0wNHlmNzJwRC0tbmpOV2ZKc2UxQ0NvTXB6WWJHa0hhczRwUFMyV3lja2ZpVlJGY3U0ZWRIUjFBbExoWmtORmVtY1RfMWpDR05nNUtOMmdOdFBkeFE?oc=5",
-        "summary": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers S&P Global COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global",
-        "published": "Wed, 16 Dec 2026 05:23:53 GMT",
-        "published_kst": "2026-12-16T14:23:53+09:00",
+        "title": "Körber to acquire Infios Global Solutions unit in supply chain deal - StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXFMY3J3dkRyeEFyLWdkUjZKa2hwTjBLaks3aFp4YUlOVGJIbUROYlJWT1JEZl9kaW01dFRYVl93aGxfTFoxRDd2X2xwUFNoVEttR19IY3l4dlN3aHAzTmRpNTA0LUxiUEp6a3lMY3B3RG1oaGt5bklwdHRTN0xuRlMyRjU5QlVselhNZXNEMzQzenR1bWU4TmVLcTR0ZzhQWjA4X2J0cldfVTZCWnJ4TW1VR3I1TnI4ZWlDWkJjUGJaZ29JTExNbnh3NA?oc=5",
+        "summary": "Körber to acquire Infios Global Solutions unit in supply chain deal StreetInsider Körber to acquire Infios Global Solutions unit in supply chain deal - StreetInsider",
+        "published": "Wed, 16 Dec 2026 11:45:41 GMT",
+        "published_kst": "2026-12-16T20:45:41+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "US inflation: falling energy prices mask renewed pressures marketscreener.com US inflation: falling energy prices mask renewed pressures - marketscreener.com / 최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" 한국경제 최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\" - 한국경제 / Gartner Ranks Supply Chain Consultancies as AI Lags Promise Supply Chain Digital Gartner Ranks Supply Chain Consultancies as AI Lags Promise - Supply Chain Digital",
+  "wrap_summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say / “내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 강원일보 “내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 - 강원일보 / How GXO is Matching Warehouse Robots to Client Growth Supply Chain Digital How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
   "invest_summary": ""
 }
