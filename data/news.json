@@ -1,74 +1,77 @@
 {
-  "date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T12:56:48Z",
-  "cutoff_kst": "2026-12-16T21:56:00+09:00",
+  "date": "2026-12-17",
+  "generated_at_utc": "2026-12-16T16:21:02Z",
+  "cutoff_kst": "2026-12-17T01:21:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-        "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "published": "Wed, 16 Dec 2026 12:55:28 GMT",
-        "published_kst": "2026-12-16T21:55:28+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-        "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
-        "summary": "Rory McIlroy will team up with golf course architect Gil Hanse to design a new championship course for the 2031 Ryder Cup at Camiral on Spain's Costa Brava. Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-        "published": "Wed, 16 Dec 2026 12:53:55 GMT",
-        "published_kst": "2026-12-16T21:53:55+09:00",
+        "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+        "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+        "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient. Can the government, and billions of dollars, make flying safer and more efficient?",
+        "published": "Wed, 16 Dec 2026 16:20:01 GMT",
+        "published_kst": "2026-12-17T01:20:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "2031"
+          "$50.1"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-        "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-        "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures. Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-        "published": "Wed, 16 Dec 2026 12:48:14 GMT",
-        "published_kst": "2026-12-16T21:48:14+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Byron Donalds picks White House lawyer Gineen Bresso for Secretary of State - Florida Politics",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUFDd29pNm1aUVIxMFA5QU1sZTZDNmdMM2k3RUJaX0pfY0o1QlBaaC1WbDd1SDNjb29MN05LWm5hRDVNUFFfblF6Y21pQ2FYSVpwbDIwa0pRMHZwUUctUm05RkZCQk5XbW54TEhzYTkxOVJHS1VYR3l2dEFCQXlCZnNWOFBLYWJPcVRkdUhYNWdIbWN1ZEVGLW0yWFNMLUE3QUVuV2lnUE04TlVqNkZDekVoUmZVQnZ4YnRZMw?oc=5",
-        "summary": "Byron Donalds picks White House lawyer Gineen Bresso for Secretary of State Florida Politics Byron Donalds picks White House lawyer Gineen Bresso for Secretary of State - Florida Politics",
-        "published": "Wed, 16 Dec 2026 12:30:09 GMT",
-        "published_kst": "2026-12-16T21:30:09+09:00",
+        "title": "AI regulation could slow US in tech race against China, Mark Tepper warns - Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdmhGOGlGcndVS2FDdi1JaXF5VkJ0ZUFZQmk0NWJmRF95TUg5a19VMWlCYjZIVGZRUVNkN2FQaVQtTWYwdTg0bExGMUlDVUpIbll3N05rdTFUT0U?oc=5",
+        "summary": "AI regulation could slow US in tech race against China, Mark Tepper warns Fox Business AI regulation could slow US in tech race against China, Mark Tepper warns - Fox Business",
+        "published": "Wed, 16 Dec 2026 16:11:12 GMT",
+        "published_kst": "2026-12-17T01:11:12+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUNDd3FCbTZLUWt6bFk4T2V0RXh4VDh2aDJZak9EMUZGMVRzckVHOEFmemJuLTdlSmpTS1g0akxBN0hmaWlldlVVTktVQ1N4dHkySjZfNVVqREhScWsxcGJ4VGV1WGg1Sk5uRVJGV0l6TUMwMGpGNWNkY203bnlQbjBHaElVZWRyc3pLVQ?oc=5",
-        "summary": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates Forbes Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates - Forbes",
-        "published": "Wed, 16 Dec 2026 12:07:56 GMT",
-        "published_kst": "2026-12-16T21:07:56+09:00",
-        "domain": "google.com",
+        "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+        "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+        "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
+        "published": "Wed, 16 Dec 2026 16:06:36 GMT",
+        "published_kst": "2026-12-17T01:06:36+09:00",
+        "domain": "cnbc.com",
         "key_figures": [
-          "3.6%"
+          "$83"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Softer US PPI inflation unlikely to knock the Fed off course as strong core prices give hawks - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYnNaQU5VdzdKN25uZ0hfc29URExKRG5hZEdLdTFjWnd0MFQzNGxnRmIyWEROU1Q0d1RtMDNRdk9sSUlTeVFzM0ttX0tBZGlQRmZ1VGZ6dWtjZk85a1pwc1RJWlVvTEFMSFBOUWxVb1RDa2VPbHF0OUx2Wi1wUG9GaVFpemF0OEdwai1hT3ZLY2NlQjFCNy0xb3ZzYXRlRXg0cUlaWDdlZ2xudE9BYnJyajRNRENnelhpa3ZsYjFhSl8tbl9XTWlpN3pUNGlLZnJNV3dtbTI5UQ?oc=5",
-        "summary": "Softer US PPI inflation unlikely to knock the Fed off course as strong core prices give hawks FXStreet Softer US PPI inflation unlikely to knock the Fed off course as strong core prices give hawks - FXStreet",
-        "published": "Wed, 16 Dec 2026 12:06:59 GMT",
-        "published_kst": "2026-12-16T21:06:59+09:00",
+        "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+        "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+        "summary": "new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026. Cox Automotive forecasts 16.2 million U.S.",
+        "published": "Wed, 16 Dec 2026 16:05:33 GMT",
+        "published_kst": "2026-12-17T01:05:33+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027",
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The Trump administration has started tracking how AI is changing US jobs to try to address fears - Bozeman Daily Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR0pOcWpCdm5DRkYtTWhOMWcxV2JPVnU1dDd2cFlFY3hrMXQxRGY2Q00wV1VrZmxrS1RtVmZnUzhYS2RwZVdTd0hqZThsQkUtUGJ1SmJsVUQ5cHVQOTlNLUZpZlBBUEc4emY3WUVHdnY4TzUxT3UtYXRYaXpoMUdIOGhxVDcwY2lPTEFzZTN1UkNjdkg2aFBCd29nMGstNENJVXNoUmd3bVZPT1RkelZGTjBsZHB4RU15TlJoYmt4cUFnSjd4Q1dZWWs1NVFfV2tBU2w4RFdwQXNnV05HVzhCZURHejZ0SEY4NFlZVXk1S09lOHBkQ3hONjMyYlgxazdQUE55RVVocElXbl9qakMxd2N3?oc=5",
+        "summary": "The Trump administration has started tracking how AI is changing US jobs to try to address fears Bozeman Daily Chronicle The Trump administration has started tracking how AI is changing US jobs to try to address fears - Bozeman Daily Chronicle",
+        "published": "Wed, 16 Dec 2026 16:03:20 GMT",
+        "published_kst": "2026-12-17T01:03:20+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The Trump administration has started tracking how AI is changing US jobs to try to address fears - Durango Herald",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLXZfRUI0cjc1bU9mNklmNDZ0WklodzREN2NMVWRvUnZvTExDYzJLdHdYOGc1WTRrdHU3LTgwZWJ4X1hjMVB0QkNUMnNaMDFWRS1aQWRqaDMtbS1vZlFwb2pNc1NhaUwweDVJU2VlYVBYWGtXODlCM3hhZzFSb0NjeExGLW9wU3BPalMwbTRRYmdtOTNlRzhhaW5FazFaaEhfdUJ5bXVZRVg2c3dhQmpnOFFjNDRhakRhR1JzeXg0UDFNUm9hSW40bUFIRTRLQjB1c3NPZEJRSHBGMHNWSE5MeWQyZnJNUmpY?oc=5",
+        "summary": "The Trump administration has started tracking how AI is changing US jobs to try to address fears Durango Herald The Trump administration has started tracking how AI is changing US jobs to try to address fears - Durango Herald",
+        "published": "Wed, 16 Dec 2026 16:03:20 GMT",
+        "published_kst": "2026-12-17T01:03:20+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -77,75 +80,41 @@
     ],
     "kr": [
       {
-        "title": "“내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 - 강원일보",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWXVhakVSY3lhb3FJQU1vcnF5QzAyR0IxWlBQdTNnRnRyc0RuYlBxNGZQUnhRWHlJS1E0TG5ETjNrUVlHMnJjRWRDTWFQLUwzdy1NNGE3ZE8ta00?oc=5",
-        "summary": "“내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 강원일보 “내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 - 강원일보",
-        "published": "Wed, 16 Dec 2026 10:15:56 GMT",
-        "published_kst": "2026-12-16T19:15:56+09:00",
+        "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLaU84SC1SblhqdGFIamJwb3h4YXpJd3hsb2didHVUWlB2SkVITlJEN2dmbFpBOUJZeDlXdDdodllIYXB0alBTanVKYW43OXFPYzV0X2FfWUFMUQ?oc=5",
+        "summary": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥 한국경제 아슬아슬 코스피…올 상승분 모두 반납한 나스닥 - 한국경제",
+        "published": "Wed, 16 Dec 2026 15:57:00 GMT",
+        "published_kst": "2026-12-17T00:57:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "판도라 (판을 읽는 도파민 라이브) - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFRBQ0pRRGE5ZWVCdDh2WEEtWEFsYVlLbXZ0Z1JwcWtEaFBnTWtzYTJvWEtER0ZMWGxTejFrRW5nX2RuX19KaXBMSXdHZHdmamZBdUF2eGd3X0R2S2xzdUVjR214ZTV3VEF0VU5GMTN4VjR0WVRoOFB4WG5XSl9tMzk4X2xHMU95eDFYLVNicjFiSUNQUV8zSXh2M3piV1VvSFZn?oc=5",
-        "summary": "판도라 (판을 읽는 도파민 라이브) 한국경제TV 판도라 (판을 읽는 도파민 라이브) - 한국경제TV",
-        "published": "Wed, 16 Dec 2026 10:06:41 GMT",
-        "published_kst": "2026-12-16T19:06:41+09:00",
+        "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMGZKMDZKRUVfejUxZHllZUc0QzZ3V3o2MWktLVpyMlpFU1hnbWJSNUFWN1hfenNCbVRrc0dHbVBsd3lpSkVpTFYzWW9Qc3FoTHFNZW1sNE5HUQ?oc=5",
+        "summary": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만] 한국경제 \"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만] - 한국경제",
+        "published": "Wed, 16 Dec 2026 15:45:47 GMT",
+        "published_kst": "2026-12-17T00:45:47+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "반도체 호황인데 한국 경제는 강해졌나[우보세] - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWEd4dUtPUDhweHhiU2JhZmQzQzBCQjlBbHdfNy1YeVlYUk1MOVJjajZBRlVQeElfcWw3YVNMaEF0Nl9BSkxqZEpWb3ZUb3doeVkzc0MzVC1KeE9XMklSTXNjVUl2dVRjTGJLWdIBckFVX3lxTE9VTlFZaGFkb29XMmE0ZDdNZXJ6dEFnbWhFdzJnN1dYbGdScHdLaWNxekV0c3lPOUhscHJTTmdHZ0dNWGxIUnFtQ3Z0N2FMZ3ZzMW50NGJIdDJrR3B2ck9kTHQ3XzlDS1dFdTY0dUVFRm80UQ?oc=5",
-        "summary": "반도체 호황인데 한국 경제는 강해졌나[우보세] 머니투데이 반도체 호황인데 한국 경제는 강해졌나[우보세] - 머니투데이",
-        "published": "Wed, 16 Dec 2026 09:07:28 GMT",
-        "published_kst": "2026-12-16T18:07:28+09:00",
+        "title": "지주사 영업이익서, 계열사 순익 빠진다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5idTQ1TllYVko0UXZWajliVU5yd3RBNVJMN3BnTm1HXzVkQjAwcVZWV1VkOHV5bDFqSDZpZ3RqTzc5OWpZMjN2NXNYVnJHaG9FOVJHYWM5akJrQQ?oc=5",
+        "summary": "지주사 영업이익서, 계열사 순익 빠진다 한국경제 지주사 영업이익서, 계열사 순익 빠진다 - 한국경제",
+        "published": "Wed, 16 Dec 2026 15:44:00 GMT",
+        "published_kst": "2026-12-17T00:44:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": [
-      {
-        "title": "How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFBmSGFCX1FKa3RBeXd6UWhWemZZNUVZNHg1X2J3MXR6U2RMWWliSlRuZFdJY1hxcUR4YWhIX0c2M1V0X2pCN1l3a09EQzV5MWRyVWQySUY4TEhGZldPQXU0ejFBVmRqUE9HVWZiTjJ5RTFjak5LUTF1SFdOWTZiQmQ2dHhJaTJfWE5qelpPM2tpb1dZeV9TbDR3?oc=5",
-        "summary": "How GXO is Matching Warehouse Robots to Client Growth Supply Chain Digital How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
-        "published": "Wed, 16 Dec 2026 12:30:52 GMT",
-        "published_kst": "2026-12-16T21:30:52+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off - Bioengineer.org",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTBiQlZ2Wi14ZzYxb1pxZDlBVE5GUFBtcUpVcFRuUDEwV0FremZRTXpSY25uUDhBNU0teG84My1OM0VUQ19Td0N3QVkwNExnZEt2eGwwQmFZeVBKbEJfMGw3RnB6M19ON2JvSjRYOG9FZHgzdWdQblZOMTRLekFURFRzTXdVR3diNXdOQ1FZYldYcm41LVRj?oc=5",
-        "summary": "Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off Bioengineer.org Avocado Oil Supply Chain Models Reveal a Cost-Environment Trade-Off - Bioengineer.org",
-        "published": "Wed, 16 Dec 2026 11:48:45 GMT",
-        "published_kst": "2026-12-16T20:48:45+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Körber to acquire Infios Global Solutions unit in supply chain deal - StreetInsider",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXFMY3J3dkRyeEFyLWdkUjZKa2hwTjBLaks3aFp4YUlOVGJIbUROYlJWT1JEZl9kaW01dFRYVl93aGxfTFoxRDd2X2xwUFNoVEttR19IY3l4dlN3aHAzTmRpNTA0LUxiUEp6a3lMY3B3RG1oaGt5bklwdHRTN0xuRlMyRjU5QlVselhNZXNEMzQzenR1bWU4TmVLcTR0ZzhQWjA4X2J0cldfVTZCWnJ4TW1VR3I1TnI4ZWlDWkJjUGJaZ29JTExNbnh3NA?oc=5",
-        "summary": "Körber to acquire Infios Global Solutions unit in supply chain deal StreetInsider Körber to acquire Infios Global Solutions unit in supply chain deal - StreetInsider",
-        "published": "Wed, 16 Dec 2026 11:45:41 GMT",
-        "published_kst": "2026-12-16T20:45:41+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ]
+    "world": []
   },
-  "wrap_summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say / “내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 강원일보 “내년도 한국 경제 전망은?” 미래경제문화포럼, 이창용 전 한은 총재 초청 특강 - 강원일보 / How GXO is Matching Warehouse Robots to Client Growth Supply Chain Digital How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
+  "wrap_summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient. Can the government, and billions of dollars, make flying safer and more efficient? / 아슬아슬 코스피…올 상승분 모두 반납한 나스닥 한국경제 아슬아슬 코스피…올 상승분 모두 반납한 나스닥 - 한국경제",
   "invest_summary": ""
 }
