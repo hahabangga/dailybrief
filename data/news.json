@@ -1,77 +1,73 @@
 {
   "date": "2026-12-17",
-  "generated_at_utc": "2026-12-16T16:21:02Z",
-  "cutoff_kst": "2026-12-17T01:21:00+09:00",
+  "generated_at_utc": "2026-12-16T19:50:13Z",
+  "cutoff_kst": "2026-12-17T04:50:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-        "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-        "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient. Can the government, and billions of dollars, make flying safer and more efficient?",
-        "published": "Wed, 16 Dec 2026 16:20:01 GMT",
-        "published_kst": "2026-12-17T01:20:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$50.1"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "AI regulation could slow US in tech race against China, Mark Tepper warns - Fox Business",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdmhGOGlGcndVS2FDdi1JaXF5VkJ0ZUFZQmk0NWJmRF95TUg5a19VMWlCYjZIVGZRUVNkN2FQaVQtTWYwdTg0bExGMUlDVUpIbll3N05rdTFUT0U?oc=5",
-        "summary": "AI regulation could slow US in tech race against China, Mark Tepper warns Fox Business AI regulation could slow US in tech race against China, Mark Tepper warns - Fox Business",
-        "published": "Wed, 16 Dec 2026 16:11:12 GMT",
-        "published_kst": "2026-12-17T01:11:12+09:00",
+        "title": "House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUZyNmo5MVFBaE9MVlZLdFhhSFExTjI5M0JiaE9ubUttejJaX3VXLVNRQ3p4dUlOUU9PSVZ5ZG9lbkZBSmJJS2hzS0R0b2lwWUdnSTItSjhWQ2xQc2JxUmUzMVUtN3NfWUVMOE9MZVE2YTVlRjdGZWFMUVJfZHhzQjkyRktpQm9WZWtzV1kwczBkN3I1UXBTamhnd19zX1BQU1cxOWxsSTJhN1BFdi01OWpkb0djclZsb25OWVR2OThPRTVnZkhoSlFycjBaeFJBTmh6MW5ybw?oc=5",
+        "summary": "House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing The Washington Post House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing - The Washington Post",
+        "published": "Wed, 16 Dec 2026 19:48:34 GMT",
+        "published_kst": "2026-12-17T04:48:34+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-        "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-        "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
-        "published": "Wed, 16 Dec 2026 16:06:36 GMT",
-        "published_kst": "2026-12-17T01:06:36+09:00",
+        "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+        "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+        "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI. Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+        "published": "Wed, 16 Dec 2026 19:46:38 GMT",
+        "published_kst": "2026-12-17T04:46:38+09:00",
         "domain": "cnbc.com",
-        "key_figures": [
-          "$83"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-        "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-        "summary": "new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026. Cox Automotive forecasts 16.2 million U.S.",
-        "published": "Wed, 16 Dec 2026 16:05:33 GMT",
-        "published_kst": "2026-12-17T01:05:33+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2027",
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "The Trump administration has started tracking how AI is changing US jobs to try to address fears - Bozeman Daily Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR0pOcWpCdm5DRkYtTWhOMWcxV2JPVnU1dDd2cFlFY3hrMXQxRGY2Q00wV1VrZmxrS1RtVmZnUzhYS2RwZVdTd0hqZThsQkUtUGJ1SmJsVUQ5cHVQOTlNLUZpZlBBUEc4emY3WUVHdnY4TzUxT3UtYXRYaXpoMUdIOGhxVDcwY2lPTEFzZTN1UkNjdkg2aFBCd29nMGstNENJVXNoUmd3bVZPT1RkelZGTjBsZHB4RU15TlJoYmt4cUFnSjd4Q1dZWWs1NVFfV2tBU2w4RFdwQXNnV05HVzhCZURHejZ0SEY4NFlZVXk1S09lOHBkQ3hONjMyYlgxazdQUE55RVVocElXbl9qakMxd2N3?oc=5",
-        "summary": "The Trump administration has started tracking how AI is changing US jobs to try to address fears Bozeman Daily Chronicle The Trump administration has started tracking how AI is changing US jobs to try to address fears - Bozeman Daily Chronicle",
-        "published": "Wed, 16 Dec 2026 16:03:20 GMT",
-        "published_kst": "2026-12-17T01:03:20+09:00",
-        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "The Trump administration has started tracking how AI is changing US jobs to try to address fears - Durango Herald",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLXZfRUI0cjc1bU9mNklmNDZ0WklodzREN2NMVWRvUnZvTExDYzJLdHdYOGc1WTRrdHU3LTgwZWJ4X1hjMVB0QkNUMnNaMDFWRS1aQWRqaDMtbS1vZlFwb2pNc1NhaUwweDVJU2VlYVBYWGtXODlCM3hhZzFSb0NjeExGLW9wU3BPalMwbTRRYmdtOTNlRzhhaW5FazFaaEhfdUJ5bXVZRVg2c3dhQmpnOFFjNDRhakRhR1JzeXg0UDFNUm9hSW40bUFIRTRLQjB1c3NPZEJRSHBGMHNWSE5MeWQyZnJNUmpY?oc=5",
-        "summary": "The Trump administration has started tracking how AI is changing US jobs to try to address fears Durango Herald The Trump administration has started tracking how AI is changing US jobs to try to address fears - Durango Herald",
-        "published": "Wed, 16 Dec 2026 16:03:20 GMT",
-        "published_kst": "2026-12-17T01:03:20+09:00",
+        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+        "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+        "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage. Principal CEO: Signs ‘AI was involved’ in cyberattack",
+        "published": "Wed, 16 Dec 2026 19:45:51 GMT",
+        "published_kst": "2026-12-17T04:45:51+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "I Bond Rate Rises to 5.51% Through April 2027 - US Inflation Calculator",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0ZhNVlrdWtqWGllbG5jeVh4Vkl0OWM3bVZaTERndXFBWFFkRmRwMVliYmNqSUlsXy1fS0dOYXVrQzBYd2tJaUI0WC1QaDN6MlBHcjQ2eExTZlZESVJJLWp3Q2ZjU0hsSUZHdk1MdDU4YUNUcHM3VV9NVTh3bFBMRzBLY2ZyR0NkdklrNQ?oc=5",
+        "summary": "I Bond Rate Rises to 5.51% Through April 2027 US Inflation Calculator I Bond Rate Rises to 5.51% Through April 2027 - US Inflation Calculator",
+        "published": "Wed, 16 Dec 2026 19:44:39 GMT",
+        "published_kst": "2026-12-17T04:44:39+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "5.51%",
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+        "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+        "summary": "A lot is going right for Micron and its stock lately. Micron's big Apple memory deal is the latest in a string of wins.",
+        "published": "Wed, 16 Dec 2026 19:42:05 GMT",
+        "published_kst": "2026-12-17T04:42:05+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "What can a Democrat-controlled Congress do with Trump in the White House? : Fresh Air - NPR",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTNVWDFiNzRaaGZScWw5UVVhb3V6YU9OWi1JTnVTWlF6cUptOW9Pak5OeHJFYkt3SmhnYm1MM0IwdzRnNzd6Vll6QXNZT09BR1d6c1dRcHdXZnBHWWcxb3NJRUJwUFVPRVJmYm40c2FTNk5udzY2aUtKX1d6RkVSby1ic0NsbGctdVJubEJzNkI1VGF1RmVMelZNbW9oblhYWmdTeXpZSDRCc3BnQVJFc3JtWnQya25E?oc=5",
+        "summary": ": Fresh Air NPR What can a Democrat-controlled Congress do with Trump in the White House? : Fresh Air - NPR",
+        "published": "Wed, 16 Dec 2026 19:40:22 GMT",
+        "published_kst": "2026-12-17T04:40:22+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -80,41 +76,77 @@
     ],
     "kr": [
       {
-        "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLaU84SC1SblhqdGFIamJwb3h4YXpJd3hsb2didHVUWlB2SkVITlJEN2dmbFpBOUJZeDlXdDdodllIYXB0alBTanVKYW43OXFPYzV0X2FfWUFMUQ?oc=5",
-        "summary": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥 한국경제 아슬아슬 코스피…올 상승분 모두 반납한 나스닥 - 한국경제",
-        "published": "Wed, 16 Dec 2026 15:57:00 GMT",
-        "published_kst": "2026-12-17T00:57:00+09:00",
+        "title": "미 상의, 한국 독과점 규제 강화안 철회 촉구 - MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0REtId3B1LUttbHdmS0YzRlFnRkNKU1BCcC1jTDB0eVhwcHNQcmpvVWxTa3YtLW0welFNelhNWEt2T2dhcUxoUWJlOXZsd0s0VDlHb09YU0d4S2FvbGVWYjVLbkFScHdJRG5ZcjlpSzBYdVhkbUHSAXZBVV95cUxOVXk3TWV2cElTNjRVbG1mZkxQWGIzbFVTWU44U0M1VWl2eV9yQXE0ajFsbXd0aXZLaHpVU0drNG9mMG9xOGs5OV9FRFZLc0VrYmJjMk5kYlU5c0M0NkdfV0NHUmJpS0FzNEZxSW5wWGhkYXAzc05R?oc=5",
+        "summary": "미 상의, 한국 독과점 규제 강화안 철회 촉구 MBC 뉴스 미 상의, 한국 독과점 규제 강화안 철회 촉구 - MBC 뉴스",
+        "published": "Wed, 16 Dec 2026 19:14:16 GMT",
+        "published_kst": "2026-12-17T04:14:16+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMGZKMDZKRUVfejUxZHllZUc0QzZ3V3o2MWktLVpyMlpFU1hnbWJSNUFWN1hfenNCbVRrc0dHbVBsd3lpSkVpTFYzWW9Qc3FoTHFNZW1sNE5HUQ?oc=5",
-        "summary": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만] 한국경제 \"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만] - 한국경제",
-        "published": "Wed, 16 Dec 2026 15:45:47 GMT",
-        "published_kst": "2026-12-17T00:45:47+09:00",
+        "title": "최태원 \"대한민국 경제 남은 시간 5년… '제조 AX'가 생존 열쇠\" - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92TkhzR0NtUG1GSEZ4Z2VEWllqWFpvQWFUX1pLTldTLXVsMEJ1MGlSVG05emZhS085WFpVbXg0MUc4LS0wWkNLQ1EtZTVibkZ5SE55cjlBSHViS0FveGsyV0V3YmRzeTdqbFFWZ9IBckFVX3lxTE1kU1FHaHR0R1kwMU9VYThCMzFPdnd0TjZ2S2kxbUVjNWpLLVVrYXpZa0psWVdQWWRKMkhJa0dDVVRIWjAtZWFncDlZYXJMbS1GNVBSTTc0NDNaQk80bkZZU2g1M1l0ZTlyRElGaHRYQ2RQUQ?oc=5",
+        "summary": "최태원 \"대한민국 경제 남은 시간 5년… '제조 AX'가 생존 열쇠\" 머니투데이 최태원 \"대한민국 경제 남은 시간 5년… '제조 AX'가 생존 열쇠\" - 머니투데이",
+        "published": "Wed, 16 Dec 2026 19:00:00 GMT",
+        "published_kst": "2026-12-17T04:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "지주사 영업이익서, 계열사 순익 빠진다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5idTQ1TllYVko0UXZWajliVU5yd3RBNVJMN3BnTm1HXzVkQjAwcVZWV1VkOHV5bDFqSDZpZ3RqTzc5OWpZMjN2NXNYVnJHaG9FOVJHYWM5akJrQQ?oc=5",
-        "summary": "지주사 영업이익서, 계열사 순익 빠진다 한국경제 지주사 영업이익서, 계열사 순익 빠진다 - 한국경제",
-        "published": "Wed, 16 Dec 2026 15:44:00 GMT",
-        "published_kst": "2026-12-17T00:44:00+09:00",
+        "title": "No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUpDQjFacnJLc1JwMVN5ZUtXelUwNXBCVGZTQjFUM1VIZUtobmY4d19lYlU0RkdwaXVLNWY0UzZjLVFjNnFRdzBWdDhReU9RZkpjanJIYVluVFcxMG41X0k2TGg4NXpjNUZ5WGFVbXRfTzJQRC1FeHRsV250b3U5Z2VlZWYwckpPanRycWZ5V0NUT3pyeGxRcW1PblczcDY0SjBV?oc=5",
+        "summary": "No.1 경제·증권 채널 : @HKWOWTV 한국경제TV No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
+        "published": "Wed, 16 Dec 2026 18:53:17 GMT",
+        "published_kst": "2026-12-17T03:53:17+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": []
+    "world": [
+      {
+        "title": "Neglected carbon leakage across global metal recycling supply chains - Nature",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wV0hWem5kNk5ZOVZnem1ialhhZU80ZDVMbGhwY3JNNWw5bjY4UTlGZ0lwNVNVeWhKNklrb095VnFENVdCYkg5MXNWX19NZDFXLUs5X3g5bENlOHdySko0?oc=5",
+        "summary": "Neglected carbon leakage across global metal recycling supply chains Nature Neglected carbon leakage across global metal recycling supply chains - Nature",
+        "published": "Wed, 16 Dec 2026 17:03:59 GMT",
+        "published_kst": "2026-12-17T02:03:59+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Slip Robotics Raises US$60m to Automate Heavy Dock Loading - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFRhc3hGbWhnQmV0RmF4SzZKck5kQWl1d25sUXNweFFOYWFoNTNRTENFTHRBTW9iTUs3clhWT09jTkZ4SDhBSWdVLW9uTTN1bzBnVFJXTS02R0k3d3dJQzdjdy1lQ09sdFRUS0dVdWdHaS0za2E0R2xaOVJ4UmlXNExFM0tkbUVldWZBSXFzSjRucm9ZclE?oc=5",
+        "summary": "Slip Robotics Raises US$60m to Automate Heavy Dock Loading Supply Chain Digital Slip Robotics Raises US$60m to Automate Heavy Dock Loading - Supply Chain Digital",
+        "published": "Wed, 16 Dec 2026 16:55:59 GMT",
+        "published_kst": "2026-12-17T01:55:59+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "$60"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Pima Global Supply Chain Index: Connecting local businesses to international opportunities - Pima County, AZ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnUta0xfbWFKdDNuQzBPM3pBSlRrUE85SjA4Z3hzdEt5Z3Y1eXJOWTg4VTdHWlVzalRSMUdkTzg0bEU3eW1HeWZvY3dCY0lkYmVWd2xQbEJpMG1VZXV4YjVoSEd3U2ViYThyODgtZHlWSVQtVHBHNm1CRU9GYkJyeHZtR2liMG9aT0I3V2FUbjhLdw?oc=5",
+        "summary": "Pima Global Supply Chain Index: Connecting local businesses to international opportunities Pima County, AZ (.gov) Pima Global Supply Chain Index: Connecting local businesses to international opportunities - Pima County, AZ (.gov)",
+        "published": "Wed, 16 Dec 2026 16:52:30 GMT",
+        "published_kst": "2026-12-17T01:52:30+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ]
   },
-  "wrap_summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient. Can the government, and billions of dollars, make flying safer and more efficient? / 아슬아슬 코스피…올 상승분 모두 반납한 나스닥 한국경제 아슬아슬 코스피…올 상승분 모두 반납한 나스닥 - 한국경제",
+  "wrap_summary": "House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing The Washington Post House Democrats assail Trump’s China policy as Congress weighs new approach to Beijing - The Washington Post / 미 상의, 한국 독과점 규제 강화안 철회 촉구 MBC 뉴스 미 상의, 한국 독과점 규제 강화안 철회 촉구 - MBC 뉴스 / Neglected carbon leakage across global metal recycling supply chains Nature Neglected carbon leakage across global metal recycling supply chains - Nature",
   "invest_summary": ""
 }
