@@ -1,71 +1,75 @@
 {
   "date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T07:52:05Z",
-  "cutoff_kst": "2026-12-17T16:52:00+09:00",
+  "generated_at_utc": "2026-12-17T11:57:39Z",
+  "cutoff_kst": "2026-12-17T20:57:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "US Democrats unveil AI Bill of Rights to save jobs - New India Abroad",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFAwUjJOalVSTW9Tam1Ldm1tT0tudmZFbXdiTkhWWTRRNUdNQ2drSll2UWFsTjhvMURQVHc5dzdQcjNQTnR3UzZxX1JyZEozc3hTNXJKRF9xRTZFUE4tNzhET2s2SF8wX2hVRjRPYnlrcTNfNHlDR3ozVjFBcnIwdVA2YUJvcU9Gb2VMX1JvSzFXOGl1?oc=5",
-        "summary": "US Democrats unveil AI Bill of Rights to save jobs New India Abroad US Democrats unveil AI Bill of Rights to save jobs - New India Abroad",
-        "published": "Thu, 17 Dec 2026 07:33:23 GMT",
-        "published_kst": "2026-12-17T16:33:23+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "title": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
+        "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+        "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy. Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
+        "published": "Thu, 17 Dec 2026 11:54:01 GMT",
+        "published_kst": "2026-12-17T20:54:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "40%"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdGxISHhnN3dJeVdzTlJrT2dGS1NkU0xGWUNqUVFjZl9xenRsTERYajlKVF92bVl4THluZFNZTjh1XzhQcXlKTmVSYk1kODRtYmhTVUVvNEUzZkJOZUhUNklmaTRpRkdiMzhwOXU5ZW1KLWY2NEx30gF8QVVfeXFMUE5DVUk0T3pSXzUwdk92WmVGTWJiQUt2bUNJdXJsdERSVEFXenpnbmZHTXEzRl9RM1JmTGJrMmsxRElCdHE2MmIyYzBRaG5ERk5WQjZaaWFCLWY2LXlNOXhHNmt4c0VmaEtxMzVBYXNtanIySHV3M2JVY1VGNA?oc=5",
-        "summary": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote CNBC Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote - CNBC",
-        "published": "Thu, 17 Dec 2026 07:29:23 GMT",
-        "published_kst": "2026-12-17T16:29:23+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-        "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-        "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-        "published": "Thu, 17 Dec 2026 07:29:23 GMT",
-        "published_kst": "2026-12-17T16:29:23+09:00",
+        "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+        "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+        "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount. Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+        "published": "Thu, 17 Dec 2026 11:40:02 GMT",
+        "published_kst": "2026-12-17T20:40:02+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-        "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-        "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment. Wall Street is growing wary of AI debt.",
-        "published": "Thu, 17 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-17T15:00:01+09:00",
+        "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+        "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+        "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users. TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+        "published": "Thu, 17 Dec 2026 11:32:08 GMT",
+        "published_kst": "2026-12-17T20:32:08+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
+        "key_figures": [
+          "$2"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "NDAA is knocked down again in the House - Roll Call",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pX0pnLU05c0RsRXhxY3F6VU56c0xKNHBYVkJmWU9mbXMwY2dNMXR0Q0FldGh1bHdxb1h5REJhakE0dDV1XzBscm4wYzNrd3FrNzZheWloSnVUbDJlN3FiUFJiSVJlRVVYZ2ZMQy04YlphSUwwX2txSlQyV2FRMjg?oc=5",
-        "summary": "NDAA is knocked down again in the House Roll Call NDAA is knocked down again in the House - Roll Call",
-        "published": "Thu, 17 Dec 2026 05:45:42 GMT",
-        "published_kst": "2026-12-17T14:45:42+09:00",
+        "title": "U.S. Futures Rally as AI Rebound Rolls On; Micron Earnings on Tap - Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFBrTzQ1Qi1kZkdVekJraktPV29iQ3JrVmQ1dkFFX1hTXzZFVk01YndpNU9FaDNkUTFOb3pCZW5vc0FCNVhvTG9LM3haQ0tVQXd6TGJ1Y3RLOVNxc2ZkZE4waHQ3ZGVXTEZCZzV5VmtxR2NPRWsxUjY0bHlGdk1Ycng4OVhlTkRYMGlOdllDNHpma18wMjdqT1BwZzVuZFJWbkV5dlMxRXIzVmM?oc=5",
+        "summary": "Futures Rally as AI Rebound Rolls On; Micron Earnings on Tap Barchart.com U.S.",
+        "published": "Thu, 17 Dec 2026 11:31:31 GMT",
+        "published_kst": "2026-12-17T20:31:31+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-        "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-        "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides. Small businesses are betting against their own losses.",
-        "published": "Thu, 17 Dec 2026 05:07:40 GMT",
-        "published_kst": "2026-12-17T14:07:40+09:00",
-        "domain": "cnbc.com",
+        "title": "Schroder’s Rees: Why markets are overlooking ‘alarming’ US inflation - Portfolio Adviser",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnhLbTB5dXZZMVZRYWpKLVVnQVZ2TVNtaWdFQTYyZDlHeWJCN29tX21KcE1yemVMemRBYnFsSzRNb3EyY3FhTjFXcDA5RDc0MG9yZHpIUzBzOEhQeUdfN2lDYUducTBQM1UxRk51UTJzRVhfR1JfWXA3a05HWUh4dHFRSmRuUjlrSlNFY2lLMHQ2WDB6bElWdTFsdw?oc=5",
+        "summary": "Schroder’s Rees: Why markets are overlooking ‘alarming’ US inflation Portfolio Adviser Schroder’s Rees: Why markets are overlooking ‘alarming’ US inflation - Portfolio Adviser",
+        "published": "Thu, 17 Dec 2026 10:14:28 GMT",
+        "published_kst": "2026-12-17T19:14:28+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Cortland teacher named master teacher for White House History Teacher Institute - 607 News Now",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHVTY0dJY3lBdm1TSzdRVHU2RUN2ZTNCR196UUU2WXlUMGdyeVVjYkhja2U1TGQ4MnN0RFpDMDRydUN2QW5LaGdTQVJld1IxNHNCc1pmbkJDeF9oNUZaYWpGRjgtQWRldnpVb0V1SURFcDBpQ1cxZ0lxd3A3eWQ0czF2Z2NkSjFKdHVMcWtodGZmZTRUVG5YekNMUDFQTEwtY1ZLVTZ2RXZDbm9QUkViWTV3TjJhQQ?oc=5",
+        "summary": "Cortland teacher named master teacher for White House History Teacher Institute 607 News Now Cortland teacher named master teacher for White House History Teacher Institute - 607 News Now",
+        "published": "Thu, 17 Dec 2026 10:13:16 GMT",
+        "published_kst": "2026-12-17T19:13:16+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -73,33 +77,33 @@
     ],
     "kr": [
       {
-        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일) - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XNWhsOVIyMTJsMGlUc3pKN3lLamhzWGxUSUJydkNGdUppM1Iyb05fZ1NiT2daV2N5UVloazUzeWx4R2VqUlZ3WFJ2eV9xNW5tOFUtTTctcXRTUQ?oc=5",
-        "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일) - 한국경제",
-        "published": "Thu, 17 Dec 2026 07:20:37 GMT",
-        "published_kst": "2026-12-17T16:20:37+09:00",
+        "title": "KB자산운용 대표에 이현경 미래운용 부사장 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Gc0hjVWtLUVhtS2FUMkdSbXB6bjczdi1sZGRWRE1jQnMxQ3pUQUN1b1FKMkNuYVFoZ3QzY3JvbTJPTXprS0lTWDdQdzBtZU5OYklYRGVhQU1PQQ?oc=5",
+        "summary": "KB자산운용 대표에 이현경 미래운용 부사장 한국경제 KB자산운용 대표에 이현경 미래운용 부사장 - 한국경제",
+        "published": "Thu, 17 Dec 2026 11:15:29 GMT",
+        "published_kst": "2026-12-17T20:15:29+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "저성장보다 무서운 건 ‘성장 포기’…한국경제 ‘대둔화’ 진단하는 신간 출간 - 교수신문",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ELXBoM19YWjFDaXhCUzFYdmZRVmNHa2pMR1NPS1c5ZUota0lWWkJYNzh0WjJUVGtRcE5KU1RKY0hfSkhBVFhxZ0p3TUltNzk1cXdQRWtjUFRsMUc3aXlJYmEzczQxMEE?oc=5",
-        "summary": "저성장보다 무서운 건 ‘성장 포기’…한국경제 ‘대둔화’ 진단하는 신간 출간 교수신문 저성장보다 무서운 건 ‘성장 포기’…한국경제 ‘대둔화’ 진단하는 신간 출간 - 교수신문",
-        "published": "Thu, 17 Dec 2026 07:11:53 GMT",
-        "published_kst": "2026-12-17T16:11:53+09:00",
+        "title": "[단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZUWgtbjJfd0RvTFZGdUg5NlV1eHh4ckkxYTZSYWlreXR1a1pSWFNGVU5IWWlSQ3VheFJlQ1gwalppUFUzMXJ2MVRaYWEtbEZ6bE1SMjVhazRQUQ?oc=5",
+        "summary": "[단독] 현대해상·한화손보 '배당 족쇄' 풀린다 한국경제 [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제",
+        "published": "Thu, 17 Dec 2026 11:14:00 GMT",
+        "published_kst": "2026-12-17T20:14:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "팀코리아 주춤한 사이 현대건설·삼성물산·두산, 유럽 원전 진출 확대 - ESG경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNDFLZzdybUhNZTNLRVFJV0Z1UWVlakJPZGJzaXRzUXR4VnpmcmxGdmprTDZGZno5UUdhcVB2cXRvX0tuMWEyRkc2dFhFMm5BQ05maUZLaUl2M01XZlJKV3VnVzNSOU4zVVNKaA?oc=5",
-        "summary": "팀코리아 주춤한 사이 현대건설·삼성물산·두산, 유럽 원전 진출 확대 ESG경제 팀코리아 주춤한 사이 현대건설·삼성물산·두산, 유럽 원전 진출 확대 - ESG경제",
-        "published": "Thu, 17 Dec 2026 07:11:26 GMT",
-        "published_kst": "2026-12-17T16:11:26+09:00",
+        "title": "삼겹살 먹을 때 빠질 수 없는데…겨울 밥상 물가 '비상' [프라이스&] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmMjBReXRPTnNYMmRvQWRhY0RCVE53NWVoVjFOVnNsOVc3V2VkRG5UQUNZYTBJRkZ1QVdqc0xuV3ZLLWd4NThHRUdDWUFpdG5CMlNkZm50TGpCQQ?oc=5",
+        "summary": "삼겹살 먹을 때 빠질 수 없는데…겨울 밥상 물가 '비상' [프라이스&] 한국경제 삼겹살 먹을 때 빠질 수 없는데…겨울 밥상 물가 '비상' [프라이스&] - 한국경제",
+        "published": "Thu, 17 Dec 2026 11:00:04 GMT",
+        "published_kst": "2026-12-17T20:00:04+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -108,42 +112,42 @@
     ],
     "world": [
       {
-        "title": "Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaExkNHZGZDU1ajdua2R4LThxb29YM1NWc1VHYmkxdXN3M3NIa0JqaDZVNnhWZWFtcUNvV3pPTGVtY25lVnFyY2R6RkxjQ0RHV05rNmd0S094bnE4VzBrLU5tZEVmZUdfSUotMjM5WUJnTTM0bTZiZlVOT1JPQlNlQnN1SmNmRFdQQzQ2RXY4OFlhelB1ckVCRndjRnMzRVNvS1dFX3N3UUdRSnZ4Z0lKZ19SZnZqaG9wdnRIcnl3blNOZlk?oc=5",
-        "summary": "Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy Bloomberg Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy - Bloomberg",
-        "published": "Thu, 17 Dec 2026 06:30:00 GMT",
-        "published_kst": "2026-12-17T15:30:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Supply chain technology firm Infios hires Richard Stewart as Chief Executive Officer - Retail Technology Innovation Hub",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS0QyNGpuM1NFNzdiSGI2bDRpSXg0Tk4wanZjaUtSTmhzazJibmNyUW5MakFGNEFVekNUOWVtcHMtcmt6X21UdTB2RmZSUXY1bmIwN0w1am5KNzdXOV84ell1NUxKckx2WXZWYnk1V2ZyRTFHVmJuam1FZk4xNVplSm00VVZXbW1scjdEdDc2MzhFVEY5VVJKOGtfVi1NbWwycF8yQ2RFaTNzVTVWV2RFemxxU19BZXJlMFdvWkNLTkhCQUZSdE5TLWY3THB0bGprT1pxWUdQTQ?oc=5",
-        "summary": "Supply chain technology firm Infios hires Richard Stewart as Chief Executive Officer Retail Technology Innovation Hub Supply chain technology firm Infios hires Richard Stewart as Chief Executive Officer - Retail Technology Innovation Hub",
-        "published": "Thu, 17 Dec 2026 05:45:57 GMT",
-        "published_kst": "2026-12-17T14:45:57+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Geopolitical Fragmentation and Agentic AI Top 2027 Supply Chain Trends - www.mhlnews.com",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU19ZWjVXZWdwT0lBYjFkVFdibDR2bVdBNFhRUTVaUy1FTmxxT0s3MUM5cjljdFplNlhrQTVGNjRwQ3k5bEo3dnhPUDRsU2tLV3g4aENUZUZSY2NqNmdLMWY1bU5hS2diU0lrUGFkVEZVQ1p2TjdMSzBXSnhyR2tBZFpMVUZlOUhuOXl1bnIxVWhlekZiZi1CWWZ0V2h4RzVJLTRkbEhkSk15Sl9vS2d6SFBoTlJJN0pYLWlfdDBzc0ROZDBQUHE0?oc=5",
-        "summary": "Geopolitical Fragmentation and Agentic AI Top 2027 Supply Chain Trends www.mhlnews.com Geopolitical Fragmentation and Agentic AI Top 2027 Supply Chain Trends - www.mhlnews.com",
-        "published": "Thu, 17 Dec 2026 05:07:59 GMT",
-        "published_kst": "2026-12-17T14:07:59+09:00",
+        "title": "How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 - Bisinfotech",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVJueVBhZkQxNDVja2hQZ3htN0NoRWQ5Z2QybC1vTkFPOTduemI5bml5d2h3NzZHTlp0cU94cTc4cTlLcUZWVF9KQ1A1MjdPLUxIUFgybF9TUTZxWlBJcXBSLWtlRGlhM2lzeTktZnBWa2VWV0tjclFaS09Sbk5YSmhqMUpRYjh6b0tJNmJQOXlFTk5PMjRYREoxbDZadnV2eHN3dnpRTjFjdUp6eTN5UQ?oc=5",
+        "summary": "How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 Bisinfotech How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 - Bisinfotech",
+        "published": "Thu, 17 Dec 2026 10:49:36 GMT",
+        "published_kst": "2026-12-17T19:49:36+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2027"
+          "2028"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "How TCS and Mondra are Tackling Grocery Provenance Data - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOG9MWEVPMXp2dERtYkUxT0FUSGQwSENpRW5sODFFdkNvZi1PQ09SbWNpd2JPdzNlYVFmUlFQZlBpbklXWF9hejRhT2xka1BSSVE1RXhlZ1BUaDR1ZWFOUHpTOXhtS21USGtEbU13Wlc2UFBDbmNvSEJZMWxMbi04aUZQUzBUU3lRQk5fcWV5NjFxS2NleXhPcVZWOThnN29MVXlYWTZuMjZjRnFIamdpYlZFWWdFYUZ0RDNGNXdwRDlPQQ?oc=5",
+        "summary": "How TCS and Mondra are Tackling Grocery Provenance Data Supply Chain Digital How TCS and Mondra are Tackling Grocery Provenance Data - Supply Chain Digital",
+        "published": "Thu, 17 Dec 2026 10:43:30 GMT",
+        "published_kst": "2026-12-17T19:43:30+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "China-Ethiopia trade forum held in Addis Ababa to deepen supply chain ties - 巴士的報",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUZjUVJJZHR0QU91bXB6WURsdHZOd18wNXRZOFgwOXhDSzZQZTV4dnBXQ0xTSGFxWWp3STZCUWtaOUdDekhMNHROU0IyVGExSThqZE9vVEU4elNUTTBvUlVrb1UtRVRIanNEUTgyRUJFQTZ6WVg4R2QtY19aMjdYdEVvMmY3VHB5QkIxUEg5R3ItdG9DQkw1Nm5zVVhYb2kxWFNSS1VvRzlhdFJrOHVfNV9HWkptZlpwbGNhakRrQmFCQ3lO?oc=5",
+        "summary": "China-Ethiopia trade forum held in Addis Ababa to deepen supply chain ties 巴士的報 China-Ethiopia trade forum held in Addis Ababa to deepen supply chain ties - 巴士的報",
+        "published": "Thu, 17 Dec 2026 10:06:00 GMT",
+        "published_kst": "2026-12-17T19:06:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "US Democrats unveil AI Bill of Rights to save jobs New India Abroad US Democrats unveil AI Bill of Rights to save jobs - New India Abroad / 오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 17일) - 한국경제 / Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy Bloomberg Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy - Bloomberg",
+  "wrap_summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy. Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial / KB자산운용 대표에 이현경 미래운용 부사장 한국경제 KB자산운용 대표에 이현경 미래운용 부사장 - 한국경제 / How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 Bisinfotech How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 - Bisinfotech",
   "invest_summary": ""
 }
