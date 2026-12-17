@@ -1,74 +1,72 @@
 {
-  "date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T11:57:39Z",
-  "cutoff_kst": "2026-12-17T20:57:00+09:00",
+  "date": "2026-12-18",
+  "generated_at_utc": "2026-12-17T16:22:19Z",
+  "cutoff_kst": "2026-12-18T01:22:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
-        "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-        "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy. Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
-        "published": "Thu, 17 Dec 2026 11:54:01 GMT",
-        "published_kst": "2026-12-17T20:54:01+09:00",
+        "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+        "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+        "published": "Thu, 17 Dec 2026 16:18:27 GMT",
+        "published_kst": "2026-12-18T01:18:27+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "40%"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-        "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-        "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount. Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-        "published": "Thu, 17 Dec 2026 11:40:02 GMT",
-        "published_kst": "2026-12-17T20:40:02+09:00",
+        "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+        "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue. Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+        "published": "Thu, 17 Dec 2026 16:17:21 GMT",
+        "published_kst": "2026-12-18T01:17:21+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-        "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-        "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users. TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-        "published": "Thu, 17 Dec 2026 11:32:08 GMT",
-        "published_kst": "2026-12-17T20:32:08+09:00",
+        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane. Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "published": "Thu, 17 Dec 2026 16:14:29 GMT",
+        "published_kst": "2026-12-18T01:14:29+09:00",
         "domain": "cnbc.com",
-        "key_figures": [
-          "$2"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. Futures Rally as AI Rebound Rolls On; Micron Earnings on Tap - Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFBrTzQ1Qi1kZkdVekJraktPV29iQ3JrVmQ1dkFFX1hTXzZFVk01YndpNU9FaDNkUTFOb3pCZW5vc0FCNVhvTG9LM3haQ0tVQXd6TGJ1Y3RLOVNxc2ZkZE4waHQ3ZGVXTEZCZzV5VmtxR2NPRWsxUjY0bHlGdk1Ycng4OVhlTkRYMGlOdllDNHpma18wMjdqT1BwZzVuZFJWbkV5dlMxRXIzVmM?oc=5",
-        "summary": "Futures Rally as AI Rebound Rolls On; Micron Earnings on Tap Barchart.com U.S.",
-        "published": "Thu, 17 Dec 2026 11:31:31 GMT",
-        "published_kst": "2026-12-17T20:31:31+09:00",
+        "title": "Rebuking Trump, House votes to override Epstein veto - Roll Call",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CTXdPYUkzYTE4Q0p6UFFXQ2FwTHpGV1Q1ZmdOcDY1a01Jb3MyYUN5dm9GNzc2Slh2NlY1RXBSYTFpc01CUVd0WWFERFFGSjAzdmZENzZjaF9hRnBPSVB0MnJMN0Zvc0JyZmlfcmpQNA?oc=5",
+        "summary": "Rebuking Trump, House votes to override Epstein veto Roll Call Rebuking Trump, House votes to override Epstein veto - Roll Call",
+        "published": "Thu, 17 Dec 2026 16:11:15 GMT",
+        "published_kst": "2026-12-18T01:11:15+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Schroder’s Rees: Why markets are overlooking ‘alarming’ US inflation - Portfolio Adviser",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnhLbTB5dXZZMVZRYWpKLVVnQVZ2TVNtaWdFQTYyZDlHeWJCN29tX21KcE1yemVMemRBYnFsSzRNb3EyY3FhTjFXcDA5RDc0MG9yZHpIUzBzOEhQeUdfN2lDYUducTBQM1UxRk51UTJzRVhfR1JfWXA3a05HWUh4dHFRSmRuUjlrSlNFY2lLMHQ2WDB6bElWdTFsdw?oc=5",
-        "summary": "Schroder’s Rees: Why markets are overlooking ‘alarming’ US inflation Portfolio Adviser Schroder’s Rees: Why markets are overlooking ‘alarming’ US inflation - Portfolio Adviser",
-        "published": "Thu, 17 Dec 2026 10:14:28 GMT",
-        "published_kst": "2026-12-17T19:14:28+09:00",
+        "title": "Trump's Epstein veto overridden by House - Axios",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1ZSWjhGV1FkLTBwZGJnaHI5czlYdmRoY2hyVy04TG5qaXB1cURmbGlnWTRTdXprMWtnOEZZTUdoc0FtNzl1d1JlUS1nRHpTWkx3aEpYV3Nob3ZNYWFzMWlMMGVwdnFNYUZ3QXc1UXB5MTBObXlwcXk3MjJSdzBSZg?oc=5",
+        "summary": "Trump's Epstein veto overridden by House Axios Trump's Epstein veto overridden by House - Axios",
+        "published": "Thu, 17 Dec 2026 16:08:09 GMT",
+        "published_kst": "2026-12-18T01:08:09+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Cortland teacher named master teacher for White House History Teacher Institute - 607 News Now",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHVTY0dJY3lBdm1TSzdRVHU2RUN2ZTNCR196UUU2WXlUMGdyeVVjYkhja2U1TGQ4MnN0RFpDMDRydUN2QW5LaGdTQVJld1IxNHNCc1pmbkJDeF9oNUZaYWpGRjgtQWRldnpVb0V1SURFcDBpQ1cxZ0lxd3A3eWQ0czF2Z2NkSjFKdHVMcWtodGZmZTRUVG5YekNMUDFQTEwtY1ZLVTZ2RXZDbm9QUkViWTV3TjJhQQ?oc=5",
-        "summary": "Cortland teacher named master teacher for White House History Teacher Institute 607 News Now Cortland teacher named master teacher for White House History Teacher Institute - 607 News Now",
-        "published": "Thu, 17 Dec 2026 10:13:16 GMT",
-        "published_kst": "2026-12-17T19:13:16+09:00",
+        "title": "Local musicians jazz up White House - Murphy Monitor",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12LUphaHJwQUxpdEk1YWJsbjFDc0RqakZFUkZEQklYMnhqdkktUVdyTk9pUHI4ZnRicFBHY25uWE1hZUlKLUZHQ3F3b1R0QTBVTS1nZHNsMEZZNXlmbm5lQ1pkNXJhOEJGcFdyaXVZMTFZV3FMS0FqN1NWZzhtUQ?oc=5",
+        "summary": "Local musicians jazz up White House Murphy Monitor Local musicians jazz up White House - Murphy Monitor",
+        "published": "Thu, 17 Dec 2026 15:56:15 GMT",
+        "published_kst": "2026-12-18T00:56:15+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -77,33 +75,35 @@
     ],
     "kr": [
       {
-        "title": "KB자산운용 대표에 이현경 미래운용 부사장 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Gc0hjVWtLUVhtS2FUMkdSbXB6bjczdi1sZGRWRE1jQnMxQ3pUQUN1b1FKMkNuYVFoZ3QzY3JvbTJPTXprS0lTWDdQdzBtZU5OYklYRGVhQU1PQQ?oc=5",
-        "summary": "KB자산운용 대표에 이현경 미래운용 부사장 한국경제 KB자산운용 대표에 이현경 미래운용 부사장 - 한국경제",
-        "published": "Thu, 17 Dec 2026 11:15:29 GMT",
-        "published_kst": "2026-12-17T20:15:29+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
         "title": "[단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZUWgtbjJfd0RvTFZGdUg5NlV1eHh4ckkxYTZSYWlreXR1a1pSWFNGVU5IWWlSQ3VheFJlQ1gwalppUFUzMXJ2MVRaYWEtbEZ6bE1SMjVhazRQUQ?oc=5",
         "summary": "[단독] 현대해상·한화손보 '배당 족쇄' 풀린다 한국경제 [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제",
-        "published": "Thu, 17 Dec 2026 11:14:00 GMT",
-        "published_kst": "2026-12-17T20:14:00+09:00",
+        "published": "Thu, 17 Dec 2026 16:13:00 GMT",
+        "published_kst": "2026-12-18T01:13:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "삼겹살 먹을 때 빠질 수 없는데…겨울 밥상 물가 '비상' [프라이스&] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmMjBReXRPTnNYMmRvQWRhY0RCVE53NWVoVjFOVnNsOVc3V2VkRG5UQUNZYTBJRkZ1QVdqc0xuV3ZLLWd4NThHRUdDWUFpdG5CMlNkZm50TGpCQQ?oc=5",
-        "summary": "삼겹살 먹을 때 빠질 수 없는데…겨울 밥상 물가 '비상' [프라이스&] 한국경제 삼겹살 먹을 때 빠질 수 없는데…겨울 밥상 물가 '비상' [프라이스&] - 한국경제",
-        "published": "Thu, 17 Dec 2026 11:00:04 GMT",
-        "published_kst": "2026-12-17T20:00:04+09:00",
+        "title": "한강변 자양7구역에 45층 1065가구 건립 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Dc24yazFTYTNoOHlTRGlzMmZ6eHF0QjZ1OGg4cmp1bUtIYzlSdFc2U1lRSHFWaGlSZ3o1akRZWDlYRjBENkxkc2ZpYkxubUxuLU9OMGZNZEpmUQ?oc=5",
+        "summary": "한강변 자양7구역에 45층 1065가구 건립 한국경제 한강변 자양7구역에 45층 1065가구 건립 - 한국경제",
+        "published": "Thu, 17 Dec 2026 15:55:00 GMT",
+        "published_kst": "2026-12-18T00:55:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "1065"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\" - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzVUc2ZJaGlUVkN1VHI3amg0bl9qa0lfS1NHdnhhSnlJeEFqb183MzlhcXZra3F4djFvVGtoWG5pQ3pDME5HaTJXd1poUGxhVGU1OG9rODBOQVFXRDNtZ25JY2ZRVTQwQjJOT0pROXVNYTJiOWptNlVPTV9seC1WU2lZV2E3aHJfTkE?oc=5",
+        "summary": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\" 조선일보 \"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\" - 조선일보",
+        "published": "Thu, 17 Dec 2026 15:41:00 GMT",
+        "published_kst": "2026-12-18T00:41:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -112,35 +112,35 @@
     ],
     "world": [
       {
-        "title": "How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 - Bisinfotech",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVJueVBhZkQxNDVja2hQZ3htN0NoRWQ5Z2QybC1vTkFPOTduemI5bml5d2h3NzZHTlp0cU94cTc4cTlLcUZWVF9KQ1A1MjdPLUxIUFgybF9TUTZxWlBJcXBSLWtlRGlhM2lzeTktZnBWa2VWV0tjclFaS09Sbk5YSmhqMUpRYjh6b0tJNmJQOXlFTk5PMjRYREoxbDZadnV2eHN3dnpRTjFjdUp6eTN5UQ?oc=5",
-        "summary": "How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 Bisinfotech How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 - Bisinfotech",
-        "published": "Thu, 17 Dec 2026 10:49:36 GMT",
-        "published_kst": "2026-12-17T19:49:36+09:00",
+        "title": "2026’s top supply chain executive hires - Supply Chain Dive",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmtfajVnZ1NodC1WMHVtZE44S3RLQ21GNGg3U3RWZEY3RGVYMm1CT0VZZEN2YktoSUN5bHVTcjV4Sm9lX0FBMzB0WV8wTGhMTF9NNV9lWTZDMFdkYk9DNGJxOFN2VWJ4VkRiaXdZVm02bS1YLUY2TlpTS0dRTXZfYnlYNnFkWVlVR09B?oc=5",
+        "summary": "2026’s top supply chain executive hires Supply Chain Dive 2026’s top supply chain executive hires - Supply Chain Dive",
+        "published": "Thu, 17 Dec 2026 16:04:52 GMT",
+        "published_kst": "2026-12-18T01:04:52+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2028"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "How TCS and Mondra are Tackling Grocery Provenance Data - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOG9MWEVPMXp2dERtYkUxT0FUSGQwSENpRW5sODFFdkNvZi1PQ09SbWNpd2JPdzNlYVFmUlFQZlBpbklXWF9hejRhT2xka1BSSVE1RXhlZ1BUaDR1ZWFOUHpTOXhtS21USGtEbU13Wlc2UFBDbmNvSEJZMWxMbi04aUZQUzBUU3lRQk5fcWV5NjFxS2NleXhPcVZWOThnN29MVXlYWTZuMjZjRnFIamdpYlZFWWdFYUZ0RDNGNXdwRDlPQQ?oc=5",
-        "summary": "How TCS and Mondra are Tackling Grocery Provenance Data Supply Chain Digital How TCS and Mondra are Tackling Grocery Provenance Data - Supply Chain Digital",
-        "published": "Thu, 17 Dec 2026 10:43:30 GMT",
-        "published_kst": "2026-12-17T19:43:30+09:00",
+        "title": "Trimble Sells Transportation & Logistics Segment - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0NKZFliM0h5b3FwWkRra2g0X094REdBTmhDaXdwclhLMGVrN0ZYaEt3Q1dra2xkNVNVaU81TTh3a19BQWZMajhZM0JrLXJkaDkyOURGSEVIeHFxZlp0Q3RzRVgxdzFMUGhIcFZqZ0pFYXBQMVZyVUkzcG43ajFaNHZBYzhHR2lJVUN6a0lRc0xlZzBqbnZ1Q1k3MlU?oc=5",
+        "summary": "Trimble Sells Transportation & Logistics Segment Supply Chain Digital Trimble Sells Transportation & Logistics Segment - Supply Chain Digital",
+        "published": "Thu, 17 Dec 2026 15:58:44 GMT",
+        "published_kst": "2026-12-18T00:58:44+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China-Ethiopia trade forum held in Addis Ababa to deepen supply chain ties - 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUZjUVJJZHR0QU91bXB6WURsdHZOd18wNXRZOFgwOXhDSzZQZTV4dnBXQ0xTSGFxWWp3STZCUWtaOUdDekhMNHROU0IyVGExSThqZE9vVEU4elNUTTBvUlVrb1UtRVRIanNEUTgyRUJFQTZ6WVg4R2QtY19aMjdYdEVvMmY3VHB5QkIxUEg5R3ItdG9DQkw1Nm5zVVhYb2kxWFNSS1VvRzlhdFJrOHVfNV9HWkptZlpwbGNhakRrQmFCQ3lO?oc=5",
-        "summary": "China-Ethiopia trade forum held in Addis Ababa to deepen supply chain ties 巴士的報 China-Ethiopia trade forum held in Addis Ababa to deepen supply chain ties - 巴士的報",
-        "published": "Thu, 17 Dec 2026 10:06:00 GMT",
-        "published_kst": "2026-12-17T19:06:00+09:00",
+        "title": "Truflo Marine and Babcock Sign Naval Supply Chain MOU - Canadian Defence Review",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk5JSkkwVnlia0x1em5yeHh2QUljYkRoMFpzcDJlYlRkdXlqeWJ3QjNvcldjdm5iZmotV3ZzVkJ0ZXVqWEZrOG9QU2pBcDBYaEhwZE16QV9zMG1TTU9VTlBobE9XSUN5Yl9yR2h2bzlBWEZOWm03SDRpNU85R2pDQ1hZYVktNUc4SndjUHRfU3dEQQ?oc=5",
+        "summary": "Truflo Marine and Babcock Sign Naval Supply Chain MOU Canadian Defence Review Truflo Marine and Babcock Sign Naval Supply Chain MOU - Canadian Defence Review",
+        "published": "Thu, 17 Dec 2026 15:50:54 GMT",
+        "published_kst": "2026-12-18T00:50:54+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy. Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial / KB자산운용 대표에 이현경 미래운용 부사장 한국경제 KB자산운용 대표에 이현경 미래운용 부사장 - 한국경제 / How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 Bisinfotech How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028 - Bisinfotech",
+  "wrap_summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Congress passes bill banning Chinese vehicles in U.S., sends to Trump / [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 한국경제 [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제 / 2026’s top supply chain executive hires Supply Chain Dive 2026’s top supply chain executive hires - Supply Chain Dive",
   "invest_summary": ""
 }
