@@ -1,15 +1,48 @@
 {
   "date": "2026-12-18",
-  "generated_at_utc": "2026-12-17T16:22:19Z",
-  "cutoff_kst": "2026-12-18T01:22:00+09:00",
+  "generated_at_utc": "2026-12-17T18:13:35Z",
+  "cutoff_kst": "2026-12-18T03:13:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+        "summary": "US House Democrats unveil AI Bill of Rights for 120th Congress IAPP US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+        "published": "Thu, 17 Dec 2026 18:09:02 GMT",
+        "published_kst": "2026-12-18T03:09:02+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+        "summary": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto Reuters In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto - Reuters",
+        "published": "Thu, 17 Dec 2026 18:08:09 GMT",
+        "published_kst": "2026-12-18T03:08:09+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Democrats declare victory over White House plan to neuter Government Accountability Office - MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3MtYjliZ1B1dlZMS1pPQkQ1NjJBblZqN1VLWDc0d1FlN3dQWkJUOEJRaEJDOUl1ZWpYMmE1N0lVTzM0bC15UlRESVlDaE9HbGczREFBbC1JcmJNS3h4SzZUYmZwUGcxUDJjaFpNeFFZLWNaY2I0dWVOTU9Wb3VOMk5TMGN4YmpfelowcXlfd050VTdKZ2tQRFNXT0xiRUI5bDUtaw?oc=5",
+        "summary": "Democrats declare victory over White House plan to neuter Government Accountability Office MS NOW Democrats declare victory over White House plan to neuter Government Accountability Office - MS NOW",
+        "published": "Thu, 17 Dec 2026 18:06:42 GMT",
+        "published_kst": "2026-12-18T03:06:42+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
         "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
         "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-        "published": "Thu, 17 Dec 2026 16:18:27 GMT",
-        "published_kst": "2026-12-18T01:18:27+09:00",
+        "published": "Thu, 17 Dec 2026 18:03:06 GMT",
+        "published_kst": "2026-12-18T03:03:06+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "2026"
@@ -18,56 +51,23 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-        "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue. Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-        "published": "Thu, 17 Dec 2026 16:17:21 GMT",
-        "published_kst": "2026-12-18T01:17:21+09:00",
+        "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+        "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+        "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode. Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+        "published": "Thu, 17 Dec 2026 18:01:52 GMT",
+        "published_kst": "2026-12-18T03:01:52+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane. Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-        "published": "Thu, 17 Dec 2026 16:14:29 GMT",
-        "published_kst": "2026-12-18T01:14:29+09:00",
+        "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+        "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. What Jim Cramer sees happening with the stock",
+        "published": "Thu, 17 Dec 2026 17:44:46 GMT",
+        "published_kst": "2026-12-18T02:44:46+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Rebuking Trump, House votes to override Epstein veto - Roll Call",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CTXdPYUkzYTE4Q0p6UFFXQ2FwTHpGV1Q1ZmdOcDY1a01Jb3MyYUN5dm9GNzc2Slh2NlY1RXBSYTFpc01CUVd0WWFERFFGSjAzdmZENzZjaF9hRnBPSVB0MnJMN0Zvc0JyZmlfcmpQNA?oc=5",
-        "summary": "Rebuking Trump, House votes to override Epstein veto Roll Call Rebuking Trump, House votes to override Epstein veto - Roll Call",
-        "published": "Thu, 17 Dec 2026 16:11:15 GMT",
-        "published_kst": "2026-12-18T01:11:15+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump's Epstein veto overridden by House - Axios",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1ZSWjhGV1FkLTBwZGJnaHI5czlYdmRoY2hyVy04TG5qaXB1cURmbGlnWTRTdXprMWtnOEZZTUdoc0FtNzl1d1JlUS1nRHpTWkx3aEpYV3Nob3ZNYWFzMWlMMGVwdnFNYUZ3QXc1UXB5MTBObXlwcXk3MjJSdzBSZg?oc=5",
-        "summary": "Trump's Epstein veto overridden by House Axios Trump's Epstein veto overridden by House - Axios",
-        "published": "Thu, 17 Dec 2026 16:08:09 GMT",
-        "published_kst": "2026-12-18T01:08:09+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Local musicians jazz up White House - Murphy Monitor",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12LUphaHJwQUxpdEk1YWJsbjFDc0RqakZFUkZEQklYMnhqdkktUVdyTk9pUHI4ZnRicFBHY25uWE1hZUlKLUZHQ3F3b1R0QTBVTS1nZHNsMEZZNXlmbm5lQ1pkNXJhOEJGcFdyaXVZMTFZV3FMS0FqN1NWZzhtUQ?oc=5",
-        "summary": "Local musicians jazz up White House Murphy Monitor Local musicians jazz up White House - Murphy Monitor",
-        "published": "Thu, 17 Dec 2026 15:56:15 GMT",
-        "published_kst": "2026-12-18T00:56:15+09:00",
-        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,35 +75,33 @@
     ],
     "kr": [
       {
-        "title": "[단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZUWgtbjJfd0RvTFZGdUg5NlV1eHh4ckkxYTZSYWlreXR1a1pSWFNGVU5IWWlSQ3VheFJlQ1gwalppUFUzMXJ2MVRaYWEtbEZ6bE1SMjVhazRQUQ?oc=5",
-        "summary": "[단독] 현대해상·한화손보 '배당 족쇄' 풀린다 한국경제 [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제",
-        "published": "Thu, 17 Dec 2026 16:13:00 GMT",
-        "published_kst": "2026-12-18T01:13:00+09:00",
+        "title": "트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\" - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWhXelV2MzA5Zm5VdXBBd1k3eGdjbUt3VjlBMUM1RVRfQmVSTUhYU0l3SG8teEtERDZTeUJMdkNrRkZ5aUp2VldVR2dXRUw4TVZCUTZfLU54dEQ3SWlIQ1pDUXJPU3A2ZGlvMjN0Qnk1cEpNbWlDREM1N2VONTNVYjZZMDZrQQ?oc=5",
+        "summary": "트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\" 조선일보 트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\" - 조선일보",
+        "published": "Thu, 17 Dec 2026 18:00:00 GMT",
+        "published_kst": "2026-12-18T03:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한강변 자양7구역에 45층 1065가구 건립 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Dc24yazFTYTNoOHlTRGlzMmZ6eHF0QjZ1OGg4cmp1bUtIYzlSdFc2U1lRSHFWaGlSZ3o1akRZWDlYRjBENkxkc2ZpYkxubUxuLU9OMGZNZEpmUQ?oc=5",
-        "summary": "한강변 자양7구역에 45층 1065가구 건립 한국경제 한강변 자양7구역에 45층 1065가구 건립 - 한국경제",
-        "published": "Thu, 17 Dec 2026 15:55:00 GMT",
-        "published_kst": "2026-12-18T00:55:00+09:00",
+        "title": "고금리에 은행대출 연체율 10년來 최고 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHU2JGOTY3WUhYYi1tSWdFZnFyMlQxZG9aYXFTenc5eHZ6Qk1tbFYwSTJBWWVld2kydXlsX2tkVGJ2NWh1bS1yNmN4UkstZGJsZkdmYkNndzZ5QQ?oc=5",
+        "summary": "고금리에 은행대출 연체율 10년來 최고 한국경제 고금리에 은행대출 연체율 10년來 최고 - 한국경제",
+        "published": "Thu, 17 Dec 2026 17:39:00 GMT",
+        "published_kst": "2026-12-18T02:39:00+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "1065"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\" - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzVUc2ZJaGlUVkN1VHI3amg0bl9qa0lfS1NHdnhhSnlJeEFqb183MzlhcXZra3F4djFvVGtoWG5pQ3pDME5HaTJXd1poUGxhVGU1OG9rODBOQVFXRDNtZ25JY2ZRVTQwQjJOT0pROXVNYTJiOWptNlVPTV9seC1WU2lZV2E3aHJfTkE?oc=5",
-        "summary": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\" 조선일보 \"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\" - 조선일보",
-        "published": "Thu, 17 Dec 2026 15:41:00 GMT",
-        "published_kst": "2026-12-18T00:41:00+09:00",
+        "title": "\"AI發 전력수요 급증…원전 늘려 뒷받침해야\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vUFRJY0VSV0JwMW5ybjh3Szk3eVRjY0YtVkRueVhQOFpxZmZWLThxVTR0YVM3aEFIZHZYLXdyTURneDZUZU9aa09LNEJYdnZqWFZqZkEzU1Ztdw?oc=5",
+        "summary": "\"AI發 전력수요 급증…원전 늘려 뒷받침해야\" 한국경제 \"AI發 전력수요 급증…원전 늘려 뒷받침해야\" - 한국경제",
+        "published": "Thu, 17 Dec 2026 17:37:00 GMT",
+        "published_kst": "2026-12-18T02:37:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -112,35 +110,33 @@
     ],
     "world": [
       {
-        "title": "2026’s top supply chain executive hires - Supply Chain Dive",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmtfajVnZ1NodC1WMHVtZE44S3RLQ21GNGg3U3RWZEY3RGVYMm1CT0VZZEN2YktoSUN5bHVTcjV4Sm9lX0FBMzB0WV8wTGhMTF9NNV9lWTZDMFdkYk9DNGJxOFN2VWJ4VkRiaXdZVm02bS1YLUY2TlpTS0dRTXZfYnlYNnFkWVlVR09B?oc=5",
-        "summary": "2026’s top supply chain executive hires Supply Chain Dive 2026’s top supply chain executive hires - Supply Chain Dive",
-        "published": "Thu, 17 Dec 2026 16:04:52 GMT",
-        "published_kst": "2026-12-18T01:04:52+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trimble Sells Transportation & Logistics Segment - Supply Chain Digital",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0NKZFliM0h5b3FwWkRra2g0X094REdBTmhDaXdwclhLMGVrN0ZYaEt3Q1dra2xkNVNVaU81TTh3a19BQWZMajhZM0JrLXJkaDkyOURGSEVIeHFxZlp0Q3RzRVgxdzFMUGhIcFZqZ0pFYXBQMVZyVUkzcG43ajFaNHZBYzhHR2lJVUN6a0lRc0xlZzBqbnZ1Q1k3MlU?oc=5",
-        "summary": "Trimble Sells Transportation & Logistics Segment Supply Chain Digital Trimble Sells Transportation & Logistics Segment - Supply Chain Digital",
-        "published": "Thu, 17 Dec 2026 15:58:44 GMT",
-        "published_kst": "2026-12-18T00:58:44+09:00",
+        "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package - Crude Oil Prices Today | OilPrice.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWljUVh2aW8xaFBHTV83dG1HSWtkT2tUZkI3c0NhSXFRZmp2dEExdVBKN1FHbmVyMFc0OE9HblpPX0ZfV1h0cFR2ZVRmUzk2ZXdrSWphbF9SQmd6d2otOUxnTFpuYmNkeUF4clN0WEE5cXVLWmczRkhqMlAxMGZDYUVPbTVERF80OXJubzl1bGdha2xsbjc4a3JjT19fOHhPQUM2bFBHbzZwNHFzT1NwcWF2ZnVuZlFOZDU5YWRMd0_SAcYBQVVfeXFMTmZZai0xODYtcElKdWFfb1ZkeGhTY01zRHpHXy1jZnRzNEE0eVhGSm44WDhLel9LeUU3UHVXOXNQQkNxNGt1eHVKQnJrdVdfVzJocHhRMkIwVVQtXzB5S2YzaWwtRkhQVExUUEpnVTN1Q1BVa21UZnV1NkkzWWlNaE5nYnRMS0hGYkE2OFRjOG90dVBvOEVjTGNIdnktVU9RVkt5aVNFTVkxWlN2ZGZib01KVVpqczhXSUtFXzhxSUJReGxXQ2VR?oc=5",
+        "summary": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package Crude Oil Prices Today | OilPrice.com EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package - Crude Oil Prices Today | OilPrice.com",
+        "published": "Thu, 17 Dec 2026 17:30:00 GMT",
+        "published_kst": "2026-12-18T02:30:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Truflo Marine and Babcock Sign Naval Supply Chain MOU - Canadian Defence Review",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk5JSkkwVnlia0x1em5yeHh2QUljYkRoMFpzcDJlYlRkdXlqeWJ3QjNvcldjdm5iZmotV3ZzVkJ0ZXVqWEZrOG9QU2pBcDBYaEhwZE16QV9zMG1TTU9VTlBobE9XSUN5Yl9yR2h2bzlBWEZOWm03SDRpNU85R2pDQ1hZYVktNUc4SndjUHRfU3dEQQ?oc=5",
-        "summary": "Truflo Marine and Babcock Sign Naval Supply Chain MOU Canadian Defence Review Truflo Marine and Babcock Sign Naval Supply Chain MOU - Canadian Defence Review",
-        "published": "Thu, 17 Dec 2026 15:50:54 GMT",
-        "published_kst": "2026-12-18T00:50:54+09:00",
+        "title": "Sanctions Are the US’s Silent Forever War - Truthout",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OdWYxOHBCeWtvbGVUUE0tUXNHb3BQQTl3Qng5MkpDZW5SNnU3alE3V2dwcWd2U3p4TWp2UjZCVFRpZDdVanpQdmJRbzNNMkRQVm1xOS1OQjhJVVpjX3RKWXBqbEFSUHpSbGZwdVhrYlJoYkJIbnRjRF9TOA?oc=5",
+        "summary": "Sanctions Are the US’s Silent Forever War Truthout Sanctions Are the US’s Silent Forever War - Truthout",
+        "published": "Thu, 17 Dec 2026 17:29:34 GMT",
+        "published_kst": "2026-12-18T02:29:34+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+        "summary": "Sanctions The New York Times How Iran Uses Billions in Gold to Evade U.S. How Iran Uses Billions in Gold to Evade U.S.",
+        "published": "Thu, 17 Dec 2026 17:17:26 GMT",
+        "published_kst": "2026-12-18T02:17:26+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Congress passes bill banning Chinese vehicles in U.S., sends to Trump / [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 한국경제 [단독] 현대해상·한화손보 '배당 족쇄' 풀린다 - 한국경제 / 2026’s top supply chain executive hires Supply Chain Dive 2026’s top supply chain executive hires - Supply Chain Dive",
+  "wrap_summary": "US House Democrats unveil AI Bill of Rights for 120th Congress IAPP US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP / 트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\" 조선일보 트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\" - 조선일보 / EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package Crude Oil Prices Today | OilPrice.com EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package - Crude Oil Prices Today | OilPrice.com",
   "invest_summary": ""
 }
