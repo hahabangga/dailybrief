@@ -1,72 +1,74 @@
 {
-  "date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T11:05:18Z",
-  "cutoff_kst": "2026-12-19T20:05:00+09:00",
+  "date": "2026-12-20",
+  "generated_at_utc": "2026-12-19T15:25:29Z",
+  "cutoff_kst": "2026-12-20T00:25:00+09:00",
   "regions": {
     "us": [
-      {
-        "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout - CNN",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TeUkwZ29WeFVPMXBjajlSdVdMcDc1R2wySmxqeGI2aWRZcURxR3dLWVdGZjRSTUFrZnNyNUVxS1JxMTdWc2RnbVlwcmd6cVZKU2tvM0RXUUd0alR2UVB3dnFLRzhVMVdOcWctdTVJX1AtOW96dW9HM3ZTRQ?oc=5",
-        "summary": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout CNN Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout - CNN",
-        "published": "Sat, 19 Dec 2026 10:00:21 GMT",
-        "published_kst": "2026-12-19T19:00:21+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
       {
         "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
         "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
         "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-        "published": "Sat, 19 Dec 2026 09:46:52 GMT",
-        "published_kst": "2026-12-19T18:46:52+09:00",
+        "published": "Sat, 19 Dec 2026 14:59:19 GMT",
+        "published_kst": "2026-12-19T23:59:19+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. President Trump attends a healthcare affordability event at the White House in Washington, DC - The Daily News | Texas' Oldest Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRFZfNUJsaVNpTzhUeS1OQnZ2VHNpc3lTX05PVEZESGpNVDNMZ3A5X0ZqWkZ6NmFORm9uV1dFdGd4T3c1Mi1Sei11OXR6eUNUTVBUVWFUU0pKdW1yWFFKWnBWaW9kLTNOODFyZmlrdFZuSURYT2RnT19WZG9pVUdMbDIwcFJfY3NhZmNMa0VrdUVqcENjMEdfaHJkZGtJT3p2MmNfS3dQb2YtQUtsZXZfbS01MHFXUlQtRE5jSkhsOXFyd3g0RjgyMTJXWmJpRXd2MEZKamxXOWJIZDl3UFhkaU9vc1ltT3o0VkpleXd3WmM0MDBlUXlKaXFoTUUya19ucUkwRVF5dmVpem0wOFNpSzYwSHc?oc=5",
-        "summary": "President Trump attends a healthcare affordability event at the White House in Washington, DC The Daily News | Texas' Oldest Newspaper U.S.",
-        "published": "Sat, 19 Dec 2026 09:05:15 GMT",
-        "published_kst": "2026-12-19T18:05:15+09:00",
+        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "published": "Sat, 19 Dec 2026 14:30:01 GMT",
+        "published_kst": "2026-12-19T23:30:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
+        "summary": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale Al Jazeera Trump White House accused of ‘bypassing Congress’ on Israel arms sale - Al Jazeera",
+        "published": "Sat, 19 Dec 2026 14:03:45 GMT",
+        "published_kst": "2026-12-19T23:03:45+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-        "summary": "Mounting evidence suggests they're right Reuters Young people fear AI is taking their jobs. Young people fear AI is taking their jobs.",
-        "published": "Sat, 19 Dec 2026 09:00:32 GMT",
-        "published_kst": "2026-12-19T18:00:32+09:00",
+        "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+        "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+        "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would. Gen Zers nearing 30 feel ready to grow up.",
+        "published": "Sat, 19 Dec 2026 13:10:02 GMT",
+        "published_kst": "2026-12-19T22:10:02+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUhtdDRuZ2tSQU82dFNNbVV0ZXhwbmJ2ZXlnRmtfZ0NYck9JeU94OC02dVVQMmVncXE4VHY1TEdmODAyU0E1dWZCSTNDSUlYYl9iNTduaUwyVXZXeG5vMmJ1VE1pREozVFRpdkM0WFI0Mi1SR29RZmd2WVJtQWVXZ3VwNzZacEZHcFVBV0ZORm56dGVaRjJVM0JIZUpCcUFK?oc=5",
+        "summary": "The Guardian With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it?",
+        "published": "Sat, 19 Dec 2026 12:31:00 GMT",
+        "published_kst": "2026-12-19T21:31:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-        "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-        "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors. Countries are racing to build small nuclear reactors.",
-        "published": "Sat, 19 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-19T15:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-        "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-        "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-        "published": "Sat, 19 Dec 2026 04:28:46 GMT",
-        "published_kst": "2026-12-19T13:28:46+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
+        "title": "Vance faces his biggest stage yet as he weighs 2028 White House run - Politico",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemEyTGowWkdDdFJhd1RzeS1WdjZzWi1pZFVoUkc4bkZLUm5QOGx1RHc3SXdhZXhTZmZ0ODRTbWxyVmdocl9JUW5GcDgtUUZtbERlSzYtMGRUMDR5MllveW1zOGdGek02bW1pX3F1c19XdGdBLUdzQVNoZHRmTFVTeFYtakwtZw?oc=5",
+        "summary": "Vance faces his biggest stage yet as he weighs 2028 White House run Politico Vance faces his biggest stage yet as he weighs 2028 White House run - Politico",
+        "published": "Sat, 19 Dec 2026 12:00:00 GMT",
+        "published_kst": "2026-12-19T21:00:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2028"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
@@ -84,22 +86,22 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xNzRWb0YyLXE2NHA1UF9SQi1tdV84bDRmanpGLXdXc2p4NU5xWTFEYlhzOW5lWE53SGJWWjhxNFowcGdTVmFuUURmSFNsTHF0d3RyRXQwR2xHUQ?oc=5",
-        "summary": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 한국경제 퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 - 한국경제",
-        "published": "Sat, 19 Dec 2026 09:13:02 GMT",
-        "published_kst": "2026-12-19T18:13:02+09:00",
+        "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5",
+        "summary": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] 한국경제 코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제",
+        "published": "Sat, 19 Dec 2026 07:27:59 GMT",
+        "published_kst": "2026-12-19T16:27:59+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5",
-        "summary": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] 한국경제 코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제",
-        "published": "Sat, 19 Dec 2026 07:27:59 GMT",
-        "published_kst": "2026-12-19T16:27:59+09:00",
+        "title": "박대현 도의원, ‘한국청년의정 대상’ 의정최우수상 받아 - 참뉴스",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YXRLcmw5b2J4Y0VBU1ZtbFJBdXRLVmtfRzBfTjNuSFlQVFUzM3lCaTJ3d0N2YjFkUXNHeEJ4dTJ1VjdxTXVQTldMUDlxVEVRaTM4ZS1MQU1qMkhsREE0ano2U2VCSXZTRUlZ?oc=5",
+        "summary": "박대현 도의원, ‘한국청년의정 대상’ 의정최우수상 받아 참뉴스 박대현 도의원, ‘한국청년의정 대상’ 의정최우수상 받아 - 참뉴스",
+        "published": "Sat, 19 Dec 2026 05:45:37 GMT",
+        "published_kst": "2026-12-19T14:45:37+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -119,6 +121,17 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
+        "title": "U.S. Iran Oil Sanctions Add Firms and Set a Wind-Down Deadline - CEOWORLD magazine",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXlFcEkxUVljYzAzSDh0ZUZMWlFYZTVPbjhIYlF3M0lpM0Q4TnNNNkg4bkczV256NUpfMXFfdXJYRmR3eVJTNlh3bHduSWRDdTBKcTdhd3RoVWNhUHp0SURTQUlLUXh6UVg1T3E1U0ZZVmR6SjEzYWFpYUZvaUR5a1NEM2wzLTN2dy1fMFl2OF9nQ1ZDQXQ4WENR?oc=5",
+        "summary": "Iran Oil Sanctions Add Firms and Set a Wind-Down Deadline CEOWORLD magazine U.S.",
+        "published": "Sat, 19 Dec 2026 07:45:57 GMT",
+        "published_kst": "2026-12-19T16:45:57+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
         "title": "U.S. tightens Iran oil sanctions as Hormuz disruptions threaten Gulf recovery - PrimeXBT",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFRYeGRCcjZ2OC1FSXBtZ04wWkJqZXlCS3JYYVoxU2kzNl80TzdXYjBBR1F6R1Jqc2FFbXF2elJvbEQxN2VNUTM0RndQV18zWi1YRkxRUUVYaXA1WkZhampFam0yMGJ5dWJwRk5pTExEcGxsc2xtQnA1c29RZ254X0xVQ3h1blBXVEVPOFhQdXI3cXZCZ2IxblhmbkZPN0JRUV9OVUFR?oc=5",
         "summary": "tightens Iran oil sanctions as Hormuz disruptions threaten Gulf recovery PrimeXBT U.S.",
@@ -128,20 +141,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions - Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVFwR0RId19pU2tGOEhqZkdIZUpFNkxMUUgzN1ZKWlRPcWlTQXdxc3hhejBnbEVVS2ctMTJxeTVlR1loNDB5am91a01zVm9zck5yZDZ5bjdDUHJFVHUyX3lrc3hISk1zMWw4RWNOUFhpSlpLOThZOUM5dnE3dHRnSmJ1RlFObmdPRFF0aGo5dzdzdHBTak9adWU3ZFdtN21Jb2pXek4yeG5LOFlvV2pEMFVxWQ?oc=5",
-        "summary": "tightens oil sanctions Investing.com Iran war threatens Gulf recovery as U.S. Iran war threatens Gulf recovery as U.S.",
-        "published": "Sat, 19 Dec 2026 06:46:12 GMT",
-        "published_kst": "2026-12-19T15:46:12+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout CNN Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout - CNN / 황해시론｜마러라고에 없었던 대한민국 국회 OBC 뉴스 황해시론｜마러라고에 없었던 대한민국 국회 - OBC 뉴스 / Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories Supply Chain Digital Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories - Supply Chain Digital",
+  "wrap_summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI / 황해시론｜마러라고에 없었던 대한민국 국회 OBC 뉴스 황해시론｜마러라고에 없었던 대한민국 국회 - OBC 뉴스 / Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories Supply Chain Digital Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories - Supply Chain Digital",
   "invest_summary": ""
 }
