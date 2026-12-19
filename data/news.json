@@ -1,19 +1,50 @@
 {
   "date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T07:08:37Z",
-  "cutoff_kst": "2026-12-19T16:08:00+09:00",
+  "generated_at_utc": "2026-12-19T11:05:18Z",
+  "cutoff_kst": "2026-12-19T20:05:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Caroline Wren, an organizer of the rally on Jan. 6, 2021, is joining the White House as a senior adviser. Chief of Staff Stephen Miller hired her on the recommendation of Stephen Bannon, President Trump’s former campaign chief and strategist. https://wapo.st/4ABdTJl - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd1JObmRhb1VveUhhblNRS2UycWJoZTdIWUt6QjZqZlgzYlNJaGZoUjJvdUJmVVZZRVlGUzFaQURBWE8yblhXNEtfRUdrV2R6dWlEMmxKMHdIMnVUTlcydHk3UU9EV3NOOEFLZVJTdUZrM0RwT2NXUTBqeWVQTUlDS0d6M1hEN2FOYUVYOGV1RkE1QXRtc1RpUkVkMm01aWFUbEo2cVRlMTNCYnlURTFmZUtCNVdYb052ZFlkSExZRTZWbkloRGxyZjFWYVotRGdJWC1JNy1aWExDZW1Vemc?oc=5",
-        "summary": "Chief of Staff Stephen Miller hired her on the recommendation of Stephen Bannon, President Trump’s former campaign chief and strategist. https://wapo.st/4ABdTJl Facebook Caroline Wren, an organizer of the rally on Jan.",
-        "published": "Sat, 19 Dec 2026 07:00:04 GMT",
-        "published_kst": "2026-12-19T16:00:04+09:00",
+        "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout - CNN",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TeUkwZ29WeFVPMXBjajlSdVdMcDc1R2wySmxqeGI2aWRZcURxR3dLWVdGZjRSTUFrZnNyNUVxS1JxMTdWc2RnbVlwcmd6cVZKU2tvM0RXUUd0alR2UVB3dnFLRzhVMVdOcWctdTVJX1AtOW96dW9HM3ZTRQ?oc=5",
+        "summary": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout CNN Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout - CNN",
+        "published": "Sat, 19 Dec 2026 10:00:21 GMT",
+        "published_kst": "2026-12-19T19:00:21+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2021"
-        ],
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+        "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+        "published": "Sat, 19 Dec 2026 09:46:52 GMT",
+        "published_kst": "2026-12-19T18:46:52+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "U.S. President Trump attends a healthcare affordability event at the White House in Washington, DC - The Daily News | Texas' Oldest Newspaper",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRFZfNUJsaVNpTzhUeS1OQnZ2VHNpc3lTX05PVEZESGpNVDNMZ3A5X0ZqWkZ6NmFORm9uV1dFdGd4T3c1Mi1Sei11OXR6eUNUTVBUVWFUU0pKdW1yWFFKWnBWaW9kLTNOODFyZmlrdFZuSURYT2RnT19WZG9pVUdMbDIwcFJfY3NhZmNMa0VrdUVqcENjMEdfaHJkZGtJT3p2MmNfS3dQb2YtQUtsZXZfbS01MHFXUlQtRE5jSkhsOXFyd3g0RjgyMTJXWmJpRXd2MEZKamxXOWJIZDl3UFhkaU9vc1ltT3o0VkpleXd3WmM0MDBlUXlKaXFoTUUya19ucUkwRVF5dmVpem0wOFNpSzYwSHc?oc=5",
+        "summary": "President Trump attends a healthcare affordability event at the White House in Washington, DC The Daily News | Texas' Oldest Newspaper U.S.",
+        "published": "Sat, 19 Dec 2026 09:05:15 GMT",
+        "published_kst": "2026-12-19T18:05:15+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+        "summary": "Mounting evidence suggests they're right Reuters Young people fear AI is taking their jobs. Young people fear AI is taking their jobs.",
+        "published": "Sat, 19 Dec 2026 09:00:32 GMT",
+        "published_kst": "2026-12-19T18:00:32+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -29,28 +60,6 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUhtdDRuZ2tSQU82dFNNbVV0ZXhwbmJ2ZXlnRmtfZ0NYck9JeU94OC02dVVQMmVncXE4VHY1TEdmODAyU0E1dWZCSTNDSUlYYl9iNTduaUwyVXZXeG5vMmJ1VE1pREozVFRpdkM0WFI0Mi1SR29RZmd2WVJtQWVXZ3VwNzZacEZHcFVBV0ZORm56dGVaRjJVM0JIZUpCcUFK?oc=5",
-        "summary": "The Guardian With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it?",
-        "published": "Sat, 19 Dec 2026 06:00:00 GMT",
-        "published_kst": "2026-12-19T15:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "A look inside the Rhode Island factory that creates the White House ornament - chronicleonline.com",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORTV1OGZUQy1KSm1UUDFxeElGdVdxRFViSzJNN1pZS3lQajVfdzlhRGRDQzNHNmR3V0xqLVBkb05xVmVpRmxZNEtuYUlFOTgycEN6M0VvempOS1RNM3hrMHhTQ3NwVHlmUm1SVFcxRzZjSUxUMS1xdUV3emVJWE4yQVVXZjJxT2U1djBraUhObzVCaFRSUzNzeF9fYThsY281UHZsWkpndlprZlZpdTlIenF0TUtBNG5Eb016R21aamFBSEhmY1ltQnQ3bWViTXE0bk9jeURsQ045Wkd2cHBzV25reHo2TG9aZjMxalI1Zzl6S0xaOVcwbGl5TlFua212NGc?oc=5",
-        "summary": "A look inside the Rhode Island factory that creates the White House ornament chronicleonline.com A look inside the Rhode Island factory that creates the White House ornament - chronicleonline.com",
-        "published": "Sat, 19 Dec 2026 05:14:26 GMT",
-        "published_kst": "2026-12-19T14:14:26+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
         "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
         "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
         "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -60,48 +69,37 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-        "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-        "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street. Jim Cramer’s guide to investing: two lessons every investor should learn",
-        "published": "Fri, 18 Dec 2026 23:14:06 GMT",
-        "published_kst": "2026-12-19T08:14:06+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zYThMUmNacjdUM3NtTG1TRktDYzZEdERfVlhyVjdOU2FFZG9ROHM3TkNMWF9aNC1iWFFUUTNQaUtHZGZNNEZiNlg1SWR1UVRTeUZ2Q2ZFM3pqdw?oc=5",
-        "summary": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고 한국경제 \"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고 - 한국경제",
-        "published": "Sat, 19 Dec 2026 06:04:07 GMT",
-        "published_kst": "2026-12-19T15:04:07+09:00",
+        "title": "황해시론｜마러라고에 없었던 대한민국 국회 - OBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xSHRHVEFFelJCZkhua3hfMXNnX2tndGNaa2oxZXUyQ3NQUEd0QXVHWkJCcE9wZ1pjOTVsN3dXRkxvZDR1M2RhMVJ3NjFUUTZLcTVBVVpmQ01MQU1MemZPRGV2NXJmZnFHOUE?oc=5",
+        "summary": "황해시론｜마러라고에 없었던 대한민국 국회 OBC 뉴스 황해시론｜마러라고에 없었던 대한민국 국회 - OBC 뉴스",
+        "published": "Sat, 19 Dec 2026 09:20:58 GMT",
+        "published_kst": "2026-12-19T18:20:58+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JbExrTTMxY2t5dDdFaDZxUVpVOGIxRzdmOWwtSmlqZ2E1dXF3SFVVT3BJbkxmTUd0VnB4RFJnYi1lQWhOTzFOcG9QNm1Dd2ZFamgwSkJFQXU1dw?oc=5",
-        "summary": "아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인] 한국경제 아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인] - 한국경제",
-        "published": "Sat, 19 Dec 2026 06:00:02 GMT",
-        "published_kst": "2026-12-19T15:00:02+09:00",
+        "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xNzRWb0YyLXE2NHA1UF9SQi1tdV84bDRmanpGLXdXc2p4NU5xWTFEYlhzOW5lWE53SGJWWjhxNFowcGdTVmFuUURmSFNsTHF0d3RyRXQwR2xHUQ?oc=5",
+        "summary": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 한국경제 퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 - 한국경제",
+        "published": "Sat, 19 Dec 2026 09:13:02 GMT",
+        "published_kst": "2026-12-19T18:13:02+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "박대현 도의원, ‘한국청년의정 대상’ 의정최우수상 받아 - 참뉴스",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YXRLcmw5b2J4Y0VBU1ZtbFJBdXRLVmtfRzBfTjNuSFlQVFUzM3lCaTJ3d0N2YjFkUXNHeEJ4dTJ1VjdxTXVQTldMUDlxVEVRaTM4ZS1MQU1qMkhsREE0ano2U2VCSXZTRUlZ?oc=5",
-        "summary": "박대현 도의원, ‘한국청년의정 대상’ 의정최우수상 받아 참뉴스 박대현 도의원, ‘한국청년의정 대상’ 의정최우수상 받아 - 참뉴스",
-        "published": "Sat, 19 Dec 2026 05:45:37 GMT",
-        "published_kst": "2026-12-19T14:45:37+09:00",
+        "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5",
+        "summary": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] 한국경제 코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제",
+        "published": "Sat, 19 Dec 2026 07:27:59 GMT",
+        "published_kst": "2026-12-19T16:27:59+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -109,6 +107,28 @@
       }
     ],
     "world": [
+      {
+        "title": "Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXRVaGkydkRJMjNFRDlwMEFPMVVVTlBKa0RiYmdzU0lER1NzVDkyWEFKcnRLTWs5S3JLM2dCVkswZXhITXBiZ2R0SDJFbVg0SEJJamptQUZFckJYLWxPdjdlRzUzWVB2Y1hWSnZGME1MS0NSa0tEVDJOTVBZRnVmVmpQd1dndi1MWEktMm9KNnBrU1VCQnh3?oc=5",
+        "summary": "Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories Supply Chain Digital Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories - Supply Chain Digital",
+        "published": "Sat, 19 Dec 2026 08:30:00 GMT",
+        "published_kst": "2026-12-19T17:30:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "U.S. tightens Iran oil sanctions as Hormuz disruptions threaten Gulf recovery - PrimeXBT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFRYeGRCcjZ2OC1FSXBtZ04wWkJqZXlCS3JYYVoxU2kzNl80TzdXYjBBR1F6R1Jqc2FFbXF2elJvbEQxN2VNUTM0RndQV18zWi1YRkxRUUVYaXA1WkZhampFam0yMGJ5dWJwRk5pTExEcGxsc2xtQnA1c29RZ254X0xVQ3h1blBXVEVPOFhQdXI3cXZCZ2IxblhmbkZPN0JRUV9OVUFR?oc=5",
+        "summary": "tightens Iran oil sanctions as Hormuz disruptions threaten Gulf recovery PrimeXBT U.S.",
+        "published": "Sat, 19 Dec 2026 07:02:02 GMT",
+        "published_kst": "2026-12-19T16:02:02+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions - Investing.com",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVFwR0RId19pU2tGOEhqZkdIZUpFNkxMUUgzN1ZKWlRPcWlTQXdxc3hhejBnbEVVS2ctMTJxeTVlR1loNDB5am91a01zVm9zck5yZDZ5bjdDUHJFVHUyX3lrc3hISk1zMWw4RWNOUFhpSlpLOThZOUM5dnE3dHRnSmJ1RlFObmdPRFF0aGo5dzdzdHBTak9adWU3ZFdtN21Jb2pXek4yeG5LOFlvV2pEMFVxWQ?oc=5",
@@ -119,31 +139,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "U.S. Iran Oil Sanctions Add Firms and Set a Wind-Down Deadline - CEOWORLD magazine",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXlFcEkxUVljYzAzSDh0ZUZMWlFYZTVPbjhIYlF3M0lpM0Q4TnNNNkg4bkczV256NUpfMXFfdXJYRmR3eVJTNlh3bHduSWRDdTBKcTdhd3RoVWNhUHp0SURTQUlLUXh6UVg1T3E1U0ZZVmR6SjEzYWFpYUZvaUR5a1NEM2wzLTN2dy1fMFl2OF9nQ1ZDQXQ4WENR?oc=5",
-        "summary": "Iran Oil Sanctions Add Firms and Set a Wind-Down Deadline CEOWORLD magazine U.S.",
-        "published": "Sat, 19 Dec 2026 05:49:58 GMT",
-        "published_kst": "2026-12-19T14:49:58+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "EXPLAINED | US sanctions two Indian firms over Iranian oil trade. How can Washington punish businesses in India? - Open Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeHg2bkJZMWdtR0dCcFRYZUxzR3FDekhkU21xQmJKbGJzTkJMM1o5Sm5ReFVIUDZqR2FpN1FSNjlCbFB6Y01jakd2M3Vfc0xxRmZNVnNPVlV5UW1zejRZMEpTb0FHOXZYVXFlbEQxM1JoWnB0WDNMczRSQkNLLTFESHZkVTl4d09QNGNwQmRCUmU5akVvTk42R2ZaUW1vbXpkRHhSRE93a0Q4VDdQbWgya2FMRkZIX2RjQXJMWnRZc0NtdzVhYzNUSTh1MHRnRDEyczFqbmYxWHpNQQ?oc=5",
-        "summary": "Open Magazine EXPLAINED | US sanctions two Indian firms over Iranian oil trade. How can Washington punish businesses in India?",
-        "published": "Sat, 19 Dec 2026 03:22:02 GMT",
-        "published_kst": "2026-12-19T12:22:02+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Chief of Staff Stephen Miller hired her on the recommendation of Stephen Bannon, President Trump’s former campaign chief and strategist. https://wapo.st/4ABdTJl Facebook Caroline Wren, an organizer of the rally on Jan. / \"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고 한국경제 \"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고 - 한국경제 / tightens oil sanctions Investing.com Iran war threatens Gulf recovery as U.S. Iran war threatens Gulf recovery as U.S.",
+  "wrap_summary": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout CNN Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout - CNN / 황해시론｜마러라고에 없었던 대한민국 국회 OBC 뉴스 황해시론｜마러라고에 없었던 대한민국 국회 - OBC 뉴스 / Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories Supply Chain Digital Ferrero, PepsiCo & Diageo: Top Five Supply Chain Stories - Supply Chain Digital",
   "invest_summary": ""
 }
