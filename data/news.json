@@ -1,70 +1,72 @@
 {
-  "date": "2026-12-20",
-  "generated_at_utc": "2026-12-20T11:15:20Z",
-  "cutoff_kst": "2026-12-20T20:15:00+09:00",
+  "date": "2026-12-21",
+  "generated_at_utc": "2026-12-20T15:36:44Z",
+  "cutoff_kst": "2026-12-21T00:36:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "White House Ornament - What's Up Newp",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ3lYREJlX0FyMDRGYlZDY0VBdEtYMUNOdFpSMV9EWVZweUl2Nlg4RjBQeDE0ZjRFSURIWGJ5UnNSTUdRN21pWjc1LTMxWDlSUGFmSDh6Vy1tZjNGYU1jMXNWMEZGU1Y4NnNLTGFDWnR0bTUzZmV6MXFUU1hBeEhTOEI4bXFremRaM29uS0NHT3dyclItdGpfcU5zaVBhZGxLemFyR1dUUW92bEQxa2tPNE85ck5FMmJEOG9pUWNVdEJSSFIzTlRqMnF3?oc=5",
-        "summary": "White House Ornament What's Up Newp White House Ornament - What's Up Newp",
-        "published": "Sun, 20 Dec 2026 10:51:29 GMT",
-        "published_kst": "2026-12-20T19:51:29+09:00",
+        "title": "Can JD Vance beat the boos for a successful White House run in 2028? - The Times",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGtRNk1EVl9ndXdkWWUzaGJFR3oteWw4Z2xNRTgtX3NvbEdXdzkySGJoTDZPU0hqWlFiS0FBZ1dRR2ZHYUxfVlpUQlQ1MHBscWczaENDWjJncnFQQzN2ZDh1Y3g5eW13WUx5MEJjeDdFNmpoTEJEZkJNcGhUbDR0bF9BVXVfN2hyY1JkajVKd05aUjZhOVA0MVdEenJEQy1u?oc=5",
+        "summary": "The Times Can JD Vance beat the boos for a successful White House run in 2028?",
+        "published": "Sun, 20 Dec 2026 14:39:00 GMT",
+        "published_kst": "2026-12-20T23:39:00+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2028"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts - BusinessLine",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTmRXaHFiOXNGQ05OX1NoejRSNjNPWUNMMm9zRUFRNzJxb3Z2RkdUa0d2T1pVRDRqNVM0ZzRYbzRnR1A4QnByZVhyX0ZVRUNGNDYtc3NPSjRVQzBpNWMxV25Ubnd0Mlg3T2t1ZGs1ZEFKbGV1TUQ5cTZxVWlMZDJ5aWZrd2FxZ2hBRmM2dDdudmt3NktqZFVKSEZfOEEyTUF3bUVNT01VVGZWRVY5YzI4cE9vaFJFQUNNN1BsZ29hNTc5YS04T3lGS1JUakljc0UtM2swRW9ZREJFdWR0WmpvTDJjVdIB6gFBVV95cUxOWDhpNnhmc0Y5elRzS0IyME0wZWNkQzRPeUdnRXZUZDBlVmdRakdzZl9KSVI5Y25Tck00bHhZcVZhdDVCb1o4djg0Zi0tSHZjUTJLT2JoaHhUOWtQaUpISmVRd21zSjVWZ0hkSmNYblZuWWhQVUxoTXYxd0FOd2ZlZHRpSGx6eDRodS1NVUVOMWVsRThFeXY5eDk0OVdINWdqa2pEd2hZLWNkR3Z6WU80TzZ6eUdBS1p4bV8wVHJLdnRBSGJGN1hESFVwYjRNU1AwQTJrYVBMME9hZ0FtZzlsdmNGNFlveVR2WkE?oc=5",
-        "summary": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts BusinessLine Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts - BusinessLine",
-        "published": "Sun, 20 Dec 2026 09:50:05 GMT",
-        "published_kst": "2026-12-20T18:50:05+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump Country Democrats will change the House — and the party - CNN",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkFjeTByUVhCMXZVUVBUZ1haYjNSWmJSVmw5elI2UlIzZkItWFZwSGpaSExteUgtekdDM3Q2TjlWSkJvcnh4SzNDZ2wzQi1YbEYyWjl3bVVEQnNLQnRTem44X3gxdFJWVkkxb1V1Z0RWYlRRaDFRSUx3d2hvekhVZXRoNldBejhX?oc=5",
-        "summary": "Trump Country Democrats will change the House — and the party CNN Trump Country Democrats will change the House — and the party - CNN",
-        "published": "Sun, 20 Dec 2026 09:00:21 GMT",
-        "published_kst": "2026-12-20T18:00:21+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-        "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-        "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling. From market rout to rally: How we navigated Wall Street's wild week in stocks",
-        "published": "Sat, 19 Dec 2026 18:19:58 GMT",
-        "published_kst": "2026-12-20T03:19:58+09:00",
+        "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+        "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+        "summary": "31 is the deadline to sign up for a bigger federal student loan autopay discount. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+        "published": "Sun, 20 Dec 2026 14:30:01 GMT",
+        "published_kst": "2026-12-20T23:30:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-        "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-        "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes. You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-        "published": "Sat, 19 Dec 2026 15:30:01 GMT",
-        "published_kst": "2026-12-20T00:30:01+09:00",
+        "title": "Short-term renewal of foreign data collection powers cleared - Roll Call",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0VmdTlTc1lvdUhfcjFMdmVfbmdFMmVMa1pDZEVWdVNPZUZuRlUwa3NEQnpFcHF4NEtwM1hnTmE3S2VTbmg3QTZwazdoQk5MbnhTVkU0OEN1NDF5cGE2Nm5LX0lWN0QxRlZlQVluMkZHaGdaaDZjY0w5RVBOcWNhdkNYd1VYSzB4RWlVc2oxcTIycEllRFAzTDdONA?oc=5",
+        "summary": "Short-term renewal of foreign data collection powers cleared Roll Call Short-term renewal of foreign data collection powers cleared - Roll Call",
+        "published": "Sun, 20 Dec 2026 14:20:49 GMT",
+        "published_kst": "2026-12-20T23:20:49+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Week Ahead-​​​​​​​China rates, US inflation test thin holiday markets - The Standard (HK)",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkhCWm9INEIxVDJuN2hWVWlIWW81N0ZfOTd2S0hZbkZHd3VTS3VqQW9pSGxOMGMyamtyUzhjc1M3dERxazJ4ZGV3UmdNbEpPdTQxUXVQT0hEVWQtOHVfaVhYdE5iYXFaa3lheEFId0F4bzJsaWlBSjBaQTRxRFlpSlI5MUMxb0p4U2FIVm5hN3dSeEoxQmVxU2FCc0FNeEVQN3REdzJRNW9PLUVEQ2RVeFZ6OGNPdw?oc=5",
+        "summary": "Week Ahead-​​​​​​​China rates, US inflation test thin holiday markets The Standard (HK) Week Ahead-​​​​​​​China rates, US inflation test thin holiday markets - The Standard (HK)",
+        "published": "Sun, 20 Dec 2026 14:08:17 GMT",
+        "published_kst": "2026-12-20T23:08:17+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+        "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+        "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+        "published": "Sun, 20 Dec 2026 14:00:01 GMT",
+        "published_kst": "2026-12-20T23:00:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-        "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-        "published": "Sat, 19 Dec 2026 14:59:19 GMT",
-        "published_kst": "2026-12-19T23:59:19+09:00",
+        "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+        "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+        "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah. Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+        "published": "Sun, 20 Dec 2026 13:26:34 GMT",
+        "published_kst": "2026-12-20T22:26:34+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -73,41 +75,78 @@
     ],
     "kr": [
       {
-        "title": "이재명 대통령, 청와대·국회·한국은행까지 이전 재확인 - 데일리메이커",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzcWJyWU1tdEVXalpld0w5VW1jaEdIajR0U0FjeUNMU2hIdk5HdTlGSWFwMFpHWWRkQXZ1aHhSUVB5dnBxc0FHNWlweTdndzV6bzVIbUhOSE8zbTVvRlNNOFpVQlo1dw?oc=5",
-        "summary": "이재명 대통령, 청와대·국회·한국은행까지 이전 재확인 데일리메이커 이재명 대통령, 청와대·국회·한국은행까지 이전 재확인 - 데일리메이커",
-        "published": "Sun, 20 Dec 2026 11:06:52 GMT",
-        "published_kst": "2026-12-20T20:06:52+09:00",
+        "title": "[단독] LG, 인스타그램 전용칩 개발 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNkFRVGZmb1l5c0JOR2Rlb2V6QXJMeDF5a2tJUmstN0pZR2o1TFcteGpnRWZSQnc3QURPblI0cG9WVEVkLWc2LUlnS2RPdmdsN2x6OU1VQUdqQQ?oc=5",
+        "summary": "[단독] LG, 인스타그램 전용칩 개발 한국경제 [단독] LG, 인스타그램 전용칩 개발 - 한국경제",
+        "published": "Sun, 20 Dec 2026 15:09:00 GMT",
+        "published_kst": "2026-12-21T00:09:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "방위비 1.5조 내는데 \"한국 공짜\"…트럼프 주장 따져보니 - JTBC",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nTzZRSkc0TUZRMnJNOExsZEZLRV9CQXkxeVl3bzFJVUptajF3amxyUkdwclBscEd5VExMMm9Rc1ozYjU2eVhjWEE3STJGOXBtUVpONA?oc=5",
-        "summary": "방위비 1.5조 내는데 \"한국 공짜\"…트럼프 주장 따져보니 JTBC 방위비 1.5조 내는데 \"한국 공짜\"…트럼프 주장 따져보니 - JTBC",
-        "published": "Sun, 20 Dec 2026 09:45:00 GMT",
-        "published_kst": "2026-12-20T18:45:00+09:00",
+        "title": "지분 60% 있어도 의결권 3%…'합산 3%룰'에 대주주 비상 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yRi1fbnMzQzNlV2tkSzdkX1lQaTJSNXB4Rnc3cnVXOTZQamdQZ2JGY3lTU1FIMEhUaFYxTzg4RmZvdHV0ZHk5QXBfT25MTnVXTndsdXVqZkRvUQ?oc=5",
+        "summary": "지분 60% 있어도 의결권 3%…'합산 3%룰'에 대주주 비상 한국경제 지분 60% 있어도 의결권 3%…'합산 3%룰'에 대주주 비상 - 한국경제",
+        "published": "Sun, 20 Dec 2026 15:03:00 GMT",
+        "published_kst": "2026-12-21T00:03:00+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "60%",
+          "3%"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[경제인칼럼] 대한민국 수출 1조 달러 달성과 경남 수출의 과제- 주동필(한국무역협회 경남지역본부장) - 경남신문",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fbXZXeXFyYmx4QUViMkk2cHNIbzBGTHVfTGFvQmF4VS1pR0k4TW9TSklXU2x1OE93WXhDQnJ2YjNjbVdrSFJjWENNRVJnajNJMDk2MEN5RVFmZw?oc=5",
-        "summary": "[경제인칼럼] 대한민국 수출 1조 달러 달성과 경남 수출의 과제- 주동필(한국무역협회 경남지역본부장) 경남신문 [경제인칼럼] 대한민국 수출 1조 달러 달성과 경남 수출의 과제- 주동필(한국무역협회 경남지역본부장) - 경남신문",
-        "published": "Sun, 20 Dec 2026 09:41:59 GMT",
-        "published_kst": "2026-12-20T18:41:59+09:00",
+        "title": "美, 한국·일본·대만 등 47곳 수출통제 명단에…메가스피드 동남아 계열사도 - 동아일보",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91dDd1TTZrbHdYNEFWTWRhS3NtNEJRNmhaSWZYcWpqRXBJTXhTcVNKb0k0ZEliejdfeC1EaFlBcmNzUmFxSDdpSGJwek5oNjBDNlFjZFVjQnpvTHpmSWZ0aGNsUllhdnZFLW9PRHpQNE9iTTjSAWZBVV95cUxQV0dLNG12NjZ4Uk12eW5vTE40X3JGRVRNUXB1Z1lUSWRtVzRZanNQQVdkUXBmc2hSazF4U0t2RHd4TmZkeURoYndPckVyendHUnR4SUtrbmlJWG54eF9LUzlpdFNyVEE?oc=5",
+        "summary": "美, 한국·일본·대만 등 47곳 수출통제 명단에…메가스피드 동남아 계열사도 동아일보 美, 한국·일본·대만 등 47곳 수출통제 명단에…메가스피드 동남아 계열사도 - 동아일보",
+        "published": "Sun, 20 Dec 2026 13:18:17 GMT",
+        "published_kst": "2026-12-20T22:18:17+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": []
+    "world": [
+      {
+        "title": "'Iran’s oil exports to continue via alternative routes despite sanctions': Pezeshkian - The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0dLQS1CaDhlaFVNTjVoSGNQS3pMQUhyMmtib185TEFKc05zSFA2eGwtaHZsTjdUZEk4dkxUdkdTN2Vic2NkVHN1R3ZJRnFVREc4UEkwek1hZ3dHbTV5V25TWGF1bjEtN0hvRXZjWkZmY0FMWjZvVUdZcHZSb01IVnpGYUhTel8zUGVFcWRzU1BmR2h3N1V0cjRtRG5pb05ENDNHbGp6cm14dU13QXlzVWh5T1VkWHFsTXlqZ2V1OWdlQjltdUJBUDNvN3LSAdoBQVVfeXFMUEc2Tks5R2YzQjkxMXdWdlRQWHVGQi14Rk9zbGdvdGlHU0duMXZrMWpoamY1M0pnc3h4OUd0VmcyR0JYMkpvbzRvTUc1dlFyMm1rRkJSd2dSMmNFclBMTktET1dqM0dURG45UGtyYkFXWk5vamRWMjF1cHRZTk90bXNVcVdBcW9CZklreTJDdElBZEFwTEpqdDItVVNlRFRKYUpJeTVYZ3hNX010bFhrc3g3VExIMkU1VkVWdHE4QkRxc1BxZVVKdnhhLTNMemRONktKazQ3TEZJdHc?oc=5",
+        "summary": "'Iran’s oil exports to continue via alternative routes despite sanctions': Pezeshkian The New Indian Express 'Iran’s oil exports to continue via alternative routes despite sanctions': Pezeshkian - The New Indian Express",
+        "published": "Sun, 20 Dec 2026 08:41:53 GMT",
+        "published_kst": "2026-12-20T17:41:53+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Rebellions taps Taiwan supply chain for global sovereign AI push - digitimes",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHMtV2ZjSjNUaVdvbTh3LUtkcHNQWDM2M2ViQnExdWRWNFRrWTZQNkdfdGliRmpYNHNYdy1SZVdSSmU3VUVwZlo4ZnA4NXpEM2g3dl9rZXNpdGx0aXhWd013UGJQRHY0QnZ3Vlg2NWtWRGRJOGU2TnRTUVFaUXNmMV9FeWVwa0JiejJGTFZaeVR6UGJUOVdrb2gteUZvcGVnOGI4?oc=5",
+        "summary": "Rebellions taps Taiwan supply chain for global sovereign AI push digitimes Rebellions taps Taiwan supply chain for global sovereign AI push - digitimes",
+        "published": "Sun, 20 Dec 2026 00:40:25 GMT",
+        "published_kst": "2026-12-20T09:40:25+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "As China builds direct channels for key minerals, its Peru port investment pays off - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcDhrQS1ZRllLWThyQTNQQWNGS19xaWVCcVgwWmZHRXF3MzJoc2hvWDE2bzlndjBSdld2Y0R0QXZ6cVdVM1hmdmxfazE2R3ZQejBZZmEwMDUxdE0xUmVONG9MTGZ3YTAwckdSMkd4eHpHdWxCOVU2TkFHS0dRZTRheDRSWks0MVRYa0d3ekxTVUJ5ak13MjVzNWxGN3BRSGZ5SFVpTGVuT2FGaHlVb0FHT3ljSFRIclA1VFV6TjdrZng4eDdGVmR0MHNR0gHKAUFVX3lxTE04ZEpYdE11VHJZNzROVDhwTHpUZ1FtdlhpMFJ4T043NE5aVHhkMXNCcHhRcXFKS0pHVHVfdzFzQUk5MzlNei12UEpyWjNvT3VTazEtZUtPYjV1Y3h1LWxwYmVPU05mYTFBT2xUMTFRS1czY2VIUUphb1prOXBPTEU0RG5ZWnd2RlVNN2dSRVZrSVlvTjVQSDZwSHhNcXZTSTJYbldqS3ZtUUl4REttSU4ySFhDTU9MdXA4MU0xVDhtSDBVOXJyRjB0R2c?oc=5",
+        "summary": "As China builds direct channels for key minerals, its Peru port investment pays off South China Morning Post As China builds direct channels for key minerals, its Peru port investment pays off - South China Morning Post",
+        "published": "Sat, 19 Dec 2026 22:00:09 GMT",
+        "published_kst": "2026-12-20T07:00:09+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ]
   },
-  "wrap_summary": "White House Ornament What's Up Newp White House Ornament - What's Up Newp / 이재명 대통령, 청와대·국회·한국은행까지 이전 재확인 데일리메이커 이재명 대통령, 청와대·국회·한국은행까지 이전 재확인 - 데일리메이커",
+  "wrap_summary": "The Times Can JD Vance beat the boos for a successful White House run in 2028? / [단독] LG, 인스타그램 전용칩 개발 한국경제 [단독] LG, 인스타그램 전용칩 개발 - 한국경제 / 'Iran’s oil exports to continue via alternative routes despite sanctions': Pezeshkian The New Indian Express 'Iran’s oil exports to continue via alternative routes despite sanctions': Pezeshkian - The New Indian Express",
   "invest_summary": ""
 }
