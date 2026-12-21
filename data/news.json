@@ -1,39 +1,52 @@
 {
   "date": "2026-12-22",
-  "generated_at_utc": "2026-12-21T19:44:01Z",
-  "cutoff_kst": "2026-12-22T04:44:00+09:00",
+  "generated_at_utc": "2026-12-21T21:29:02Z",
+  "cutoff_kst": "2026-12-22T06:29:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-        "summary": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week. Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-        "published": "Mon, 21 Dec 2026 19:31:01 GMT",
-        "published_kst": "2026-12-22T04:31:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-        "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-        "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would. Gen Zers nearing 30 feel ready to grow up.",
-        "published": "Mon, 21 Dec 2026 19:26:06 GMT",
-        "published_kst": "2026-12-22T04:26:06+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Is Stephen Miller a “One-Trick Pony” or the “Michael Jordan” of White House Chiefs? It Depends Whom You Ask. - Vanity Fair",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2ozcVRjc3lBUlJER1VacnMzVHdPOWYzX2l1VDU1aEV5NUFsUWkyN0ZKaXRrR2RpNnJ0OFR3OXlrSkdoU004STE0Rlp2QVpDYXRLUmRES3AtSHJQU2RBMHZkX2hBZkQ5dC04cHo5LUtiVGlIaDdnOWtWbkZualFqZU5CejdmcHFCNkVyQjZzQQ?oc=5",
-        "summary": "Vanity Fair Is Stephen Miller a “One-Trick Pony” or the “Michael Jordan” of White House Chiefs? It Depends Whom You Ask.",
-        "published": "Mon, 21 Dec 2026 19:23:56 GMT",
-        "published_kst": "2026-12-22T04:23:56+09:00",
+        "title": "(C) Citi Warns US Inflation May Beat Forecasts on Rents - GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXNiTHVoNGIzSWRWUHpLTmVMVFhyc0ZGaWtZdS1BTlcwYzlkeWt2NGRPaURlUGVkSUxKV2tWSk1JSFlvTEdWZ2tlRlBfd3ZNT29WaXBMbWRrS3VZanFfdzNCV0NsMk15c1gwNVdNTDlOLUZyeTA1S0ZIcWxSVy0tWGYtVTdYT3JIY2dIQlhyUkpTTFd1RFVv?oc=5",
+        "summary": "(C) Citi Warns US Inflation May Beat Forecasts on Rents GuruFocus (C) Citi Warns US Inflation May Beat Forecasts on Rents - GuruFocus",
+        "published": "Mon, 21 Dec 2026 21:17:59 GMT",
+        "published_kst": "2026-12-22T06:17:59+09:00",
         "domain": "google.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+        "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+        "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it. Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+        "published": "Mon, 21 Dec 2026 21:13:10 GMT",
+        "published_kst": "2026-12-22T06:13:10+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
+        "summary": "The White House's help sparked a fight Reuters An Emirati firm with Trump family ties wanted a Venezuela gold mine. An Emirati firm with Trump family ties wanted a Venezuela gold mine.",
+        "published": "Mon, 21 Dec 2026 21:11:44 GMT",
+        "published_kst": "2026-12-22T06:11:44+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Problem Solvers Caucus 2026 Year in Review - Problem Solvers Caucus (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGsxY29EVW5UR0ZzNkdCVFFieXhja0k1QlhpNjl1TEx4WmVaVVdCUzF4MFRhUEJza3ZkSEZmdHF5ZWlYY0pEdldFRlIyY0I4V0lReHJOZHZTN3RHbkR6RlNxdkxiUlVJZ0R2ZTlpdHRha3ZQNjFfSlkwWDlvNGF5QXhiRGs?oc=5",
+        "summary": "Problem Solvers Caucus 2026 Year in Review Problem Solvers Caucus (.gov) Problem Solvers Caucus 2026 Year in Review - Problem Solvers Caucus (.gov)",
+        "published": "Mon, 21 Dec 2026 21:08:42 GMT",
+        "published_kst": "2026-12-22T06:08:42+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -41,8 +54,8 @@
         "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
         "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
         "summary": "Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week. 10-year Treasury yield retakes 5%.",
-        "published": "Mon, 21 Dec 2026 19:17:13 GMT",
-        "published_kst": "2026-12-22T04:17:13+09:00",
+        "published": "Mon, 21 Dec 2026 21:07:17 GMT",
+        "published_kst": "2026-12-22T06:07:17+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "5%"
@@ -51,29 +64,31 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House targets Somali refugees in new deportation plan - WBUR",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BazdnR1o2R1VYV3dnc2IyY1U5ZWdKaEdLdzZLSnFGNXVKQ2ZFbloyVzRtb19CcE10aDdvUTh0WnJLYUxSZGthX0RiazR6MDJDdnp6Y3NYRWxGdTFoNVdUODNsN1ljMHhMR3lhRVVWNm9mZVhZTzlJaEVn?oc=5",
-        "summary": "White House targets Somali refugees in new deportation plan WBUR White House targets Somali refugees in new deportation plan - WBUR",
-        "published": "Mon, 21 Dec 2026 19:12:05 GMT",
-        "published_kst": "2026-12-22T04:12:05+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Political Science Alum Carries His UML Lessons to Congress - UMass Lowell",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzRTNU94UTByckRudnRuOWZJU1B6R25oREpGRUhFclMtLVJEWEJGdl9sT3RFbXRVRVpDREY3N2JGcjZNemgySjh4TTlsakRhM0dOUFV0dk8xRm5JcC1uVkF1d0QtYVBORGNTQUxobGY4WWFEWVVJdWxwcXJnM0Rsb1dRY3pQQ0lOSERtRjNmYklxeldDYmxDdURn?oc=5",
-        "summary": "Political Science Alum Carries His UML Lessons to Congress UMass Lowell Political Science Alum Carries His UML Lessons to Congress - UMass Lowell",
-        "published": "Mon, 21 Dec 2026 19:08:17 GMT",
-        "published_kst": "2026-12-22T04:08:17+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "title": "Capital One to buy Cars.com for about $993 million",
+        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+        "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator. Capital One to buy Cars.com for about $993 million",
+        "published": "Mon, 21 Dec 2026 21:05:55 GMT",
+        "published_kst": "2026-12-22T06:05:55+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$993"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
+      {
+        "title": "한국B.B.S. 예산지회 새 보금자리 마련… 청소년 보호 활동 새출발 - 메가충청뉴스",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rQ0NlbU5kMzV6Y0E0cG56VFczY2lvUjRkWVZ2SGo2cV8xUGwwWF84MmhTdnk4Mllia3JwSUlPakhaMzlFMmhDQjBnYWlYUG9IS0xOR1NFZTVWTXByQkR0ZExTLWZBeXVXcldiaQ?oc=5",
+        "summary": "예산지회 새 보금자리 마련… 청소년 보호 활동 새출발 메가충청뉴스 한국B.B.S.",
+        "published": "Mon, 21 Dec 2026 20:38:13 GMT",
+        "published_kst": "2026-12-22T05:38:13+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "[AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷",
         "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1Oa05PUjF0YjgwNGgwNkRrN0tfMnJDTEp1dUV5cDNmV0EyWXRROGFEaGtnNG5nS08xYjhxaTRVMXE?oc=5",
@@ -95,20 +110,20 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
+      }
+    ],
+    "world": [
       {
-        "title": "미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험” - VOA 한국어 홈페이지",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUdzWFNGMjA1Nm9xT0pMcGtlcUs0YUVuS3hWamR0M0NjWGViLTlPWVJFOG0tRzlzVnF2b1poMkdsNl9BZzg0WjF3NXQ4ZnN4YWxnT3pxeV9DMkE4b1ROcUN0TWstS1RhMVpNNHpQdWdwMnlwdUVTTjEzalNhV0dFZmZLSUrSAYcBQVVfeXFMTmNiX2pLMjZRSkM2dU02ME83SFZCWkQ5MnFoY1E3ZHV3VHItWEpKazBCb1NQVnhIZlBHb2Q1SHN0cFhSWU91MmRCWWl2amFtRDItN2lxLU9YMHRxRVJjUXdlREs0SklBd01aNmdaN0VmY0NLclFYaWhlWGZTOGExSVpVQTFNMGVj?oc=5",
-        "summary": "미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험” VOA 한국어 홈페이지 미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험” - VOA 한국어 홈페이지",
-        "published": "Mon, 21 Dec 2026 16:36:27 GMT",
-        "published_kst": "2026-12-22T01:36:27+09:00",
+        "title": "M2i Global, Regenerate Technology Global to merge - Recycling Today",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamFscXhTc3hoLVNvOWJqdGJSZWZzVXJLNThRV2Jxb3N5djdza3dvNlNxbTN4dW9jMVlTNnU5dld0YWd4MWY1RVF2WUVLbXlBVkdqZVFWLVg2eHd1REo3cVFIeWJIbl9HODlCWEJxQVlxSUVhQWx5a2lOLWRmakxGLXBuS00yelZlVjFvWmYweW96TFdCYVpYQmdMaWNNYnN0TU5J?oc=5",
+        "summary": "M2i Global, Regenerate Technology Global to merge Recycling Today M2i Global, Regenerate Technology Global to merge - Recycling Today",
+        "published": "Mon, 21 Dec 2026 20:00:00 GMT",
+        "published_kst": "2026-12-22T05:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
+      },
       {
         "title": "2027 Supply Chain Outlook: Six Challenges for Business - U.S. Chamber of Commerce",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHpaS2xjWnlWdnl2ZkZ4d2Z5b2M1ajdVa29MSzlvaDdna1lLVnNWNmQ4ZXJMemtiQlpiTGNVc0RJa0M1dTduVWM5VVRCanl6V2FuS0ZzQVptaEVHVGlESWpENkhnY19JMkh4MkE5Q041ZndDQUJ2LXd6M0daVjYzeXNHZVNPcjg3b1gxQ0FHYlNaUmRxRlpPOUZCQ2Z0NzA?oc=5",
@@ -134,22 +149,9 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Border States Supply Chain Update — December 2026 - the Electrical Distributor magazine",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PSldab05pdHlpR2FKR0lZU2pXejhSMHlFYy1PT2lzcDdCSE9wTDN4VmgzSU82YWRiNVl0NkwtQ0g5S3luQThuZTBHY0hQRENaOVVtU1B6cTlYSTM3TzJRZWFUNVFPWG9FcTdxQ1I3dU9rVUNFVFE?oc=5",
-        "summary": "Border States Supply Chain Update — December 2026 the Electrical Distributor magazine Border States Supply Chain Update — December 2026 - the Electrical Distributor magazine",
-        "published": "Mon, 21 Dec 2026 17:22:41 GMT",
-        "published_kst": "2026-12-22T02:22:41+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week. Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6 / [AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 AI넷 [AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷 / Chamber of Commerce 2027 Supply Chain Outlook: Six Challenges for Business - U.S.",
+  "wrap_summary": "(C) Citi Warns US Inflation May Beat Forecasts on Rents GuruFocus (C) Citi Warns US Inflation May Beat Forecasts on Rents - GuruFocus / 예산지회 새 보금자리 마련… 청소년 보호 활동 새출발 메가충청뉴스 한국B.B.S. / M2i Global, Regenerate Technology Global to merge Recycling Today M2i Global, Regenerate Technology Global to merge - Recycling Today",
   "invest_summary": ""
 }
