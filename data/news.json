@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T13:37:24Z",
-  "cutoff_kst": "2026-12-21T22:37:00+09:00",
+  "date": "2026-12-22",
+  "generated_at_utc": "2026-12-21T19:44:01Z",
+  "cutoff_kst": "2026-12-22T04:44:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-        "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-        "summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
-        "published": "Mon, 21 Dec 2026 13:15:01 GMT",
-        "published_kst": "2026-12-21T22:15:01+09:00",
+        "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+        "summary": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week. Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+        "published": "Mon, 21 Dec 2026 19:31:01 GMT",
+        "published_kst": "2026-12-22T04:31:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold slips toward $3,637 ahead of U.S. inflation data as Fed signals more hikes - PrimeXBT",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUldXV01oUm82LWhGVThfb0prcjUyV0VkSzhLMlZobk13eFJMNzlwTmlLUjRDU0hoOXRCb0xCY2VfVWVpbFZyQ05RZ1czM2MyZHBGcVZJWVpSNDlwWkRZSHl2UWNvbDh2QXVITzBpMXllY3J2XzB2OW00cTEyV19RbnVaUEFlc2dPOHQxR2hwYTZodjNxbW9WWElyQ0haVEhmREZ0N2tB?oc=5",
-        "summary": "inflation data as Fed signals more hikes PrimeXBT Gold slips toward $3,637 ahead of U.S. inflation data as Fed signals more hikes - PrimeXBT",
-        "published": "Mon, 21 Dec 2026 13:02:14 GMT",
-        "published_kst": "2026-12-21T22:02:14+09:00",
+        "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+        "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+        "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would. Gen Zers nearing 30 feel ready to grow up.",
+        "published": "Mon, 21 Dec 2026 19:26:06 GMT",
+        "published_kst": "2026-12-22T04:26:06+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Is Stephen Miller a “One-Trick Pony” or the “Michael Jordan” of White House Chiefs? It Depends Whom You Ask. - Vanity Fair",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2ozcVRjc3lBUlJER1VacnMzVHdPOWYzX2l1VDU1aEV5NUFsUWkyN0ZKaXRrR2RpNnJ0OFR3OXlrSkdoU004STE0Rlp2QVpDYXRLUmRES3AtSHJQU2RBMHZkX2hBZkQ5dC04cHo5LUtiVGlIaDdnOWtWbkZualFqZU5CejdmcHFCNkVyQjZzQQ?oc=5",
+        "summary": "Vanity Fair Is Stephen Miller a “One-Trick Pony” or the “Michael Jordan” of White House Chiefs? It Depends Whom You Ask.",
+        "published": "Mon, 21 Dec 2026 19:23:56 GMT",
+        "published_kst": "2026-12-22T04:23:56+09:00",
         "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+        "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+        "summary": "Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week. 10-year Treasury yield retakes 5%.",
+        "published": "Mon, 21 Dec 2026 19:17:13 GMT",
+        "published_kst": "2026-12-22T04:17:13+09:00",
+        "domain": "cnbc.com",
         "key_figures": [
-          "$3"
+          "5%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "How wealthy investors use stock-market volatility to save on taxes",
-        "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-        "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills. How wealthy investors use stock-market volatility to save on taxes",
-        "published": "Mon, 21 Dec 2026 13:00:01 GMT",
-        "published_kst": "2026-12-21T22:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Dollar falls as market awaits inflation data, minutes later this week - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-        "summary": "Dollar falls as market awaits inflation data, minutes later this week Reuters Dollar falls as market awaits inflation data, minutes later this week - Reuters",
-        "published": "Mon, 21 Dec 2026 12:54:49 GMT",
-        "published_kst": "2026-12-21T21:54:49+09:00",
+        "title": "White House targets Somali refugees in new deportation plan - WBUR",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BazdnR1o2R1VYV3dnc2IyY1U5ZWdKaEdLdzZLSnFGNXVKQ2ZFbloyVzRtb19CcE10aDdvUTh0WnJLYUxSZGthX0RiazR6MDJDdnp6Y3NYRWxGdTFoNVdUODNsN1ljMHhMR3lhRVVWNm9mZVhZTzlJaEVn?oc=5",
+        "summary": "White House targets Somali refugees in new deportation plan WBUR White House targets Somali refugees in new deportation plan - WBUR",
+        "published": "Mon, 21 Dec 2026 19:12:05 GMT",
+        "published_kst": "2026-12-22T04:12:05+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited - Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVB4OTljWFc5MVpGZE54NkVuVEwzeTNfZl9VbTRPMXRSdjJzc0E1QU9ZN2trZkViNGItaGFtVk0zUS1KdWdIM1I1YU4tNDlCLXNUc3Z2XzJrWk93U2ROVVJOcFJqRm41WTZRSk8zeVdodDJKZmYzRzJ4S0JCb3ZscXJfTEM5YlFPR2pmVnRzOHRkczJsdnVsTXR6bWNoaGJkUHNITUVndWVRMkhx?oc=5",
-        "summary": "Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited Barchart.com U.S.",
-        "published": "Mon, 21 Dec 2026 12:48:21 GMT",
-        "published_kst": "2026-12-21T21:48:21+09:00",
+        "title": "Political Science Alum Carries His UML Lessons to Congress - UMass Lowell",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzRTNU94UTByckRudnRuOWZJU1B6R25oREpGRUhFclMtLVJEWEJGdl9sT3RFbXRVRVpDREY3N2JGcjZNemgySjh4TTlsakRhM0dOUFV0dk8xRm5JcC1uVkF1d0QtYVBORGNTQUxobGY4WWFEWVVJdWxwcXJnM0Rsb1dRY3pQQ0lOSERtRjNmYklxeldDYmxDdURn?oc=5",
+        "summary": "Political Science Alum Carries His UML Lessons to Congress UMass Lowell Political Science Alum Carries His UML Lessons to Congress - UMass Lowell",
+        "published": "Mon, 21 Dec 2026 19:08:17 GMT",
+        "published_kst": "2026-12-22T04:08:17+09:00",
         "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-        "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding. OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-        "published": "Mon, 21 Dec 2026 12:26:24 GMT",
-        "published_kst": "2026-12-21T21:26:24+09:00",
-        "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,43 +75,81 @@
     ],
     "kr": [
       {
-        "title": "6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 - ESG경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSlNrQzBuSFpjY1FRZWxDaDFJRUlwdk0xdXhKSG5HTTBBU0RqbWk0RlJJSEpuS2g0RnpRWEdPWG1fMWNVZGdiNjI2R0tLQzV0aW9OczM4T0llNUVoSE1oVlBPUm9IWmhhOXJuTQ?oc=5",
-        "summary": "6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 ESG경제 6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 - ESG경제",
-        "published": "Mon, 21 Dec 2026 10:20:00 GMT",
-        "published_kst": "2026-12-21T19:20:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "6000"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "박용선 \"AI·로봇 키워 100만 생활권 포항 만들 것\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aeHgzQWhDNEhoQmpFSHkzRGlpWjhKaWIzUkFsQnUzRDlsT0U5OTN5dkVBd2lmdXBGRWhzY3VVVWNiZG4xb3llU0dIRVdlamotOGw3WmJrcDFhZw?oc=5",
-        "summary": "박용선 \"AI·로봇 키워 100만 생활권 포항 만들 것\" 한국경제 박용선 \"AI·로봇 키워 100만 생활권 포항 만들 것\" - 한국경제",
-        "published": "Mon, 21 Dec 2026 09:32:28 GMT",
-        "published_kst": "2026-12-21T18:32:28+09:00",
+        "title": "[AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1Oa05PUjF0YjgwNGgwNkRrN0tfMnJDTEp1dUV5cDNmV0EyWXRROGFEaGtnNG5nS08xYjhxaTRVMXE?oc=5",
+        "summary": "[AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 AI넷 [AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷",
+        "published": "Mon, 21 Dec 2026 19:03:51 GMT",
+        "published_kst": "2026-12-22T04:03:51+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "장기투자 배당소득 분리과세 확대하나 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Rm8wa1VMY202SW9oeHF6Vy16OEJ6TkVVVXZtRmdUZ2xWT1F4MFJNamZoLU1ULTUyS2JCekx0dFJORS1vblBteWlsQmpGQjNiUnJ4UlpkWHlTZw?oc=5",
-        "summary": "장기투자 배당소득 분리과세 확대하나 한국경제 장기투자 배당소득 분리과세 확대하나 - 한국경제",
-        "published": "Mon, 21 Dec 2026 09:21:28 GMT",
-        "published_kst": "2026-12-21T18:21:28+09:00",
+        "title": "한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘 - 데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNEtqQW8tZUpOWGZnTlB3THZnbHpLV05zQXppYm81bGgtc2dMVnlIUjM0TzhCcm5JTDI3R2pza3JQN0JLVUh4N2xyVm93NElac016aHcxZ0hjVWowdnBiMW1QanJXNzNxSDdlQTF3?oc=5",
+        "summary": "한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘 데일리25 한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘 - 데일리25",
+        "published": "Mon, 21 Dec 2026 18:07:14 GMT",
+        "published_kst": "2026-12-22T03:07:14+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험” - VOA 한국어 홈페이지",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUdzWFNGMjA1Nm9xT0pMcGtlcUs0YUVuS3hWamR0M0NjWGViLTlPWVJFOG0tRzlzVnF2b1poMkdsNl9BZzg0WjF3NXQ4ZnN4YWxnT3pxeV9DMkE4b1ROcUN0TWstS1RhMVpNNHpQdWdwMnlwdUVTTjEzalNhV0dFZmZLSUrSAYcBQVVfeXFMTmNiX2pLMjZRSkM2dU02ME83SFZCWkQ5MnFoY1E3ZHV3VHItWEpKazBCb1NQVnhIZlBHb2Q1SHN0cFhSWU91MmRCWWl2amFtRDItN2lxLU9YMHRxRVJjUXdlREs0SklBd01aNmdaN0VmY0NLclFYaWhlWGZTOGExSVpVQTFNMGVj?oc=5",
+        "summary": "미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험” VOA 한국어 홈페이지 미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험” - VOA 한국어 홈페이지",
+        "published": "Mon, 21 Dec 2026 16:36:27 GMT",
+        "published_kst": "2026-12-22T01:36:27+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": []
+    "world": [
+      {
+        "title": "2027 Supply Chain Outlook: Six Challenges for Business - U.S. Chamber of Commerce",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHpaS2xjWnlWdnl2ZkZ4d2Z5b2M1ajdVa29MSzlvaDdna1lLVnNWNmQ4ZXJMemtiQlpiTGNVc0RJa0M1dTduVWM5VVRCanl6V2FuS0ZzQVptaEVHVGlESWpENkhnY19JMkh4MkE5Q041ZndDQUJ2LXd6M0daVjYzeXNHZVNPcjg3b1gxQ0FHYlNaUmRxRlpPOUZCQ2Z0NzA?oc=5",
+        "summary": "Chamber of Commerce 2027 Supply Chain Outlook: Six Challenges for Business - U.S.",
+        "published": "Mon, 21 Dec 2026 18:15:16 GMT",
+        "published_kst": "2026-12-22T03:15:16+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "LMA Consulting Group Issues 2027 Manufacturing and Supply Chain Outlook - IndyStar",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVm9LWGV5RUdSNWIwd0IzaWV6d01UbE1QREZfazhVQXQ5U2Z5Y2V1NWxCOWtrT3ZpVFNLYkFiT3pHM1puNEEzVU5yTVI0VGdQY191TFRybzR0eW5kRVJIakl3clRRMlp5aVM1SV9FWGUtclFSdWNOMUk1a0JmOU9DdGRnQjBvZGNTTzV6UnctYnB3MUd6UjBrbElNcmNvT1I2UVE3WVlySEp1UVVUaTRlRkpMTkxacWlJY0JnNUZ5UzBCZw?oc=5",
+        "summary": "LMA Consulting Group Issues 2027 Manufacturing and Supply Chain Outlook IndyStar LMA Consulting Group Issues 2027 Manufacturing and Supply Chain Outlook - IndyStar",
+        "published": "Mon, 21 Dec 2026 17:34:15 GMT",
+        "published_kst": "2026-12-22T02:34:15+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Border States Supply Chain Update — December 2026 - the Electrical Distributor magazine",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PSldab05pdHlpR2FKR0lZU2pXejhSMHlFYy1PT2lzcDdCSE9wTDN4VmgzSU82YWRiNVl0NkwtQ0g5S3luQThuZTBHY0hQRENaOVVtU1B6cTlYSTM3TzJRZWFUNVFPWG9FcTdxQ1I3dU9rVUNFVFE?oc=5",
+        "summary": "Border States Supply Chain Update — December 2026 the Electrical Distributor magazine Border States Supply Chain Update — December 2026 - the Electrical Distributor magazine",
+        "published": "Mon, 21 Dec 2026 17:22:41 GMT",
+        "published_kst": "2026-12-22T02:22:41+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ]
   },
-  "wrap_summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default. / 6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 ESG경제 6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 - ESG경제",
+  "wrap_summary": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week. Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6 / [AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 AI넷 [AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷 / Chamber of Commerce 2027 Supply Chain Outlook: Six Challenges for Business - U.S.",
   "invest_summary": ""
 }
