@@ -1,77 +1,73 @@
 {
   "date": "2026-12-22",
-  "generated_at_utc": "2026-12-21T21:29:02Z",
-  "cutoff_kst": "2026-12-22T06:29:00+09:00",
+  "generated_at_utc": "2026-12-22T02:55:03Z",
+  "cutoff_kst": "2026-12-22T11:55:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "(C) Citi Warns US Inflation May Beat Forecasts on Rents - GuruFocus",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXNiTHVoNGIzSWRWUHpLTmVMVFhyc0ZGaWtZdS1BTlcwYzlkeWt2NGRPaURlUGVkSUxKV2tWSk1JSFlvTEdWZ2tlRlBfd3ZNT29WaXBMbWRrS3VZanFfdzNCV0NsMk15c1gwNVdNTDlOLUZyeTA1S0ZIcWxSVy0tWGYtVTdYT3JIY2dIQlhyUkpTTFd1RFVv?oc=5",
-        "summary": "(C) Citi Warns US Inflation May Beat Forecasts on Rents GuruFocus (C) Citi Warns US Inflation May Beat Forecasts on Rents - GuruFocus",
-        "published": "Mon, 21 Dec 2026 21:17:59 GMT",
-        "published_kst": "2026-12-22T06:17:59+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
         "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-        "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it. Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-        "published": "Mon, 21 Dec 2026 21:13:10 GMT",
-        "published_kst": "2026-12-22T06:13:10+09:00",
+        "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it. Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+        "published": "Tue, 22 Dec 2026 02:53:49 GMT",
+        "published_kst": "2026-12-22T11:53:49+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
-        "summary": "The White House's help sparked a fight Reuters An Emirati firm with Trump family ties wanted a Venezuela gold mine. An Emirati firm with Trump family ties wanted a Venezuela gold mine.",
-        "published": "Mon, 21 Dec 2026 21:11:44 GMT",
-        "published_kst": "2026-12-22T06:11:44+09:00",
+        "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+        "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+        "summary": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+        "published": "Tue, 22 Dec 2026 02:52:26 GMT",
+        "published_kst": "2026-12-22T11:52:26+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds. China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "published": "Tue, 22 Dec 2026 02:48:32 GMT",
+        "published_kst": "2026-12-22T11:48:32+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold hits near three-week low; US inflation data in focus - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHg1d2NKT2FEZ1I5cG52eHFBYWNuYXRRVTRQODFmVHVBUERTeDdTT3ZJVW1HcC1ISS1DWXQzaE1ONmR5clVvU0ZnMEM5TXNieWFNUFZ2aUhaN0R3czRPX3V6c05MS1FndFEtbWtmamV3djJQVzNoa2hJTXZuNlVtaUg1MERERVJUTVJmc0wwV2xaclhkYThmTlpBVmtiM2tMWDJaZlNjZFhjcnJNWWpCS2hfbmRNVlM0MXA1TG1URlNEX1NrekdfbF9ZZjg1cFNl0gHWAUFVX3lxTE1TMFI2UkU5b3NnanJUaVJxSENRTTlSS0FWeUt3cjRJcU10N1VEZnQtNUl6OGFFM2lUaUw4SVlrd29mMnNNYnFzbVNZQmxqOF9WbTNTTHYxRzFmeGRZSU80SmFacUNNOURXRUFmRllWUV8zUVRvbjFXZUdsZkZwUWtnMHdqRnlYdW84OEU2OVoweVY4Y2NhenQ5OC1kSTVmUm9BaWo1U3hGdkc1MG5nOTRVTmZ1Uk1nVXcwSUhCVHppZ2daall4ZlBGSFBHRTlkUERoajVyNUE?oc=5",
+        "summary": "Gold hits near three-week low; US inflation data in focus The Economic Times Gold hits near three-week low; US inflation data in focus - The Economic Times",
+        "published": "Tue, 22 Dec 2026 02:20:56 GMT",
+        "published_kst": "2026-12-22T11:20:56+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Problem Solvers Caucus 2026 Year in Review - Problem Solvers Caucus (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGsxY29EVW5UR0ZzNkdCVFFieXhja0k1QlhpNjl1TEx4WmVaVVdCUzF4MFRhUEJza3ZkSEZmdHF5ZWlYY0pEdldFRlIyY0I4V0lReHJOZHZTN3RHbkR6RlNxdkxiUlVJZ0R2ZTlpdHRha3ZQNjFfSlkwWDlvNGF5QXhiRGs?oc=5",
-        "summary": "Problem Solvers Caucus 2026 Year in Review Problem Solvers Caucus (.gov) Problem Solvers Caucus 2026 Year in Review - Problem Solvers Caucus (.gov)",
-        "published": "Mon, 21 Dec 2026 21:08:42 GMT",
-        "published_kst": "2026-12-22T06:08:42+09:00",
+        "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlk1UjJVWnI2VFg3NFBJbllmOEVHVTJuNHE1a3lZOU1XRWlQTGVmdFFheE94Q0ZoZGY1QzlXYVBPMjNhTEo2ZHlKeGR4V1g5NGJDdjNoZ25EVnFnakl0XzJ1ei02dTg5enJzenI4bnBRTXJjbkt0OWFPS1hXWmFzVFhXZll0UQ?oc=5",
+        "summary": "US House unanimously passes export-control bill in emphatic rebuke to Trump The Guardian US House unanimously passes export-control bill in emphatic rebuke to Trump - The Guardian",
+        "published": "Tue, 22 Dec 2026 02:05:00 GMT",
+        "published_kst": "2026-12-22T11:05:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Euro softens below 1.0700 on hawkish Fed rhetoric, US PCE inflation data looms - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDVBd21ISHcyT3Q2elJuNF91QUZSZWVrM05UbDFpMHVXRFl6OHdaOUJTb1U5X09RUXAxWmVGTm9XSW1pc1ZpdkF6THNvTGpUWjJjZXRlcllNWXNhTlBRNUR2ZWNqVmtQTHJ2UUE2MVk0WTJ0Q1dXWTdVaDE5RW1UQVBqcE1QOVpMU3JoMDdaeElXUmNfd0hVQk4wTlJ5b2xYVTVoTEF3UnZrNWhWTDk1Ty1YYl80ZXpwbGk0?oc=5",
+        "summary": "Euro softens below 1.0700 on hawkish Fed rhetoric, US PCE inflation data looms FXStreet Euro softens below 1.0700 on hawkish Fed rhetoric, US PCE inflation data looms - FXStreet",
+        "published": "Tue, 22 Dec 2026 01:53:06 GMT",
+        "published_kst": "2026-12-22T10:53:06+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-        "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-        "summary": "Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week. 10-year Treasury yield retakes 5%.",
-        "published": "Mon, 21 Dec 2026 21:07:17 GMT",
-        "published_kst": "2026-12-22T06:07:17+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "5%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Capital One to buy Cars.com for about $993 million",
-        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-        "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator. Capital One to buy Cars.com for about $993 million",
-        "published": "Mon, 21 Dec 2026 21:05:55 GMT",
-        "published_kst": "2026-12-22T06:05:55+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$993"
+          "0700"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -79,33 +75,33 @@
     ],
     "kr": [
       {
-        "title": "한국B.B.S. 예산지회 새 보금자리 마련… 청소년 보호 활동 새출발 - 메가충청뉴스",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rQ0NlbU5kMzV6Y0E0cG56VFczY2lvUjRkWVZ2SGo2cV8xUGwwWF84MmhTdnk4Mllia3JwSUlPakhaMzlFMmhDQjBnYWlYUG9IS0xOR1NFZTVWTXByQkR0ZExTLWZBeXVXcldiaQ?oc=5",
-        "summary": "예산지회 새 보금자리 마련… 청소년 보호 활동 새출발 메가충청뉴스 한국B.B.S.",
-        "published": "Mon, 21 Dec 2026 20:38:13 GMT",
-        "published_kst": "2026-12-22T05:38:13+09:00",
+        "title": "트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VN3RYYWZnTFdHUi1lUUJHR2FBZk12TXhaSGw1elRpRlg3YVo5ZTNUQjlLQUtyeTJkazBjbUV1ZGRQSGt0SzNtc3JhUHl3NDdaZmlJb0ZlZFJGUQ?oc=5",
+        "summary": "트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치 한국경제 트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치 - 한국경제",
+        "published": "Tue, 22 Dec 2026 02:41:26 GMT",
+        "published_kst": "2026-12-22T11:41:26+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1Oa05PUjF0YjgwNGgwNkRrN0tfMnJDTEp1dUV5cDNmV0EyWXRROGFEaGtnNG5nS08xYjhxaTRVMXE?oc=5",
-        "summary": "[AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 AI넷 [AI가 정의 내린 한국 정치 현황] 한국 정치 교착: 내란 사건 선고와 친일 재산 환수 병행, 사회 전환은 '미완의 청산'에 발목 - AI넷",
-        "published": "Mon, 21 Dec 2026 19:03:51 GMT",
-        "published_kst": "2026-12-22T04:03:51+09:00",
+        "title": "산업은행, 생산적 금융 백서 발간 - 매일일보",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjZVJ1Rm5scHdnQkNrQm5ic201OXM3T2tfUF83OGhFc2N4S193TGtzd3BpNUZraHNUYzRlNU1TWElJZlU5Tl9sTnpOeDJSLXRubnUyWXlEMVVseWRNYVBwUjZQelI?oc=5",
+        "summary": "산업은행, 생산적 금융 백서 발간 매일일보 산업은행, 생산적 금융 백서 발간 - 매일일보",
+        "published": "Tue, 22 Dec 2026 02:19:30 GMT",
+        "published_kst": "2026-12-22T11:19:30+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘 - 데일리25",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNEtqQW8tZUpOWGZnTlB3THZnbHpLV05zQXppYm81bGgtc2dMVnlIUjM0TzhCcm5JTDI3R2pza3JQN0JLVUh4N2xyVm93NElac016aHcxZ0hjVWowdnBiMW1QanJXNzNxSDdlQTF3?oc=5",
-        "summary": "한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘 데일리25 한국 경제성적 세계 2위…美 20위·日 8위, 삼성전자·SK하이닉스의 힘 - 데일리25",
-        "published": "Mon, 21 Dec 2026 18:07:14 GMT",
-        "published_kst": "2026-12-22T03:07:14+09:00",
+        "title": "[경제성과] 한국 경제, 38개국 중 2위…반도체 호황이 내수 회복으로 이어질까? - nbn 시사경제",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpY1JNLVVZTWl5QzBNOG5xWEVldldGaHMzNXJYWUFTWUw3SU0yYjJDU2x1REZKc3lQZlBlTXR0a2tTMm5mY1p0VDJWbGhnRTBrV3VnTjFyR2Fwazk5dHExZm1vbXFYUldTVGc?oc=5",
+        "summary": "nbn 시사경제 [경제성과] 한국 경제, 38개국 중 2위…반도체 호황이 내수 회복으로 이어질까?",
+        "published": "Tue, 22 Dec 2026 02:09:01 GMT",
+        "published_kst": "2026-12-22T11:09:01+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -114,44 +110,40 @@
     ],
     "world": [
       {
-        "title": "M2i Global, Regenerate Technology Global to merge - Recycling Today",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamFscXhTc3hoLVNvOWJqdGJSZWZzVXJLNThRV2Jxb3N5djdza3dvNlNxbTN4dW9jMVlTNnU5dld0YWd4MWY1RVF2WUVLbXlBVkdqZVFWLVg2eHd1REo3cVFIeWJIbl9HODlCWEJxQVlxSUVhQWx5a2lOLWRmakxGLXBuS00yelZlVjFvWmYweW96TFdCYVpYQmdMaWNNYnN0TU5J?oc=5",
-        "summary": "M2i Global, Regenerate Technology Global to merge Recycling Today M2i Global, Regenerate Technology Global to merge - Recycling Today",
-        "published": "Mon, 21 Dec 2026 20:00:00 GMT",
-        "published_kst": "2026-12-22T05:00:00+09:00",
+        "title": "Hyundai Glovis and SK On agree to strengthen North American battery supply chain - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnpBSVVnaTM5aG93dkZUX1hLZzZDbjVsQ0RLVTY3SEJOUFhLeGZJLXUzZlVsTm9ydzdhWndIZUFXVGQ1Z2JVaTdKcHNWTW9Xa1lJX2F2WVRMMXc1ZkNWYmMxOF9nZ0ZnQlFySUFGZGV1RlozUTI1RVpyQzhZQ1NQdE5R0gGWAUFVX3lxTE9ZSHV5SDM0bUN2bDl0MmlxUG1GSDk4OXVDdGZpbU5XZTBxLVFod0FLMmhLd1VvY25LejZLYVdETDh0OFF5Z3R3ZHZ4a0QxcHNvVFd3THAyQm9sbGhjYVNmbUFfTVJER0M1d29LR2hxSURsWlQ2bVE0YklFX01NVGoybDNKTHZLbDRuT3djRENGU0tPVmtJUQ?oc=5",
+        "summary": "Hyundai Glovis and SK On agree to strengthen North American battery supply chain Chosunbiz Hyundai Glovis and SK On agree to strengthen North American battery supply chain - Chosunbiz",
+        "published": "Mon, 21 Dec 2026 23:59:00 GMT",
+        "published_kst": "2026-12-22T08:59:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "2027 Supply Chain Outlook: Six Challenges for Business - U.S. Chamber of Commerce",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHpaS2xjWnlWdnl2ZkZ4d2Z5b2M1ajdVa29MSzlvaDdna1lLVnNWNmQ4ZXJMemtiQlpiTGNVc0RJa0M1dTduVWM5VVRCanl6V2FuS0ZzQVptaEVHVGlESWpENkhnY19JMkh4MkE5Q041ZndDQUJ2LXd6M0daVjYzeXNHZVNPcjg3b1gxQ0FHYlNaUmRxRlpPOUZCQ2Z0NzA?oc=5",
-        "summary": "Chamber of Commerce 2027 Supply Chain Outlook: Six Challenges for Business - U.S.",
-        "published": "Mon, 21 Dec 2026 18:15:16 GMT",
-        "published_kst": "2026-12-22T03:15:16+09:00",
+        "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI - DefenseScoop",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmJGeV9hbnlpaEF3OTYtcUU1SXBjX3ZyazRzVTR3Z1NxZzFGcElrN3pUNGpEemtrbHpMd2xzUXZEcXlEa1dhd1NxMjNfMy1xeTBUZ3JWQVhGTk9rdlo5alhVTFJGN0FRQnhFMVZGam82d0hHQzkzT25Sa1ZxVmExUQ?oc=5",
+        "summary": "military’s scattered, multi-tiered supply chain with AI DefenseScoop DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI - DefenseScoop",
+        "published": "Mon, 21 Dec 2026 22:23:09 GMT",
+        "published_kst": "2026-12-22T07:23:09+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "LMA Consulting Group Issues 2027 Manufacturing and Supply Chain Outlook - IndyStar",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVm9LWGV5RUdSNWIwd0IzaWV6d01UbE1QREZfazhVQXQ5U2Z5Y2V1NWxCOWtrT3ZpVFNLYkFiT3pHM1puNEEzVU5yTVI0VGdQY191TFRybzR0eW5kRVJIakl3clRRMlp5aVM1SV9FWGUtclFSdWNOMUk1a0JmOU9DdGRnQjBvZGNTTzV6UnctYnB3MUd6UjBrbElNcmNvT1I2UVE3WVlySEp1UVVUaTRlRkpMTkxacWlJY0JnNUZ5UzBCZw?oc=5",
-        "summary": "LMA Consulting Group Issues 2027 Manufacturing and Supply Chain Outlook IndyStar LMA Consulting Group Issues 2027 Manufacturing and Supply Chain Outlook - IndyStar",
-        "published": "Mon, 21 Dec 2026 17:34:15 GMT",
-        "published_kst": "2026-12-22T02:34:15+09:00",
+        "title": "Anchor, B2B Marketplace Deals Fuel Supply Chain Finance - Mexico Business News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2NEd1ZEWlVpb1l6cHh4MmFidGxtNXRHa25xSDV1RXhjMjN4YzJaNzlzRWFFZkJucWtlajRyNm0zdHQ4SjRsSWlXczdzaHRqSVZnN0kwQkkzT2IxSUw2NWh5R0pfaGF2MjVyS3VpZlF5VnE5WjU0ZFNtN2F5STloZ2NEX2YtZXNPSFptb1pCVTRQXzdUVjRnejlJaw?oc=5",
+        "summary": "Anchor, B2B Marketplace Deals Fuel Supply Chain Finance Mexico Business News Anchor, B2B Marketplace Deals Fuel Supply Chain Finance - Mexico Business News",
+        "published": "Mon, 21 Dec 2026 21:43:42 GMT",
+        "published_kst": "2026-12-22T06:43:42+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "(C) Citi Warns US Inflation May Beat Forecasts on Rents GuruFocus (C) Citi Warns US Inflation May Beat Forecasts on Rents - GuruFocus / 예산지회 새 보금자리 마련… 청소년 보호 활동 새출발 메가충청뉴스 한국B.B.S. / M2i Global, Regenerate Technology Global to merge Recycling Today M2i Global, Regenerate Technology Global to merge - Recycling Today",
+  "wrap_summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it. Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations / 트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치 한국경제 트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치 - 한국경제 / Hyundai Glovis and SK On agree to strengthen North American battery supply chain Chosunbiz Hyundai Glovis and SK On agree to strengthen North American battery supply chain - Chosunbiz",
   "invest_summary": ""
 }
