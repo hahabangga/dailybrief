@@ -1,74 +1,72 @@
 {
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-23T17:07:45Z",
-  "cutoff_kst": "2026-12-24T02:07:00+09:00",
+  "generated_at_utc": "2026-12-23T19:28:47Z",
+  "cutoff_kst": "2026-12-24T04:28:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "How is Stephen Miller doing as White House chief of staff? - WBUR",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIQ1FHUUNkNTBPaXhNdktQN18yUzhuMUFrZ3gxS0RLNWg1LVRMVEl0QmdaVU1JWnR5RGZJeFJHbWx6MmMxRl96MG9qZnVxQUdnRU5paVoxTjlrdVp1VHlrTU10c3ZObmlEYXFSQ21lcFZYeHZzYmJGbg?oc=5",
-        "summary": "WBUR How is Stephen Miller doing as White House chief of staff?",
-        "published": "Wed, 23 Dec 2026 16:58:05 GMT",
-        "published_kst": "2026-12-24T01:58:05+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "News | US core inflation hits record, complicating Fed's goals - CoStar",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGlsNHlsV283bGttNUlGbmZRdDMtdXo2Qk9MWFRRN19SUy00eUxQRXd5akREQTBZY2JRYmJ2RlNUR3cyZmNoMXVpTVQwajAyN25fOFdFNkNSbDBuUkNCZUtvczJnT2djTVcxa2JRazdVRW9zYUlUNzd2U3lCeVA0ZS0zcmliekJiNm5sWUdTZ1hzeG5FX0g4ZXZB?oc=5",
-        "summary": "News | US core inflation hits record, complicating Fed's goals CoStar News | US core inflation hits record, complicating Fed's goals - CoStar",
-        "published": "Wed, 23 Dec 2026 16:54:16 GMT",
-        "published_kst": "2026-12-24T01:54:16+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-        "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-        "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress. UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-        "published": "Wed, 23 Dec 2026 16:40:33 GMT",
-        "published_kst": "2026-12-24T01:40:33+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "49%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US core inflation at 3.8% in November, making rate rise likely - The Times",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVRQUXJFY1l0S3BpZnBIbGp5U2s3NkotY2xLdmVCTU05TFRDZXdLMVhFazdBM0JBSjF6MWNjeEt2cDhhWTU2TDl1djhvdlg5TkhJN0l4S1l5eVI2REFBdEZLT3RnSWJnSlctZXVvbkxZeHR4N1BPZEpsSlpLMXlRcFlObmp6NTk0YW0tMk81NWdWVFF4QnBjQm9yRzFHWUdKRVVoLTJyQVhkTGpKbjRuZUJNWDhrQW1SRmtJemkxVTh4WERKby1CdA?oc=5",
-        "summary": "US core inflation at 3.8% in November, making rate rise likely The Times US core inflation at 3.8% in November, making rate rise likely - The Times",
-        "published": "Wed, 23 Dec 2026 16:40:00 GMT",
-        "published_kst": "2026-12-24T01:40:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "3.8%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-        "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-        "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle. Here's when financial planners say a higher rate is worth switching banks",
-        "published": "Wed, 23 Dec 2026 16:30:04 GMT",
-        "published_kst": "2026-12-24T01:30:04+09:00",
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap. Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "published": "Wed, 23 Dec 2026 18:50:01 GMT",
+        "published_kst": "2026-12-24T03:50:01+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-        "summary": "legislation that could restrict its ability to sell and service certain chipmaking machines in China. ASML is pushing back against U.S.",
-        "published": "Wed, 23 Dec 2026 16:24:32 GMT",
-        "published_kst": "2026-12-24T01:24:32+09:00",
+        "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+        "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected. 10-year Treasury yield rises above 5.03% as inflation remains elevated",
+        "published": "Wed, 23 Dec 2026 18:46:41 GMT",
+        "published_kst": "2026-12-24T03:46:41+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "5.03%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - The Lufkin Daily News",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU3NxVmptbnl1ZmlwZkU2OXBuVnlydUlMVHJpbFkyWXRPYzl2ZkZDVkpsbGdMd0xxYk9Xd3VzbGwzMUU3T1BtR0tGVmVoLXQ2eHl2NHlpdnUwNFJZUkNsS2lZbjlESVQ1cmpmQnNBRFpXa255UF9oc1lqUFZUWVhveHpYQnJBbmZjNUFVTk5YYWFJeFRwQjBFTEt2OU1OdWxfWFBDUVVZRHJvZFFKLU5RZktNajBxYnc5WFpIWG1kMks5UXlEMk9TZGU3Y3MxZ3F2U0FlRXUySEF0Wk1sOWVjd1hicHZ5QjJ5V1NONUJwNEhoZWVjeGt4TV91SUxXU25YREhlNGlDVjA?oc=5",
+        "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated The Lufkin Daily News Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - The Lufkin Daily News",
+        "published": "Wed, 23 Dec 2026 18:38:21 GMT",
+        "published_kst": "2026-12-24T03:38:21+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold Edges Higher Amid U.S. Inflation Data, Trump Softening Stance On Iran - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnZkWkpHcUVLYmJBbTVTbW9aZnNDYXpjbThHaFduNHVpeVF0MTRQTFZTenZEM3c0M3dSanNKVFNIZVFJQndObEFNaGdZQXBQb3pkaHZQYlFEYzhidlhiLVRTZjg2SWNCSWFzMDJJTWctWFBQbXMzQmJVbGFkdmstcWN1aHdEOFFobEVXTXRaMHpZNVZKXzZ3b2hyRmRQTjRndVE?oc=5",
+        "summary": "Inflation Data, Trump Softening Stance On Iran Nasdaq Gold Edges Higher Amid U.S. Inflation Data, Trump Softening Stance On Iran - Nasdaq",
+        "published": "Wed, 23 Dec 2026 18:38:00 GMT",
+        "published_kst": "2026-12-24T03:38:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Inside Trump’s Bid to Secretly Buy Red Cross Complex Near White House at Massive Discount - Democracy Now!",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mbDRiVlBIZ1A0dVN1a0xJSjRkaXJ6dEg5V3dyRFQtbm04akxrZzFEVnB6UmFWQmtPdUVUZHNFNTBWaVBTaGVha0gwbEpwRUthUFROQXUzeXFxbUhXc3FQUm9EOWlTUQ?oc=5",
+        "summary": "Inside Trump’s Bid to Secretly Buy Red Cross Complex Near White House at Massive Discount Democracy Now!",
+        "published": "Wed, 23 Dec 2026 18:31:16 GMT",
+        "published_kst": "2026-12-24T03:31:16+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+        "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service. SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "published": "Wed, 23 Dec 2026 18:14:15 GMT",
+        "published_kst": "2026-12-24T03:14:15+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -77,33 +75,33 @@
     ],
     "kr": [
       {
-        "title": "농협금융 차기 회장에 이세훈 금감원 부원장 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50ZGdsOEdmbUJCYU9aN3JHRmhnVE52d21wZ2R6U1dJc3RKdXVnYXQyaDZLZGdwdjlsZWhJeHB2T0pXQ1JRbWtxaURtaU1KYkdOWVlFZEgyb051QQ?oc=5",
-        "summary": "농협금융 차기 회장에 이세훈 금감원 부원장 한국경제 농협금융 차기 회장에 이세훈 금감원 부원장 - 한국경제",
-        "published": "Wed, 23 Dec 2026 16:21:24 GMT",
-        "published_kst": "2026-12-24T01:21:24+09:00",
+        "title": "노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0Z4TnM1SGcycDM5ZVRvWTVzdmN2UmdyWS1KVE5aZ3BhRXdFdnFSMlhzRXRpcVdmb3M1TDVUTGZzT3dfZnRuR3FpOWVQMG1NOWZjbVZFZGJpZzRQbjdlT1ZpcjViZUZBMFMzSi1QZzVOYzQ4MVgxMzdEdTU5dVJXcnJIWTk2aG9DU1dmYmUxSWNsTTVSQm5sdDdMMjYxUQ?oc=5",
+        "summary": "노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 조선일보 노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 - 조선일보",
+        "published": "Wed, 23 Dec 2026 18:00:00 GMT",
+        "published_kst": "2026-12-24T03:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KSnpnTWFVLTFBRlZaTmlfSFlZcGZESms5WS1Eb2sxMEJjOGNkR1IydUt5WGpZcXhuNklYdmxUSFFydDhYNUdfeEl3b1BybjhqcmQyckJUcWtweWNGcWtUdVpxTzNrZlBqRmlN0gFwQVVfeXFMTTZmTmtzemNWeDR0RWtwNEtQVDVCX05BejNzZXZwLWU0X1QwTXB0VHhIWHRmWFRpZERWeTZpZWp2NjJmaUp5OXRuRmJ0cmhkUmFQN2dXR1JqandpVkptMGhaSHNFeEFSSG4zX2pfbGgxcg?oc=5",
-        "summary": "세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' 머니투데이 세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' - 머니투데이",
-        "published": "Wed, 23 Dec 2026 16:19:28 GMT",
-        "published_kst": "2026-12-24T01:19:28+09:00",
+        "title": "[단독] 동맹국 반사이익 따진다는 美…韓에 中수출통제법 불똥 튀나 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RLWhzRG01WE8zQWNWRGFnemRWMzFZdTN2T0FIZGpnM2lLZkNVMVdLbG44UWhqMUhhdGREYzJickxnUDJhRnRIR3FHaWxocXhySHM4ZkoxTE9IQQ?oc=5",
+        "summary": "[단독] 동맹국 반사이익 따진다는 美…韓에 中수출통제법 불똥 튀나 한국경제 [단독] 동맹국 반사이익 따진다는 美…韓에 中수출통제법 불똥 튀나 - 한국경제",
+        "published": "Wed, 23 Dec 2026 17:33:00 GMT",
+        "published_kst": "2026-12-24T02:33:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "BGF리테일 들썩…유통주 부진 속 '나홀로 강세' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tNlNhaXBCSS1DVEp4R0JDRUhRXzktMGJaekJGb1VHQzltUEQ0Yy00cWkteWJnMy1SanB0Y1otWTAxZHJtb0FqUXBWZ21wSjhjUjZ2Tmcxa04xQQ?oc=5",
-        "summary": "BGF리테일 들썩…유통주 부진 속 '나홀로 강세' 한국경제 BGF리테일 들썩…유통주 부진 속 '나홀로 강세' - 한국경제",
-        "published": "Wed, 23 Dec 2026 16:10:00 GMT",
-        "published_kst": "2026-12-24T01:10:00+09:00",
+        "title": "저장고 포화…내년 상반기 고준위 방폐장 부지 공모 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fYXFnekt2M01ZZGJIUzFzMFBHWTVuR2hxclJCelhSQWxXV3BOOVVncFNiMWYwNms1d1hJUDIxb1duT2JZUnFZa2JDYnpfY1FiTlR2UE0zTm1uUQ?oc=5",
+        "summary": "저장고 포화…내년 상반기 고준위 방폐장 부지 공모 한국경제 저장고 포화…내년 상반기 고준위 방폐장 부지 공모 - 한국경제",
+        "published": "Wed, 23 Dec 2026 17:29:00 GMT",
+        "published_kst": "2026-12-24T02:29:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -112,35 +110,35 @@
     ],
     "world": [
       {
-        "title": "Crypto Mining: China Now Wants to Ban Machine Manufacturing - Cointribune",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2wtWnZCQXJWb1ZZMjY4QXdOaFc2enRET1pjLTVac2ZlU2dMYUE4Uy1VLVREdHktRGlwbG1pUVA5LXFuOWYtRXRhNUl5X0twWkFEaVhxb19UUG0zeVBqcnVkWTZnVlFaSTc1QUpHamp4eENWUG1jYUpNNmNYUUotZ1hWVWJqNjJfRTRlcC1vd2VJOUU0NjFUTXJBR0ZKMDNmRzkwS3ZvMkRCbjBsSmVV?oc=5",
-        "summary": "Crypto Mining: China Now Wants to Ban Machine Manufacturing Cointribune Crypto Mining: China Now Wants to Ban Machine Manufacturing - Cointribune",
-        "published": "Wed, 23 Dec 2026 15:35:00 GMT",
-        "published_kst": "2026-12-24T00:35:00+09:00",
+        "title": "UIU seminar urges AI-driven supply chain resilience - New Age BD",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFl6NjFkdFY1QWpzZ3ZyckRwUGZKOEp6VVNBXzB3NWpBV3hpdzk1dXVtQTFHalMyS2pMbmpRUWVESUZETVU4MUZ1S3ZxUi1zR1JkdUJ4WjV1dU53RXA2Z0hERmRoQ3U5UUVyWVF6Z29YOUVqNU9iMnMwbnRGeGt2bDFtbjNxZTRoOElYV3VrUVU5Q1EycEpVU1RaRWVGUXZVOTNF?oc=5",
+        "summary": "UIU seminar urges AI-driven supply chain resilience New Age BD UIU seminar urges AI-driven supply chain resilience - New Age BD",
+        "published": "Wed, 23 Dec 2026 18:51:37 GMT",
+        "published_kst": "2026-12-24T03:51:37+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Court paves path for $30B of additional tariff refunds - Supply Chain Dive",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQUxDZGR5TVlQb2E2ZDZibkpnUzdmY1dBeGFtVWdCQ3lucTF0eGJVVTRqb0hldGZpVmZvQXNxVnY1OWFXTUFoSnBQX1lZM3dIbWdGbFdqcjZsTEVyUHpJYWZnQ2tDWmUtUkcwR2xxbmgyV0ttMlZsNy1Fd1VRRFhkd2dxQm9rdEtIWkhZNDZocDZ1ZF9NWU5wLVgybG5Ib0k?oc=5",
-        "summary": "Court paves path for $30B of additional tariff refunds Supply Chain Dive Court paves path for $30B of additional tariff refunds - Supply Chain Dive",
-        "published": "Wed, 23 Dec 2026 15:31:15 GMT",
-        "published_kst": "2026-12-24T00:31:15+09:00",
+        "title": "The Year in Logistics 2026: Redrawing Supply Chain Networks - Mexico Business News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXRxc2xLd29Wa0xrM092TEVzeTZPdEdPWHkwTkZ3QkF1ck81UG4zVlpobXBieFNtWDh0amMzcU51UWJfbkplV282clN0U1V2NTZFVEpYREJSeEpqa3BkejRvcUdZS2piQ3N3Y3JHUVdPYnB0emdLNjdsdUExSTFjbnJxc0R1eDB3ODVOSXFkYkh6VWdEX0xnS0VR?oc=5",
+        "summary": "The Year in Logistics 2026: Redrawing Supply Chain Networks Mexico Business News The Year in Logistics 2026: Redrawing Supply Chain Networks - Mexico Business News",
+        "published": "Wed, 23 Dec 2026 17:41:31 GMT",
+        "published_kst": "2026-12-24T02:41:31+09:00",
         "domain": "google.com",
         "key_figures": [
-          "$30"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Defense supply chain not ready for Pentagon’s looming rare earth product import ban - Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNEIxcGFHYVVxV01Bak1kY2hIcFlxbEE5MUU2NDVHVnN1UVc2NnRnZjNidWdlVWF5RUNXanVEbXBVSDlaMjdWUzFZekRQdTM5T0lBdUM4MjZONGdJdThkRlQ2UjI5b2VWOFdoNlpqSFAtRzJLcUw5WVJualFaNUpRdE10eWpzUVptWVF5OFNtMTRoUXFBaEdJZ25EdmE4VmRLT1J1cGZPWlliWThoRmF3alNZalh5MXRqbzdRZXF2aUZBUGw2cUJLNllDd3AzNlBCaGZBX3BpSkh4Ql9y?oc=5",
-        "summary": "Defense supply chain not ready for Pentagon’s looming rare earth product import ban Washington Examiner Defense supply chain not ready for Pentagon’s looming rare earth product import ban - Washington Examiner",
-        "published": "Wed, 23 Dec 2026 10:00:00 GMT",
-        "published_kst": "2026-12-23T19:00:00+09:00",
+        "title": "CPDA Applauds Passage of Bipartisan Farm Bill Advancing Key Crop Protection Supply Chain Priorities - Global Agriculture",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWWFGa3Utc0xJYUh5Uk9YVE10N21vT0tBRWdtSHc2ei1ZRDFaZWJXYWlsZ1dlWE0tSXMxT3A0X1o5R05RNDliTU9ucUE4a0RHaUZ6SWpkNXE0SU5xQ0tia08tWG9hQkhYVGVnalZPYTZqcDhoY0VVNXlZdm9pXzN2aTBadFRaVGNpV0gxUkhqQlIxT2FfdWIyZmZ5RWMzTnZ5eEgzLVd0YjFMdXE5MVA1WDMyWHVyWTFkRHdpb25qV1AyTlFXX2ZCOHVMVVVhTV8yQjJZOFBLQWRwbWtQbHJrVkVhRzRRZw?oc=5",
+        "summary": "CPDA Applauds Passage of Bipartisan Farm Bill Advancing Key Crop Protection Supply Chain Priorities Global Agriculture CPDA Applauds Passage of Bipartisan Farm Bill Advancing Key Crop Protection Supply Chain Priorities - Global Agriculture",
+        "published": "Wed, 23 Dec 2026 15:42:45 GMT",
+        "published_kst": "2026-12-24T00:42:45+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +146,6 @@
       }
     ]
   },
-  "wrap_summary": "WBUR How is Stephen Miller doing as White House chief of staff? / 농협금융 차기 회장에 이세훈 금감원 부원장 한국경제 농협금융 차기 회장에 이세훈 금감원 부원장 - 한국경제 / Crypto Mining: China Now Wants to Ban Machine Manufacturing Cointribune Crypto Mining: China Now Wants to Ban Machine Manufacturing - Cointribune",
+  "wrap_summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap. Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ / 노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 조선일보 노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 - 조선일보 / UIU seminar urges AI-driven supply chain resilience New Age BD UIU seminar urges AI-driven supply chain resilience - New Age BD",
   "invest_summary": ""
 }
