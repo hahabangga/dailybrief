@@ -1,149 +1,46 @@
 {
   "date": "2026-12-23",
-  "generated_at_utc": "2026-12-22T19:49:33Z",
-  "cutoff_kst": "2026-12-23T04:49:00+09:00",
+  "generated_at_utc": "2026-12-23T01:49:41Z",
+  "cutoff_kst": "2026-12-23T10:49:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-        "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading. Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-        "published": "Tue, 22 Dec 2026 19:45:25 GMT",
-        "published_kst": "2026-12-23T04:45:25+09:00",
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple. Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "published": "Tue, 22 Dec 2026 23:56:51 GMT",
+        "published_kst": "2026-12-23T08:56:51+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-        "summary": "Gold hits more than three-week low as energy-driven inflation fears lift yields Reuters Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-        "published": "Tue, 22 Dec 2026 19:42:37 GMT",
-        "published_kst": "2026-12-23T04:42:37+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump Library foundation buying Red Cross HQ for White House 'expansion' - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWtYUFVVcGdjQmJIMHFBbDgzeGJfcTNxb1k5NU9wRXBuTEVqQXgxOGJaUmQ0VlpKVXZnMzk0aDZGaTBoSnprcFVMMHFBeXlWcVZUQkpIZ0daM2ZqeUJjRUoySXNaMGZ6YlBkRGNTWGNCS1lReVd0dlNnRnJvOTljcTMxbno4N2RmTFgtQkNIRXp4NEJhTXVybjVIRHM3QUIyVlIxNEx3?oc=5",
-        "summary": "Trump Library foundation buying Red Cross HQ for White House 'expansion' USA Today Trump Library foundation buying Red Cross HQ for White House 'expansion' - USA Today",
-        "published": "Tue, 22 Dec 2026 19:30:00 GMT",
-        "published_kst": "2026-12-23T04:30:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump taps Jarrod Agen to serve as White House communications director - MS NOW",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQzhTRTJ1cWEwbUZ3UmJRaGtnVzNiNGRoS3hPOWNIXzAzR2s5cG5pVTRlSm1ESV82amdjcHliOEVZYzNqTEFlSHNBOXlDbEJhaExaSGxHd09sTmRNZGFBcE1UWGV3WV9oT0Y1ekFRUDlnQmd3VVk3dnl0SmxJLUVWUlRtVQ?oc=5",
-        "summary": "Trump taps Jarrod Agen to serve as White House communications director MS NOW Trump taps Jarrod Agen to serve as White House communications director - MS NOW",
-        "published": "Tue, 22 Dec 2026 19:29:36 GMT",
-        "published_kst": "2026-12-23T04:29:36+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-        "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-        "summary": "Congress passed a bill to tighten chip export controls. Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-        "published": "Tue, 22 Dec 2026 19:14:27 GMT",
-        "published_kst": "2026-12-23T04:14:27+09:00",
+        "title": "Cramer's lightning round: Buy IBM",
+        "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+        "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed. Cramer's lightning round: Buy IBM",
+        "published": "Tue, 22 Dec 2026 23:55:01 GMT",
+        "published_kst": "2026-12-23T08:55:01+09:00",
         "domain": "cnbc.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-        "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-        "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump. Israel's Eisenkot lands in Florida for first meeting with Trump",
-        "published": "Tue, 22 Dec 2026 18:49:03 GMT",
-        "published_kst": "2026-12-23T03:49:03+09:00",
+        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+        "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt. Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "published": "Tue, 22 Dec 2026 23:45:21 GMT",
+        "published_kst": "2026-12-23T08:45:21+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "kr": [
-      {
-        "title": "美, 한국 등 동맹국 대상 방산기술 규제 완화…부품까지 면제 확대 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxMm9OTzJjVVhtQmh4ZngxbXp0WElVaWttNmlXYXBqUVJBU1RoM2RsbE96Mk5xd2h2Z21PUW8zUEkySkJLMHFPdkpwcmZ0dUktWnNTLTM3dkFuVFY1MHlKSF9JbDFwMEdn0gFuQVVfeXFMUDd1NU4xSDZwM0trSFg4NENmOG9vRnZBTUtIS1l5aHJoWm1wcmkyc28zWC1JcDhmLVNwcklXZFVyWmtjZFQxbjZLUmVmNDh3NVRyenRJN1VUNENTU3dBRUo4Z2UyLV91RE1VTnVUZFE?oc=5",
-        "summary": "美, 한국 등 동맹국 대상 방산기술 규제 완화…부품까지 면제 확대 머니투데이 美, 한국 등 동맹국 대상 방산기술 규제 완화…부품까지 면제 확대 - 머니투데이",
-        "published": "Tue, 22 Dec 2026 16:52:45 GMT",
-        "published_kst": "2026-12-23T01:52:45+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 - VOA 한국어 홈페이지",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zLUlfSjBGWHo3X3NnMzYxakRtanowQmR1dkUxZUpMa2ktdy1peFVYY2xqWUFuZWZrZUJ0WC1yYjgzSVVRWTUtbFBxNWRMXzF30gFTQVVfeXFMUGVmSXlFMU1STGZFZTk4d0FzVWhXVGxuQUJjR3hyOUNRY2xjandvb2dfZXVmT3NJcFV5UW5DUFNuWWJZa2RHSmVsb0xva2k4Q2g4OE0?oc=5",
-        "summary": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 VOA 한국어 홈페이지 미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 - VOA 한국어 홈페이지",
-        "published": "Tue, 22 Dec 2026 15:29:09 GMT",
-        "published_kst": "2026-12-23T00:29:09+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "美, 한국 등 동맹국에 방산부품 재수출·국방기술 이전 규제 완화…내년 2월 22일 발효 - 파이낸셜뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZjBJdHZtU3BMQlV4NmV0eWxKejhpNDZ0S2dTeTVEczRwRUFNdGRabHZlWk5HNGZfTTFaZFV5UERoTzBtZHN0M25xc0NwaGozN0tRX3JhdHRqUQ?oc=5",
-        "summary": "美, 한국 등 동맹국에 방산부품 재수출·국방기술 이전 규제 완화…내년 2월 22일 발효 파이낸셜뉴스 美, 한국 등 동맹국에 방산부품 재수출·국방기술 이전 규제 완화…내년 2월 22일 발효 - 파이낸셜뉴스",
-        "published": "Tue, 22 Dec 2026 15:23:17 GMT",
-        "published_kst": "2026-12-23T00:23:17+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
-      {
-        "title": "Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director - SeafoodSource",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTFtTzRpWUVYTDNIdmxkUDlSSk5sZFJpS3UxWC1wZlZyQ25EUXltczRHdmw3SW5VNTBRRERwZ2RQaGhLTVZ0TGVacnRjQXBvcGV3MGlpWWF4M3MzeUNjeEtUZVYtMUJSeHRRTmFVZHBnQW1sVTlEM3plMjYtWExoWF9HS3dDa2NaeDdOTGpNME9XY3Z6NFlZZFdiQUN6eURVT09JYk5mM1BkVDluY0tXVTdFZkZXbFhIRFdZTlgzaFE1Ni1DLTFfd3lhenBWX21TZ1JjOXkyZ2J6bzhsN2lwNldjYzRkN2c?oc=5",
-        "summary": "Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director SeafoodSource Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director - SeafoodSource",
-        "published": "Tue, 22 Dec 2026 19:33:30 GMT",
-        "published_kst": "2026-12-23T04:33:30+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "EU and Netherlands Push Back on New U.S. Chip Restrictions - Broadband Breakfast",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHVIR0ZTVEItZURtMF8yY0xrVEVhdFE0dUNTd243LWQ4eFRGX0NLR3cxdi1pM0VoYUNfNm5jd3FVMTNNdVhGN2JodzNFMmlPTVBYenF6MzJHaTB0Q05xV1NUQkFfWktMUnoyQ21NZVBIcm5VekJrWm1qb2toQkdPMy1ZSUpuWXItYjcybHpQa2tSUGs?oc=5",
-        "summary": "Chip Restrictions Broadband Breakfast EU and Netherlands Push Back on New U.S. Chip Restrictions - Broadband Breakfast",
-        "published": "Tue, 22 Dec 2026 18:57:57 GMT",
-        "published_kst": "2026-12-23T03:57:57+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Form 4 Dollar General Corp: Roderick J. West (EVP, Global Supply Chain) For: 18 December - Investing.com India",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU3BDa1gwM3FhTGxzanlETmU3UmE4ZEk4VElpLWUyRGxWekJZTkxIZnpzZG9Uc1RIRGJ0OHpWaU1xeUlCTEh1TkhrYXk0Q2h1T2JTSjJ6aEozOXVDU1oxNVpOZlZqNUozWFRRR1J5Yy1kMHhUZGxvNC12MTRLelZHeXZTd210WWZFU1IzSnRlN2ZyV05kY19lRlVwQkFnb1FUSTVQdWFhSjJnbTRNM25oR1RlUFVpd3pRbWMwWDdGUkdKSFZ5T3c2d3pzRndfNkxVcURsSVVLNkd2UUE?oc=5",
-        "summary": "West (EVP, Global Supply Chain) For: 18 December Investing.com India Form 4 Dollar General Corp: Roderick J. West (EVP, Global Supply Chain) For: 18 December - Investing.com India",
-        "published": "Tue, 22 Dec 2026 18:23:17 GMT",
-        "published_kst": "2026-12-23T03:23:17+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ]
+    "kr": [],
+    "world": []
   },
-  "wrap_summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading. Another setback for Nvidia — plus, what to make of Meta's latest move in AI / 美, 한국 등 동맹국 대상 방산기술 규제 완화…부품까지 면제 확대 머니투데이 美, 한국 등 동맹국 대상 방산기술 규제 완화…부품까지 면제 확대 - 머니투데이 / Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director SeafoodSource Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director - SeafoodSource",
+  "wrap_summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple. Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
   "invest_summary": ""
 }
