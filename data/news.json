@@ -1,117 +1,113 @@
 {
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T01:59:41Z",
-  "cutoff_kst": "2026-12-24T10:59:00+09:00",
+  "generated_at_utc": "2026-12-24T07:58:48Z",
+  "cutoff_kst": "2026-12-24T16:58:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjVWdDkwQk9MaDNMX2E2NlhUQkJiWm1UbXdsTElpVWFuZTl1X190aVJCNFNBMkRMU29Vd1hJamNKRVY5VzkzOTBnazF3M0UtaWJldzlJNG9Ecmd3aWdMNTNsbm1NY0h1TkFELVNPdkt0MEZNRHo0TXVITlg0MXRvU3p0WXJ3aE1IQTJWODJGUDJfV1RvVHFBVzdUaW1RVTMzYjNZYUZyX0w3Nzh3U2FPUkpjTU1zZllpMlFYY1lRRjNwYmM?oc=5",
-        "summary": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets FXStreet British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet",
-        "published": "Thu, 24 Dec 2026 01:15:51 GMT",
-        "published_kst": "2026-12-24T10:15:51+09:00",
+        "title": "U.S. inflation up 3.8% in November, GDP 3.4% - The Black Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjBWTGJMX3FIUnZJV0xDYUpIaExEdGlfdlJacEhpanZxRUZSdzZtaXBwQ1BwUThzWUFDRjZwVzFkV3piYmdMZW8zRGtfV2t1QWY0eGpfc0Jwd1UwMHVJZGJIQ0NUelZHcGRrRkRHeXdpNDM4NkVtN0h3SmxfSksxTkFTbw?oc=5",
+        "summary": "inflation up 3.8% in November, GDP 3.4% The Black Chronicle U.S.",
+        "published": "Thu, 24 Dec 2026 07:44:48 GMT",
+        "published_kst": "2026-12-24T16:44:48+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2750"
+          "3.8%",
+          "3.4%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "U.S. core PCE inflation in November rises to highest in last 3 years - China Economic Net",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEdHk2Nm1KaUJSeVNIZkVzNGVzMHB4VTlwYlkyZHpCVUp2Mi1Rb1J2cW9EdWc3WnhKaUdNMjN1Wk1wT09xeXlNc2xHazBiRVJtWFR1SWZmcFJveGFWOVZhZ1U2Tkh0ZGlWeWc?oc=5",
-        "summary": "core PCE inflation in November rises to highest in last 3 years China Economic Net U.S.",
-        "published": "Thu, 24 Dec 2026 01:02:00 GMT",
-        "published_kst": "2026-12-24T10:02:00+09:00",
+        "title": "House Democrats tap high-powered lawyer on brink of Trump probes - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmc4VXRIYnNvb2VGdjl3SnczdnNsaFhrTGZQWWtoQjduaGtGUkktMmI5UGhac0JQZmFQdVpGTXhhMkpEMmxheVV1cGZWVFJVQ212NUVHMW54RmxtT2VybjRQUXN4Q1hfY3dNUV9CRGMtcUNlcktmdFZJY19tZXJrZlBZcTVPaldTb3J0UEktb2xfUEJhMFVBeWluS2ZGNE9qdG5FV3c0LWs3MDhLLTBF?oc=5",
+        "summary": "House Democrats tap high-powered lawyer on brink of Trump probes The Washington Post House Democrats tap high-powered lawyer on brink of Trump probes - The Washington Post",
+        "published": "Thu, 24 Dec 2026 07:11:04 GMT",
+        "published_kst": "2026-12-24T16:11:04+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-        "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-        "summary": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses Bitmine is down about 51% this year, while ether is down 48%.",
-        "published": "Thu, 24 Dec 2026 00:40:47 GMT",
-        "published_kst": "2026-12-24T09:40:47+09:00",
+        "title": "Gold drifts higher as dollar rally pauses - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+        "summary": "Gold drifts higher as dollar rally pauses Reuters Gold drifts higher as dollar rally pauses - Reuters",
+        "published": "Thu, 24 Dec 2026 07:03:17 GMT",
+        "published_kst": "2026-12-24T16:03:17+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+        "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture. From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "published": "Thu, 24 Dec 2026 06:41:17 GMT",
+        "published_kst": "2026-12-24T15:41:17+09:00",
         "domain": "cnbc.com",
         "key_figures": [
-          "$188",
-          "51%",
-          "48%"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-        "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-        "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million. Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-        "published": "Thu, 24 Dec 2026 00:27:47 GMT",
-        "published_kst": "2026-12-24T09:27:47+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$11",
-          "7%",
-          "$700"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-        "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-        "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data. Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-        "published": "Wed, 23 Dec 2026 23:58:09 GMT",
-        "published_kst": "2026-12-24T08:58:09+09:00",
+        "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+        "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change. The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "published": "Thu, 24 Dec 2026 06:07:43 GMT",
+        "published_kst": "2026-12-24T15:07:43+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-        "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated Reuters Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
-        "published": "Wed, 23 Dec 2026 23:39:48 GMT",
-        "published_kst": "2026-12-24T08:39:48+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+        "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+        "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+        "published": "Thu, 24 Dec 2026 06:00:02 GMT",
+        "published_kst": "2026-12-24T15:00:02+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027",
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "최태원, 노소영에 재산분할금 9440억원 지급 확정 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NkJDa0o0T0lDcnN3Sm9KdU5MYjBzdC1BMm1oWHI4cGRLcDlxMXdSWGZDNXhvcy1ZNVBvZ201WFZOTm5Jdm1OSmxES2NCbFlDc1B0VURLLUZOQQ?oc=5",
-        "summary": "최태원, 노소영에 재산분할금 9440억원 지급 확정 한국경제 최태원, 노소영에 재산분할금 9440억원 지급 확정 - 한국경제",
-        "published": "Thu, 24 Dec 2026 01:47:40 GMT",
-        "published_kst": "2026-12-24T10:47:40+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "9440"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KSnpnTWFVLTFBRlZaTmlfSFlZcGZESms5WS1Eb2sxMEJjOGNkR1IydUt5WGpZcXhuNklYdmxUSFFydDhYNUdfeEl3b1BybjhqcmQyckJUcWtweWNGcWtUdVpxTzNrZlBqRmlN0gFwQVVfeXFMTTZmTmtzemNWeDR0RWtwNEtQVDVCX05BejNzZXZwLWU0X1QwTXB0VHhIWHRmWFRpZERWeTZpZWp2NjJmaUp5OXRuRmJ0cmhkUmFQN2dXR1JqandpVkptMGhaSHNFeEFSSG4zX2pfbGgxcg?oc=5",
-        "summary": "세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' 머니투데이 세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' - 머니투데이",
-        "published": "Thu, 24 Dec 2026 01:27:36 GMT",
-        "published_kst": "2026-12-24T10:27:36+09:00",
+        "title": "금융위 금융정책국장에 이동훈 대변인 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQWkzT29nOFpTeG9lSUFkSG9fZ004ZEl1bDFBOHctYWthLWNXbjN5bkRud0gzckFidFRTMGxwaE4wOE1mZ0lYNnBUM3NFd3ZpV1hGam5JMkhUQQ?oc=5",
+        "summary": "금융위 금융정책국장에 이동훈 대변인 한국경제 금융위 금융정책국장에 이동훈 대변인 - 한국경제",
+        "published": "Thu, 24 Dec 2026 07:55:32 GMT",
+        "published_kst": "2026-12-24T16:55:32+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "테너 백석종, 美메트 오페라의 마지막 밤 장식한다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbnBONXN0aVpEMjM3Y1lXMjRMVUdIckV6eXF2YkhuZ1BEeDFkQ19rZVN2UmhBZlVkSV9iYW96VmZ3SHZqQWNUYXBpRmFocV9ocFlwUkZyVXFLQQ?oc=5",
-        "summary": "테너 백석종, 美메트 오페라의 마지막 밤 장식한다 한국경제 테너 백석종, 美메트 오페라의 마지막 밤 장식한다 - 한국경제",
-        "published": "Thu, 24 Dec 2026 01:18:17 GMT",
-        "published_kst": "2026-12-24T10:18:17+09:00",
+        "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
+        "summary": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께 한국경제 '낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께 - 한국경제",
+        "published": "Thu, 24 Dec 2026 07:33:35 GMT",
+        "published_kst": "2026-12-24T16:33:35+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일) - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93cjFmNnBudnJKMDh5bHJZTXJVTkgxZDc0amRBUkNfRnZTbnhjWHZXV0cwcGN1S2xySUk0aWJwbVA3RmpxVXg3clNGRURiQnZNRTJPbGpIbjNrdw?oc=5",
+        "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일) - 한국경제",
+        "published": "Thu, 24 Dec 2026 07:13:43 GMT",
+        "published_kst": "2026-12-24T16:13:43+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -119,6 +115,28 @@
       }
     ],
     "world": [
+      {
+        "title": "China Releases Report on U.S. WTO Violations, Criticizing 'Supply Chain Disruption' - news.sbs.co.kr",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EYUFjVmxVVHVmVjhSLTFDbFpvem9sQXBfUkRCdzhMQ01rS0NtaHdOQVBIN0dkU29hUFlTalZfUDRsSmtQb3FZOXhuX014U2U1VTl5aEtqaUZUN3JTWlc0bGdlRTNBMFhVWTBCb2t3?oc=5",
+        "summary": "WTO Violations, Criticizing 'Supply Chain Disruption' news.sbs.co.kr China Releases Report on U.S. WTO Violations, Criticizing 'Supply Chain Disruption' - news.sbs.co.kr",
+        "published": "Thu, 24 Dec 2026 06:36:03 GMT",
+        "published_kst": "2026-12-24T15:36:03+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "DHL Supply Chain Advances AI-Powered Robotics in Warehouse Operations - Machine Maker",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEo2Z2dDM0hFc1llMXNubDVGaEdVYXhKMWNjQkxnaTZYU1hkM0Z5aFZOR24wa1VKZ3JTMnhJcHVnU0lkdmh6aWtwTmNOSG0zdFByZzN4VHE1R085QnJzUFZwVDJxMzVDZjFhNWpxVk8tU3BsOFZXRUZyd0Rjd2ROYlBmMUdTUExqRVJKZzZMVFJtRHRZWDNpTFlRUUFrbGkzRGF2SW5B?oc=5",
+        "summary": "DHL Supply Chain Advances AI-Powered Robotics in Warehouse Operations Machine Maker DHL Supply Chain Advances AI-Powered Robotics in Warehouse Operations - Machine Maker",
+        "published": "Thu, 24 Dec 2026 05:37:02 GMT",
+        "published_kst": "2026-12-24T14:37:02+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "China’s AI industry races to rebuild its chip supply chain - ThinkChina",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmlCanhpeXJBZUJkY1h6VnB5NU5MdFFfWXdQZHdkZHRYUmh0MWRrUnZGS0tPWmpXR3JWcWpsUjdLdGN3THlfS1NtOWtCckFaVlR1eXR1UUYtVUs0UlJHcmdCaDVaS3U2UzNLSlZYbnplQUVHV3JxNFRHYVVoTVpmcWdDcFNCWl80QlJ6bDV6YzRFTXZRSVE?oc=5",
@@ -129,33 +147,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Tariffs, war and automation: A visual look at 2026 supply chains - Supply Chain Dive",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW1WdF9IemJyQkpSMnVGNW82UzNaLXlubGNmTnEzTXBQZGRwMjBHUnNnbWUwRnVBV2ROS2FaVjVtV0dBZlhJc2NfUUlrTHF3S1lJWk1aV29ONm5RaHhZVkdsZlBoS0lsLUhPRV9jLVJRQVEzWTB4TXRCWnlFYWVqVkpwN3l5SmFfMzR6OG1aek84MXZOMXZHYnE1V3lqRFl1dU5XZWxlcWc0NHc?oc=5",
-        "summary": "Tariffs, war and automation: A visual look at 2026 supply chains Supply Chain Dive Tariffs, war and automation: A visual look at 2026 supply chains - Supply Chain Dive",
-        "published": "Wed, 23 Dec 2026 22:00:28 GMT",
-        "published_kst": "2026-12-24T07:00:28+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0psbEE5NmM4YTM3bkJSS1RGZ3QtUkZsenVWRWUyNUZyZU95MHpjYkZCek9STnc2MHpKbl91dkgxUElvai1jcFdnMUFvV2dmZ0piTTRjcEhpQU95QXF2TG92UURselNaaEVGd09XS0U3cFhpQUpBcmwtZlpsWVl5cEpTNDB6Q2pwZkE?oc=5",
-        "summary": "Sanctions now cover a fifth of global crude tanker capacity Splash247 Sanctions now cover a fifth of global crude tanker capacity - Splash247",
-        "published": "Wed, 23 Dec 2026 20:58:06 GMT",
-        "published_kst": "2026-12-24T05:58:06+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets FXStreet British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet / 최태원, 노소영에 재산분할금 9440억원 지급 확정 한국경제 최태원, 노소영에 재산분할금 9440억원 지급 확정 - 한국경제 / China’s AI industry races to rebuild its chip supply chain ThinkChina China’s AI industry races to rebuild its chip supply chain - ThinkChina",
+  "wrap_summary": "inflation up 3.8% in November, GDP 3.4% The Black Chronicle U.S. / 금융위 금융정책국장에 이동훈 대변인 한국경제 금융위 금융정책국장에 이동훈 대변인 - 한국경제 / WTO Violations, Criticizing 'Supply Chain Disruption' news.sbs.co.kr China Releases Report on U.S. WTO Violations, Criticizing 'Supply Chain Disruption' - news.sbs.co.kr",
   "invest_summary": ""
 }
