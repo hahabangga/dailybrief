@@ -1,40 +1,50 @@
 {
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T07:58:48Z",
-  "cutoff_kst": "2026-12-24T16:58:00+09:00",
+  "generated_at_utc": "2026-12-24T12:51:08Z",
+  "cutoff_kst": "2026-12-24T21:51:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "U.S. inflation up 3.8% in November, GDP 3.4% - The Black Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjBWTGJMX3FIUnZJV0xDYUpIaExEdGlfdlJacEhpanZxRUZSdzZtaXBwQ1BwUThzWUFDRjZwVzFkV3piYmdMZW8zRGtfV2t1QWY0eGpfc0Jwd1UwMHVJZGJIQ0NUelZHcGRrRkRHeXdpNDM4NkVtN0h3SmxfSksxTkFTbw?oc=5",
-        "summary": "inflation up 3.8% in November, GDP 3.4% The Black Chronicle U.S.",
-        "published": "Thu, 24 Dec 2026 07:44:48 GMT",
-        "published_kst": "2026-12-24T16:44:48+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "3.8%",
-          "3.4%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "House Democrats tap high-powered lawyer on brink of Trump probes - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmc4VXRIYnNvb2VGdjl3SnczdnNsaFhrTGZQWWtoQjduaGtGUkktMmI5UGhac0JQZmFQdVpGTXhhMkpEMmxheVV1cGZWVFJVQ212NUVHMW54RmxtT2VybjRQUXN4Q1hfY3dNUV9CRGMtcUNlcktmdFZJY19tZXJrZlBZcTVPaldTb3J0UEktb2xfUEJhMFVBeWluS2ZGNE9qdG5FV3c0LWs3MDhLLTBF?oc=5",
-        "summary": "House Democrats tap high-powered lawyer on brink of Trump probes The Washington Post House Democrats tap high-powered lawyer on brink of Trump probes - The Washington Post",
-        "published": "Thu, 24 Dec 2026 07:11:04 GMT",
-        "published_kst": "2026-12-24T16:11:04+09:00",
+        "title": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHBfMVVmZS1IeUtnYng1ek9vVDA3eWdsMWtNN3lFQlZ5emNtU0Y1bFZqY09HUFB3Mm9reGxkTkNVUmlWWVRUSDJTRW9fLVlpU2Z2REVUODIwd2NuTHlYQlo5eUpDZVc5Z2gzR0VSMHM1WTVfQ0lZSnloaklmYUNMRGxKcktHMURjc3lkaEVRNXU2MG1xSG1jcE1jbkRBdmNodHFubU9PazFzaDdQbUZsMjBlVQ?oc=5",
+        "summary": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices FXStreet Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices - FXStreet",
+        "published": "Thu, 24 Dec 2026 12:35:41 GMT",
+        "published_kst": "2026-12-24T21:35:41+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold drifts higher as dollar rally pauses - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-        "summary": "Gold drifts higher as dollar rally pauses Reuters Gold drifts higher as dollar rally pauses - Reuters",
-        "published": "Thu, 24 Dec 2026 07:03:17 GMT",
-        "published_kst": "2026-12-24T16:03:17+09:00",
+        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+        "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+        "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year. 12 anonymous executives predict the events that will shake up sports and media in 2027",
+        "published": "Thu, 24 Dec 2026 11:30:34 GMT",
+        "published_kst": "2026-12-24T20:30:34+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+        "summary": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path Bloomberg.com Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+        "published": "Thu, 24 Dec 2026 11:24:22 GMT",
+        "published_kst": "2026-12-24T20:24:22+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US-China trade truce gives stocks Christmas lift - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5",
+        "summary": "US-China trade truce gives stocks Christmas lift Yahoo Finance US-China trade truce gives stocks Christmas lift - Yahoo Finance",
+        "published": "Thu, 24 Dec 2026 11:22:05 GMT",
+        "published_kst": "2026-12-24T20:22:05+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -63,51 +73,37 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-        "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-        "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-        "published": "Thu, 24 Dec 2026 06:00:02 GMT",
-        "published_kst": "2026-12-24T15:00:02+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2027",
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "금융위 금융정책국장에 이동훈 대변인 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQWkzT29nOFpTeG9lSUFkSG9fZ004ZEl1bDFBOHctYWthLWNXbjN5bkRud0gzckFidFRTMGxwaE4wOE1mZ0lYNnBUM3NFd3ZpV1hGam5JMkhUQQ?oc=5",
-        "summary": "금융위 금융정책국장에 이동훈 대변인 한국경제 금융위 금융정책국장에 이동훈 대변인 - 한국경제",
-        "published": "Thu, 24 Dec 2026 07:55:32 GMT",
-        "published_kst": "2026-12-24T16:55:32+09:00",
+        "title": "한국철도 강원본부, ‘탄소Down, 초록Up’ 캠페인 전개 - 참뉴스",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Mc1ViYzAzSEM2MzJVLTJJeUJtXzhQcXA3TVhxdnN2alhiazFRVHJucnJEZ1llQUVwcDJmUU5WRGE2Q0VadWdsV1NMdlJzc3AyOEVmOUlIVm8xdkxKaUVmdEgzakNEbWNOa0pj?oc=5",
+        "summary": "한국철도 강원본부, ‘탄소Down, 초록Up’ 캠페인 전개 참뉴스 한국철도 강원본부, ‘탄소Down, 초록Up’ 캠페인 전개 - 참뉴스",
+        "published": "Thu, 24 Dec 2026 07:24:11 GMT",
+        "published_kst": "2026-12-24T16:24:11+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
-        "summary": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께 한국경제 '낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께 - 한국경제",
-        "published": "Thu, 24 Dec 2026 07:33:35 GMT",
-        "published_kst": "2026-12-24T16:33:35+09:00",
+        "title": "‘진보 원로’ 최장집 등 정치학자 112명 “국회, 조희대 탄핵 재론하라” - 주간조선",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TTGIwbDZIaldzNVVMcXVnMjBUQWdVeXFYWWYyeEFUWkhTRlVubWRCSEc5WDcxd3JJQlZObmVIM2E5VXNnTHZ5YnN3ZV90OHNmb2t4eXQzWHZNVlNSTnFxa1Zqam9rQzQtNGtF?oc=5",
+        "summary": "‘진보 원로’ 최장집 등 정치학자 112명 “국회, 조희대 탄핵 재론하라” 주간조선 ‘진보 원로’ 최장집 등 정치학자 112명 “국회, 조희대 탄핵 재론하라” - 주간조선",
+        "published": "Thu, 24 Dec 2026 07:06:32 GMT",
+        "published_kst": "2026-12-24T16:06:32+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일) - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93cjFmNnBudnJKMDh5bHJZTXJVTkgxZDc0amRBUkNfRnZTbnhjWHZXV0cwcGN1S2xySUk0aWJwbVA3RmpxVXg3clNGRURiQnZNRTJPbGpIbjNrdw?oc=5",
-        "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일) - 한국경제",
-        "published": "Thu, 24 Dec 2026 07:13:43 GMT",
-        "published_kst": "2026-12-24T16:13:43+09:00",
+        "title": "한국 특허 등록 300만 호… 주인공은 'AI 반도체 설계' - 한국일보",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85QW56dnVVNWZlSnNreVlzMFJmZU96dkdaYS1fTTBLc3g5V3FrWGhScEZFLVowbWdaRmg1Qk5ORndRTV93cTl2bll2cWkyOF9FYUFxV2VyQ2Vzd1hYMEUxTFFkQXVWS016MEZtMk1n0gFzQVVfeXFMT1Z0TzluTlZfSlZFYjloNGJQNk0xV3hnVGlJekx5VEJSblF0cUd4M3NLOE1DYzBfa3EzaWg5SUs4YktoejdzRmZUTEQtZk93dGs3di11YU5xa0dEM3pYRXpRUWx4MVZCV1ZJRG9TOXR2ZXhiYw?oc=5",
+        "summary": "한국 특허 등록 300만 호… 주인공은 'AI 반도체 설계' 한국일보 한국 특허 등록 300만 호… 주인공은 'AI 반도체 설계' - 한국일보",
+        "published": "Thu, 24 Dec 2026 06:53:00 GMT",
+        "published_kst": "2026-12-24T15:53:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -116,33 +112,33 @@
     ],
     "world": [
       {
-        "title": "China Releases Report on U.S. WTO Violations, Criticizing 'Supply Chain Disruption' - news.sbs.co.kr",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EYUFjVmxVVHVmVjhSLTFDbFpvem9sQXBfUkRCdzhMQ01rS0NtaHdOQVBIN0dkU29hUFlTalZfUDRsSmtQb3FZOXhuX014U2U1VTl5aEtqaUZUN3JTWlc0bGdlRTNBMFhVWTBCb2t3?oc=5",
-        "summary": "WTO Violations, Criticizing 'Supply Chain Disruption' news.sbs.co.kr China Releases Report on U.S. WTO Violations, Criticizing 'Supply Chain Disruption' - news.sbs.co.kr",
-        "published": "Thu, 24 Dec 2026 06:36:03 GMT",
-        "published_kst": "2026-12-24T15:36:03+09:00",
+        "title": "Three decades of U.S.–Kazakhstan partnership offer lessons for the future of global supply chains - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWdTWHA1V25UTjBDaVZBMVU4XzRhblN2SUNzbzU0eVIyemJiejhUZlVGSFZZUW91dG1TMnpMTDR0TU9jNTJTRmJLd2tzQ2lLNklleVd5SF9ORGNOMmdYNkp6eldSTENsN3JyUUJaU0lGMU1MUlJvYzdrZ0NNdTk1QmhVSFFCdXhDN1pJNC12QjNOYXNzdmtPWHpMcXJFWUhY?oc=5",
+        "summary": "Three decades of U.S.–Kazakhstan partnership offer lessons for the future of global supply chains Fortune Three decades of U.S.–Kazakhstan partnership offer lessons for the future of global supply chains - Fortune",
+        "published": "Thu, 24 Dec 2026 12:00:00 GMT",
+        "published_kst": "2026-12-24T21:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "DHL Supply Chain Advances AI-Powered Robotics in Warehouse Operations - Machine Maker",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEo2Z2dDM0hFc1llMXNubDVGaEdVYXhKMWNjQkxnaTZYU1hkM0Z5aFZOR24wa1VKZ3JTMnhJcHVnU0lkdmh6aWtwTmNOSG0zdFByZzN4VHE1R085QnJzUFZwVDJxMzVDZjFhNWpxVk8tU3BsOFZXRUZyd0Rjd2ROYlBmMUdTUExqRVJKZzZMVFJtRHRZWDNpTFlRUUFrbGkzRGF2SW5B?oc=5",
-        "summary": "DHL Supply Chain Advances AI-Powered Robotics in Warehouse Operations Machine Maker DHL Supply Chain Advances AI-Powered Robotics in Warehouse Operations - Machine Maker",
-        "published": "Thu, 24 Dec 2026 05:37:02 GMT",
-        "published_kst": "2026-12-24T14:37:02+09:00",
+        "title": "One-fifth of global crude tanker capacity faces sanctions, says Clarksons - safety4sea",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUFrc0V4VWpxYm56MHU3STdhNmZQM2RHanFpbVZrWnVyMk9BOUs5aHVGOXhhdnZrVjdpMVJjZVlQREMwV3N0UVRRY0xUYWVNVXgwUEpRTmlpTGlOSFY0LW95em1SRUYyWlVLTVljZG5mTjdjdnhDZjhrQ0duNGZRelV6QnhURGtnRXJ3WVJVUDF2Yml5aS1xM0RXWEg?oc=5",
+        "summary": "One-fifth of global crude tanker capacity faces sanctions, says Clarksons safety4sea One-fifth of global crude tanker capacity faces sanctions, says Clarksons - safety4sea",
+        "published": "Thu, 24 Dec 2026 10:34:13 GMT",
+        "published_kst": "2026-12-24T19:34:13+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China’s AI industry races to rebuild its chip supply chain - ThinkChina",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmlCanhpeXJBZUJkY1h6VnB5NU5MdFFfWXdQZHdkZHRYUmh0MWRrUnZGS0tPWmpXR3JWcWpsUjdLdGN3THlfS1NtOWtCckFaVlR1eXR1UUYtVUs0UlJHcmdCaDVaS3U2UzNLSlZYbnplQUVHV3JxNFRHYVVoTVpmcWdDcFNCWl80QlJ6bDV6YzRFTXZRSVE?oc=5",
-        "summary": "China’s AI industry races to rebuild its chip supply chain ThinkChina China’s AI industry races to rebuild its chip supply chain - ThinkChina",
-        "published": "Thu, 24 Dec 2026 01:00:00 GMT",
-        "published_kst": "2026-12-24T10:00:00+09:00",
+        "title": "Opinion: Why building a competitive UK supply chain is our greatest energy security imperative - Energy Voice",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeWNuVjJBY3ZHTEVFY1h4TU9wVUVUUnItQmdJMHYwZ2Utejl5and4ZVgzMnFUdGI0ZVBnNm1rRlVvUmV0TkwwajNrR05TbXRuSzBOdl9QRXZfenNTZDllWnU3dnN3YzV5ekNqbDE0R1U1QS1xLV9fV3AzM3pneHZCeHNBSEJQNXlJLXRleUI3X1JRY3I5bXFLdEtQWFRTRnFlWk91enhIVFY2LTRfTEpkcU9hc0ZwNHlaQTNCY29WSTdlN295clVOajBOLU5LYnVaNGNlV1U3dGlNRWpkc1U2WVk3a2tsd3JvOHU4RVJqOVZPMWZuT2c?oc=5",
+        "summary": "Opinion: Why building a competitive UK supply chain is our greatest energy security imperative Energy Voice Opinion: Why building a competitive UK supply chain is our greatest energy security imperative - Energy Voice",
+        "published": "Thu, 24 Dec 2026 07:48:02 GMT",
+        "published_kst": "2026-12-24T16:48:02+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -150,6 +146,6 @@
       }
     ]
   },
-  "wrap_summary": "inflation up 3.8% in November, GDP 3.4% The Black Chronicle U.S. / 금융위 금융정책국장에 이동훈 대변인 한국경제 금융위 금융정책국장에 이동훈 대변인 - 한국경제 / WTO Violations, Criticizing 'Supply Chain Disruption' news.sbs.co.kr China Releases Report on U.S. WTO Violations, Criticizing 'Supply Chain Disruption' - news.sbs.co.kr",
+  "wrap_summary": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices FXStreet Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices - FXStreet / 한국철도 강원본부, ‘탄소Down, 초록Up’ 캠페인 전개 참뉴스 한국철도 강원본부, ‘탄소Down, 초록Up’ 캠페인 전개 - 참뉴스 / Three decades of U.S.–Kazakhstan partnership offer lessons for the future of global supply chains Fortune Three decades of U.S.–Kazakhstan partnership offer lessons for the future of global supply chains - Fortune",
   "invest_summary": ""
 }
