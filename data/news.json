@@ -1,73 +1,81 @@
 {
   "date": "2026-12-24",
-  "generated_at_utc": "2026-12-23T19:28:47Z",
-  "cutoff_kst": "2026-12-24T04:28:00+09:00",
+  "generated_at_utc": "2026-12-24T01:59:41Z",
+  "cutoff_kst": "2026-12-24T10:59:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-        "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap. Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-        "published": "Wed, 23 Dec 2026 18:50:01 GMT",
-        "published_kst": "2026-12-24T03:50:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-        "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected. 10-year Treasury yield rises above 5.03% as inflation remains elevated",
-        "published": "Wed, 23 Dec 2026 18:46:41 GMT",
-        "published_kst": "2026-12-24T03:46:41+09:00",
-        "domain": "cnbc.com",
+        "title": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjVWdDkwQk9MaDNMX2E2NlhUQkJiWm1UbXdsTElpVWFuZTl1X190aVJCNFNBMkRMU29Vd1hJamNKRVY5VzkzOTBnazF3M0UtaWJldzlJNG9Ecmd3aWdMNTNsbm1NY0h1TkFELVNPdkt0MEZNRHo0TXVITlg0MXRvU3p0WXJ3aE1IQTJWODJGUDJfV1RvVHFBVzdUaW1RVTMzYjNZYUZyX0w3Nzh3U2FPUkpjTU1zZllpMlFYY1lRRjNwYmM?oc=5",
+        "summary": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets FXStreet British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet",
+        "published": "Thu, 24 Dec 2026 01:15:51 GMT",
+        "published_kst": "2026-12-24T10:15:51+09:00",
+        "domain": "google.com",
         "key_figures": [
-          "5.03%"
+          "2750"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - The Lufkin Daily News",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU3NxVmptbnl1ZmlwZkU2OXBuVnlydUlMVHJpbFkyWXRPYzl2ZkZDVkpsbGdMd0xxYk9Xd3VzbGwzMUU3T1BtR0tGVmVoLXQ2eHl2NHlpdnUwNFJZUkNsS2lZbjlESVQ1cmpmQnNBRFpXa255UF9oc1lqUFZUWVhveHpYQnJBbmZjNUFVTk5YYWFJeFRwQjBFTEt2OU1OdWxfWFBDUVVZRHJvZFFKLU5RZktNajBxYnc5WFpIWG1kMks5UXlEMk9TZGU3Y3MxZ3F2U0FlRXUySEF0Wk1sOWVjd1hicHZ5QjJ5V1NONUJwNEhoZWVjeGt4TV91SUxXU25YREhlNGlDVjA?oc=5",
-        "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated The Lufkin Daily News Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - The Lufkin Daily News",
-        "published": "Wed, 23 Dec 2026 18:38:21 GMT",
-        "published_kst": "2026-12-24T03:38:21+09:00",
+        "title": "U.S. core PCE inflation in November rises to highest in last 3 years - China Economic Net",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEdHk2Nm1KaUJSeVNIZkVzNGVzMHB4VTlwYlkyZHpCVUp2Mi1Rb1J2cW9EdWc3WnhKaUdNMjN1Wk1wT09xeXlNc2xHazBiRVJtWFR1SWZmcFJveGFWOVZhZ1U2Tkh0ZGlWeWc?oc=5",
+        "summary": "core PCE inflation in November rises to highest in last 3 years China Economic Net U.S.",
+        "published": "Thu, 24 Dec 2026 01:02:00 GMT",
+        "published_kst": "2026-12-24T10:02:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Gold Edges Higher Amid U.S. Inflation Data, Trump Softening Stance On Iran - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnZkWkpHcUVLYmJBbTVTbW9aZnNDYXpjbThHaFduNHVpeVF0MTRQTFZTenZEM3c0M3dSanNKVFNIZVFJQndObEFNaGdZQXBQb3pkaHZQYlFEYzhidlhiLVRTZjg2SWNCSWFzMDJJTWctWFBQbXMzQmJVbGFkdmstcWN1aHdEOFFobEVXTXRaMHpZNVZKXzZ3b2hyRmRQTjRndVE?oc=5",
-        "summary": "Inflation Data, Trump Softening Stance On Iran Nasdaq Gold Edges Higher Amid U.S. Inflation Data, Trump Softening Stance On Iran - Nasdaq",
-        "published": "Wed, 23 Dec 2026 18:38:00 GMT",
-        "published_kst": "2026-12-24T03:38:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Inside Trump’s Bid to Secretly Buy Red Cross Complex Near White House at Massive Discount - Democracy Now!",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mbDRiVlBIZ1A0dVN1a0xJSjRkaXJ6dEg5V3dyRFQtbm04akxrZzFEVnB6UmFWQmtPdUVUZHNFNTBWaVBTaGVha0gwbEpwRUthUFROQXUzeXFxbUhXc3FQUm9EOWlTUQ?oc=5",
-        "summary": "Inside Trump’s Bid to Secretly Buy Red Cross Complex Near White House at Massive Discount Democracy Now!",
-        "published": "Wed, 23 Dec 2026 18:31:16 GMT",
-        "published_kst": "2026-12-24T03:31:16+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-        "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-        "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service. SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-        "published": "Wed, 23 Dec 2026 18:14:15 GMT",
-        "published_kst": "2026-12-24T03:14:15+09:00",
+        "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+        "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+        "summary": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses Bitmine is down about 51% this year, while ether is down 48%.",
+        "published": "Thu, 24 Dec 2026 00:40:47 GMT",
+        "published_kst": "2026-12-24T09:40:47+09:00",
         "domain": "cnbc.com",
+        "key_figures": [
+          "$188",
+          "51%",
+          "48%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+        "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+        "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million. Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+        "published": "Thu, 24 Dec 2026 00:27:47 GMT",
+        "published_kst": "2026-12-24T09:27:47+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$11",
+          "7%",
+          "$700"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+        "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+        "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data. Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+        "published": "Wed, 23 Dec 2026 23:58:09 GMT",
+        "published_kst": "2026-12-24T08:58:09+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+        "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated Reuters Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
+        "published": "Wed, 23 Dec 2026 23:39:48 GMT",
+        "published_kst": "2026-12-24T08:39:48+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -75,33 +83,35 @@
     ],
     "kr": [
       {
-        "title": "노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0Z4TnM1SGcycDM5ZVRvWTVzdmN2UmdyWS1KVE5aZ3BhRXdFdnFSMlhzRXRpcVdmb3M1TDVUTGZzT3dfZnRuR3FpOWVQMG1NOWZjbVZFZGJpZzRQbjdlT1ZpcjViZUZBMFMzSi1QZzVOYzQ4MVgxMzdEdTU5dVJXcnJIWTk2aG9DU1dmYmUxSWNsTTVSQm5sdDdMMjYxUQ?oc=5",
-        "summary": "노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 조선일보 노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 - 조선일보",
-        "published": "Wed, 23 Dec 2026 18:00:00 GMT",
-        "published_kst": "2026-12-24T03:00:00+09:00",
+        "title": "최태원, 노소영에 재산분할금 9440억원 지급 확정 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NkJDa0o0T0lDcnN3Sm9KdU5MYjBzdC1BMm1oWHI4cGRLcDlxMXdSWGZDNXhvcy1ZNVBvZ201WFZOTm5Jdm1OSmxES2NCbFlDc1B0VURLLUZOQQ?oc=5",
+        "summary": "최태원, 노소영에 재산분할금 9440억원 지급 확정 한국경제 최태원, 노소영에 재산분할금 9440억원 지급 확정 - 한국경제",
+        "published": "Thu, 24 Dec 2026 01:47:40 GMT",
+        "published_kst": "2026-12-24T10:47:40+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "9440"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KSnpnTWFVLTFBRlZaTmlfSFlZcGZESms5WS1Eb2sxMEJjOGNkR1IydUt5WGpZcXhuNklYdmxUSFFydDhYNUdfeEl3b1BybjhqcmQyckJUcWtweWNGcWtUdVpxTzNrZlBqRmlN0gFwQVVfeXFMTTZmTmtzemNWeDR0RWtwNEtQVDVCX05BejNzZXZwLWU0X1QwTXB0VHhIWHRmWFRpZERWeTZpZWp2NjJmaUp5OXRuRmJ0cmhkUmFQN2dXR1JqandpVkptMGhaSHNFeEFSSG4zX2pfbGgxcg?oc=5",
+        "summary": "세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' 머니투데이 세종 이전에 '전면전' 선포한 한국은행…이제는 '국회의 시간' - 머니투데이",
+        "published": "Thu, 24 Dec 2026 01:27:36 GMT",
+        "published_kst": "2026-12-24T10:27:36+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[단독] 동맹국 반사이익 따진다는 美…韓에 中수출통제법 불똥 튀나 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RLWhzRG01WE8zQWNWRGFnemRWMzFZdTN2T0FIZGpnM2lLZkNVMVdLbG44UWhqMUhhdGREYzJickxnUDJhRnRIR3FHaWxocXhySHM4ZkoxTE9IQQ?oc=5",
-        "summary": "[단독] 동맹국 반사이익 따진다는 美…韓에 中수출통제법 불똥 튀나 한국경제 [단독] 동맹국 반사이익 따진다는 美…韓에 中수출통제법 불똥 튀나 - 한국경제",
-        "published": "Wed, 23 Dec 2026 17:33:00 GMT",
-        "published_kst": "2026-12-24T02:33:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "저장고 포화…내년 상반기 고준위 방폐장 부지 공모 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fYXFnekt2M01ZZGJIUzFzMFBHWTVuR2hxclJCelhSQWxXV3BOOVVncFNiMWYwNms1d1hJUDIxb1duT2JZUnFZa2JDYnpfY1FiTlR2UE0zTm1uUQ?oc=5",
-        "summary": "저장고 포화…내년 상반기 고준위 방폐장 부지 공모 한국경제 저장고 포화…내년 상반기 고준위 방폐장 부지 공모 - 한국경제",
-        "published": "Wed, 23 Dec 2026 17:29:00 GMT",
-        "published_kst": "2026-12-24T02:29:00+09:00",
+        "title": "테너 백석종, 美메트 오페라의 마지막 밤 장식한다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbnBONXN0aVpEMjM3Y1lXMjRMVUdIckV6eXF2YkhuZ1BEeDFkQ19rZVN2UmhBZlVkSV9iYW96VmZ3SHZqQWNUYXBpRmFocV9ocFlwUkZyVXFLQQ?oc=5",
+        "summary": "테너 백석종, 美메트 오페라의 마지막 밤 장식한다 한국경제 테너 백석종, 美메트 오페라의 마지막 밤 장식한다 - 한국경제",
+        "published": "Thu, 24 Dec 2026 01:18:17 GMT",
+        "published_kst": "2026-12-24T10:18:17+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -110,22 +120,22 @@
     ],
     "world": [
       {
-        "title": "UIU seminar urges AI-driven supply chain resilience - New Age BD",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFl6NjFkdFY1QWpzZ3ZyckRwUGZKOEp6VVNBXzB3NWpBV3hpdzk1dXVtQTFHalMyS2pMbmpRUWVESUZETVU4MUZ1S3ZxUi1zR1JkdUJ4WjV1dU53RXA2Z0hERmRoQ3U5UUVyWVF6Z29YOUVqNU9iMnMwbnRGeGt2bDFtbjNxZTRoOElYV3VrUVU5Q1EycEpVU1RaRWVGUXZVOTNF?oc=5",
-        "summary": "UIU seminar urges AI-driven supply chain resilience New Age BD UIU seminar urges AI-driven supply chain resilience - New Age BD",
-        "published": "Wed, 23 Dec 2026 18:51:37 GMT",
-        "published_kst": "2026-12-24T03:51:37+09:00",
+        "title": "China’s AI industry races to rebuild its chip supply chain - ThinkChina",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmlCanhpeXJBZUJkY1h6VnB5NU5MdFFfWXdQZHdkZHRYUmh0MWRrUnZGS0tPWmpXR3JWcWpsUjdLdGN3THlfS1NtOWtCckFaVlR1eXR1UUYtVUs0UlJHcmdCaDVaS3U2UzNLSlZYbnplQUVHV3JxNFRHYVVoTVpmcWdDcFNCWl80QlJ6bDV6YzRFTXZRSVE?oc=5",
+        "summary": "China’s AI industry races to rebuild its chip supply chain ThinkChina China’s AI industry races to rebuild its chip supply chain - ThinkChina",
+        "published": "Thu, 24 Dec 2026 01:00:00 GMT",
+        "published_kst": "2026-12-24T10:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "The Year in Logistics 2026: Redrawing Supply Chain Networks - Mexico Business News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXRxc2xLd29Wa0xrM092TEVzeTZPdEdPWHkwTkZ3QkF1ck81UG4zVlpobXBieFNtWDh0amMzcU51UWJfbkplV282clN0U1V2NTZFVEpYREJSeEpqa3BkejRvcUdZS2piQ3N3Y3JHUVdPYnB0emdLNjdsdUExSTFjbnJxc0R1eDB3ODVOSXFkYkh6VWdEX0xnS0VR?oc=5",
-        "summary": "The Year in Logistics 2026: Redrawing Supply Chain Networks Mexico Business News The Year in Logistics 2026: Redrawing Supply Chain Networks - Mexico Business News",
-        "published": "Wed, 23 Dec 2026 17:41:31 GMT",
-        "published_kst": "2026-12-24T02:41:31+09:00",
+        "title": "Tariffs, war and automation: A visual look at 2026 supply chains - Supply Chain Dive",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW1WdF9IemJyQkpSMnVGNW82UzNaLXlubGNmTnEzTXBQZGRwMjBHUnNnbWUwRnVBV2ROS2FaVjVtV0dBZlhJc2NfUUlrTHF3S1lJWk1aV29ONm5RaHhZVkdsZlBoS0lsLUhPRV9jLVJRQVEzWTB4TXRCWnlFYWVqVkpwN3l5SmFfMzR6OG1aek84MXZOMXZHYnE1V3lqRFl1dU5XZWxlcWc0NHc?oc=5",
+        "summary": "Tariffs, war and automation: A visual look at 2026 supply chains Supply Chain Dive Tariffs, war and automation: A visual look at 2026 supply chains - Supply Chain Dive",
+        "published": "Wed, 23 Dec 2026 22:00:28 GMT",
+        "published_kst": "2026-12-24T07:00:28+09:00",
         "domain": "google.com",
         "key_figures": [
           "2026"
@@ -134,11 +144,11 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "CPDA Applauds Passage of Bipartisan Farm Bill Advancing Key Crop Protection Supply Chain Priorities - Global Agriculture",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWWFGa3Utc0xJYUh5Uk9YVE10N21vT0tBRWdtSHc2ei1ZRDFaZWJXYWlsZ1dlWE0tSXMxT3A0X1o5R05RNDliTU9ucUE4a0RHaUZ6SWpkNXE0SU5xQ0tia08tWG9hQkhYVGVnalZPYTZqcDhoY0VVNXlZdm9pXzN2aTBadFRaVGNpV0gxUkhqQlIxT2FfdWIyZmZ5RWMzTnZ5eEgzLVd0YjFMdXE5MVA1WDMyWHVyWTFkRHdpb25qV1AyTlFXX2ZCOHVMVVVhTV8yQjJZOFBLQWRwbWtQbHJrVkVhRzRRZw?oc=5",
-        "summary": "CPDA Applauds Passage of Bipartisan Farm Bill Advancing Key Crop Protection Supply Chain Priorities Global Agriculture CPDA Applauds Passage of Bipartisan Farm Bill Advancing Key Crop Protection Supply Chain Priorities - Global Agriculture",
-        "published": "Wed, 23 Dec 2026 15:42:45 GMT",
-        "published_kst": "2026-12-24T00:42:45+09:00",
+        "title": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0psbEE5NmM4YTM3bkJSS1RGZ3QtUkZsenVWRWUyNUZyZU95MHpjYkZCek9STnc2MHpKbl91dkgxUElvai1jcFdnMUFvV2dmZ0piTTRjcEhpQU95QXF2TG92UURselNaaEVGd09XS0U3cFhpQUpBcmwtZlpsWVl5cEpTNDB6Q2pwZkE?oc=5",
+        "summary": "Sanctions now cover a fifth of global crude tanker capacity Splash247 Sanctions now cover a fifth of global crude tanker capacity - Splash247",
+        "published": "Wed, 23 Dec 2026 20:58:06 GMT",
+        "published_kst": "2026-12-24T05:58:06+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -146,6 +156,6 @@
       }
     ]
   },
-  "wrap_summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap. Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ / 노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 조선일보 노동 규제 더 풀자는 미국… 새벽 배송까지 막겠다는 한국 - 조선일보 / UIU seminar urges AI-driven supply chain resilience New Age BD UIU seminar urges AI-driven supply chain resilience - New Age BD",
+  "wrap_summary": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets FXStreet British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet / 최태원, 노소영에 재산분할금 9440억원 지급 확정 한국경제 최태원, 노소영에 재산분할금 9440억원 지급 확정 - 한국경제 / China’s AI industry races to rebuild its chip supply chain ThinkChina China’s AI industry races to rebuild its chip supply chain - ThinkChina",
   "invest_summary": ""
 }
