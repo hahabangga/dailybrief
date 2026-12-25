@@ -1,9 +1,34 @@
 {
   "date": "2026-12-25",
-  "generated_at_utc": "2026-12-25T01:56:22Z",
-  "cutoff_kst": "2026-12-25T10:56:00+09:00",
+  "generated_at_utc": "2026-12-25T08:15:51Z",
+  "cutoff_kst": "2026-12-25T17:15:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "Inflation eases, as ZiG & US dollar rates moderate - Herald.co.zw",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3JfSlZEaF9VRl9MU29ITV9PdldfWUluRVZCMGVqN084RUdvMnRtWEhCcWgzYXVKcndOVDctaGVCUnoxWHhFcXBQMWZFQXZqVTNZcjNyWS0waVotODVtdGpaUllub0dvcHNvdy1VbFJYSUJpbTVkTTBDOW03OV95RG9jdHBNUQ?oc=5",
+        "summary": "Inflation eases, as ZiG & US dollar rates moderate Herald.co.zw Inflation eases, as ZiG & US dollar rates moderate - Herald.co.zw",
+        "published": "Fri, 25 Dec 2026 04:34:21 GMT",
+        "published_kst": "2026-12-25T13:34:21+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "summary": "Copper hit a one-year low in mid-December. Copper faces a $332 billion mining investment gap even as prices slide",
+        "published": "Fri, 25 Dec 2026 02:26:05 GMT",
+        "published_kst": "2026-12-25T11:26:05+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "$332",
+          "2050"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
         "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -14,6 +39,17 @@
         "key_figures": [
           "49%"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "President Trump and the First Lady Participate in Calls to Service Members - The White House (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1kwRDNLSVJWclF4cFdJQ0ktU3VQb2JRenE5eG4zbkhIbmdlUVNPSXhxakplZk9ISnZpWjU2eTZmclh3ZXRTaXdwdlNSVGpCSVBKaVNrN2hnbE53RVRYdDg5dlE4ZERMY2tsdzU0Y0hxUjdzdElQRkc3ZXNpTWEyYk5JOU90a1FtRWU1RUxkRnJPMl96NFVPNlpjTFBQQllwamZ5RGdtbjFxX2hlNEE?oc=5",
+        "summary": "President Trump and the First Lady Participate in Calls to Service Members The White House (.gov) President Trump and the First Lady Participate in Calls to Service Members - The White House (.gov)",
+        "published": "Thu, 24 Dec 2026 23:42:31 GMT",
+        "published_kst": "2026-12-25T08:42:31+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -38,72 +74,39 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump’s White House ballroom dig exposes long-secret bunker - NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamxMYjc3TVNXb1A5aFItbTYtYTZvaEhERFE4M2tSc1hJM3FveUJDcXptYzg2TUZyMkpRazR0dU5RRkx2N2pPUm5sT2NrYXpqaVRScUpiYlA2Qmo5X3hVcU9jZGN2b2tjNVNuWko1T1BfMHhsZWtfdlQ4Qi10UlBEMmZPZ2HSAYoBQVVfeXFMTlQ2eUdlSk9DdWFLYUdUZHJhWkU3dVp3VjI4MHNOM2liSjhianIzdUF6OVJLdEIwTExqUWd5d2dpYm0xd20wNHdUUldKQ1V5eENjcnV1ZUhQZXVENDl3UERraE1LWU5zaEoyRE1MYXVZYmtUbU92R0FMT3NwZkpZckNqUUpxT0NIWWRR?oc=5",
-        "summary": "Trump’s White House ballroom dig exposes long-secret bunker NewsNation Trump’s White House ballroom dig exposes long-secret bunker - NewsNation",
-        "published": "Thu, 24 Dec 2026 22:11:27 GMT",
-        "published_kst": "2026-12-25T07:11:27+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump Takes Aim at US Employers ‘Offshoring’ White-Collar Jobs - Bloomberg Law News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzJWTU9ob0M5Nl9WWkRybERyWjlNR3RoSWh4RFFFTk56NndiUkx1U2tvTmJBQ3FfTENwMS1BWVlpenN4UVlWTFZvaFNZQVpJb29pLUxJZ1pCNnhXNWlFYmhreEdRU2w5czJ6RlRoNkRvdjA3ZHM1cU4ydGlwSW5yck5QdEtvRXJLbUV3M2ZfUmRwMnk1WVd3bTFZdDFldEdfOU9MMWxtV3BFNUhPdlE?oc=5",
-        "summary": "Trump Takes Aim at US Employers ‘Offshoring’ White-Collar Jobs Bloomberg Law News Trump Takes Aim at US Employers ‘Offshoring’ White-Collar Jobs - Bloomberg Law News",
-        "published": "Thu, 24 Dec 2026 20:42:00 GMT",
-        "published_kst": "2026-12-25T05:42:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-        "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading. Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-        "published": "Thu, 24 Dec 2026 16:44:04 GMT",
-        "published_kst": "2026-12-25T01:44:04+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "[데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까 - 시사저널",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LOUhkdGJzd0s5TlJocHlvRXFIZEZFdXh4U3VxUF9GdjAxUGRNQWpLNE05ZHNQZDNZaTUxNmt2NTIxOEhXZHZvTm50YWxvdERNZ05UTFphOWRDYmxhUGxiV2pHeTlWUVdIcmlPbDdjb9IBc0FVX3lxTE1CRzl0a3NHYUhSTXRBbnNRSEJEdjZvT3Q5RTNIaklMVmxReU9RRVZLbnc1T195akRxMU5WODlPU2NYV3VOLVRmaEpoczBwNGpMLVVTcFIxSjFoU1ZyVTJENW5jeHpkc18xX2lpcmljR0dIWWc?oc=5",
-        "summary": "내수 살아날까 시사저널 [데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까 - 시사저널",
-        "published": "Fri, 25 Dec 2026 01:30:00 GMT",
-        "published_kst": "2026-12-25T10:30:00+09:00",
+        "title": "확 바뀌는 대학입시…학군지 위상 흔들릴까 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HZWJJNk9oMXp1Z2tYSEpzcnhkZVBSUFZxV21WQVJHS0RTSXU0bVJlQ3dTbVlQUWZta24zT3VKLTF2WWtlMkdnbGdWREI2N0xmSjhlOExVS2tSdw?oc=5",
+        "summary": "확 바뀌는 대학입시…학군지 위상 흔들릴까 한국경제 확 바뀌는 대학입시…학군지 위상 흔들릴까 - 한국경제",
+        "published": "Fri, 25 Dec 2026 08:03:42 GMT",
+        "published_kst": "2026-12-25T17:03:42+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "약수역·상봉터미널에 7177가구 조성 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OOGlvTlBiMnZPQVBoYnlYMzZHR0QwYW15Si00OV9iVS0xWGtvV2pvY1hxTVlQWEI3elhZQ1FkSWZvNkRqdkZuOGI0endjUW5SWjNmblI0MEF2UQ?oc=5",
+        "summary": "약수역·상봉터미널에 7177가구 조성 한국경제 약수역·상봉터미널에 7177가구 조성 - 한국경제",
+        "published": "Fri, 25 Dec 2026 08:02:32 GMT",
+        "published_kst": "2026-12-25T17:02:32+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2027"
+          "7177"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 - 매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBubWJ2NC0wNTExZFdWcXpvMXVlUEdYZGRLRHF0TVJuUk5mcVdQNnBUSnF4Nkw1UDVfOVl1d05lQXZOVUkxaEd1OXBUOVp6ejYtLWc?oc=5",
-        "summary": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 매일경제 “코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 - 매일경제",
-        "published": "Fri, 25 Dec 2026 00:46:13 GMT",
-        "published_kst": "2026-12-25T09:46:13+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldl9GYW41U2V1VUhvbVFxTUVGYy00TEhFUlk0S1M5YUU3cUIzZjM2MzhJSTczR0RSS1RDaDY3WHN0REVwRVhjak45Y3JDVUtDQllQQXZjeGM2dw?oc=5",
-        "summary": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우] 한국경제 트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우] - 한국경제",
-        "published": "Fri, 25 Dec 2026 00:12:05 GMT",
-        "published_kst": "2026-12-25T09:12:05+09:00",
+        "title": "압구정1구역 용적률 갈등 봉합…재건축 시동 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxNnNiNUt3YTNKYnlRbUQ4QWNHX2pLS19zWnRKTTNOSlMyZEtFOXQ2cGIzUkNjc0tCdlBKSUNpNW9Yd3J3dWRicjhzM2ZOSmJvaUNLQVRnaGpTQQ?oc=5",
+        "summary": "압구정1구역 용적률 갈등 봉합…재건축 시동 한국경제 압구정1구역 용적률 갈등 봉합…재건축 시동 - 한국경제",
+        "published": "Fri, 25 Dec 2026 08:02:22 GMT",
+        "published_kst": "2026-12-25T17:02:22+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -112,20 +115,22 @@
     ],
     "world": [
       {
-        "title": "BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness - 매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vNk45ZWxKYWJWelhiMEVmX3B4OGMxNUt6Nlgxd3ZUU1AtdS1vTWdHLU1aeEZhLTZUelZObHJDdS1NdXhCQ0t2NzU1MWh1UVRFYlE?oc=5",
-        "summary": "BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness 매일경제 BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness - 매일경제",
-        "published": "Thu, 24 Dec 2026 22:00:00 GMT",
-        "published_kst": "2026-12-25T07:00:00+09:00",
+        "title": "India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPX3lzQ25idS1RelpfYzBLdEFDS2lUb1pRdVhseDN2SllSTm1oc05QWkVSXzJTX0drcTZXb0k2dHhibFdpQ0VtZ3NOZXhSWEhJT252WXAxbnlieHNvdFpjdXpYdGFEZWtDZGtDb3JuUkk0U1gtUFU1cW5YN3VMQ2l0cExZZFBTbHVoLWhKMlVwQjF5d3M0SjdtaVdFbHliZUVhY1JSRFhNSEY1LVpLLVNfV1lhNndxODBiMlNsUWJrREpSZzk4YlYteDNZRUh2TXBPMkJYZVFIT0FVU0FheEZ4eWEzTUJTUUZDNDZhMlRxaUMxN1ZpV21fZk5tTUxLNlNRY3NQQWJvVUVVZGluN0E3eE5WONIBmAJBVV95cUxQVVlKcFlqZ1FVUHlFUWpxeldVT3N0aVlNMVlDeHAzdm5aQ1hmS1ZDOXdVVTlDMUlRNWhBSmc3M2JuSFB3SXotY3M5YmVyR24wZDd2am84ZmNHMFh0S2hQRUFZU0pwWXJTTDFGc3dtWjhLMkEyeFhkdDBOMmJsTHl3bU1fcGlXUkIxUW0zLUpGN0ROM19NaUI2RnVrY3IyZ0RKN3pnaFRIWTBuMUhpVFNDX044WVkydE9VWEd2SjdTWkoyanhOZXdTMDV1MzlYR3lDSFRaT0Z4aVZLQXpza2VyaGRYSDRVVkNLTmpkVUZuTVVZZGlOaEVjZFZHejQ4NkRDdW0tcTQyeW8wX1JuWlBWQkI3clQ5eDdt?oc=5",
+        "summary": "India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts The Economic Times India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts - The Economic Times",
+        "published": "Fri, 25 Dec 2026 05:29:59 GMT",
+        "published_kst": "2026-12-25T14:29:59+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[Books of the Week] Supply Chain Shock and More - 아시아경제",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2X3Z6MVVNVnVlaVZMUnF0YjBtUnBmc2F4UjllbVRabUt0OGNEZDh3NHQtSXJUM1NpdDlsbWtnM3YtcVZaUXlOMnFrZk85MHhPVEEtR0dLSzFUNzJQQ04tcUVHNjE?oc=5",
-        "summary": "[Books of the Week] Supply Chain Shock and More 아시아경제 [Books of the Week] Supply Chain Shock and More - 아시아경제",
+        "title": "BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vNk45ZWxKYWJWelhiMEVmX3B4OGMxNUt6Nlgxd3ZUU1AtdS1vTWdHLU1aeEZhLTZUelZObHJDdS1NdXhCQ0t2NzU1MWh1UVRFYlE?oc=5",
+        "summary": "BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness 매일경제 BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness - 매일경제",
         "published": "Thu, 24 Dec 2026 22:00:00 GMT",
         "published_kst": "2026-12-25T07:00:00+09:00",
         "domain": "google.com",
@@ -146,6 +151,6 @@
       }
     ]
   },
-  "wrap_summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says / 내수 살아날까 시사저널 [데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까 - 시사저널 / BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness 매일경제 BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness - 매일경제",
+  "wrap_summary": "Inflation eases, as ZiG & US dollar rates moderate Herald.co.zw Inflation eases, as ZiG & US dollar rates moderate - Herald.co.zw / 확 바뀌는 대학입시…학군지 위상 흔들릴까 한국경제 확 바뀌는 대학입시…학군지 위상 흔들릴까 - 한국경제 / India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts The Economic Times India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts - The Economic Times",
   "invest_summary": ""
 }
