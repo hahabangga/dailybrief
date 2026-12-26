@@ -1,37 +1,48 @@
 {
   "date": "2026-12-27",
-  "generated_at_utc": "2026-12-26T16:08:05Z",
-  "cutoff_kst": "2026-12-27T01:08:00+09:00",
+  "generated_at_utc": "2026-12-26T17:56:06Z",
+  "cutoff_kst": "2026-12-27T02:56:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "The U.S. jobs market is frozen. When it will thaw is anyone’s guess. - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2k2T3pNWWVoLXk2SkFFckZTY3pqN2FNQVJqLXFSN0lmUHVsT3RySHJlY05PVEZaOG84cEJkM0hhdXRPQWNqSGRnVzcweEpaTnJ0dnRtT0FwLVdlWElleV9EbUtEZXY2NTR5c2lnWjlEWjliSEtaaXVHMHNJelFJWmp1dGFZUEZ3NlVJQWQ1eWEyd3dhenB0Z29zdGFtUQ?oc=5",
-        "summary": "jobs market is frozen. When it will thaw is anyone’s guess.",
-        "published": "Sat, 26 Dec 2026 15:00:00 GMT",
-        "published_kst": "2026-12-27T00:00:00+09:00",
+        "title": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaW9ydnF4MlhaRFhpamdPWmhCYnJwdUN4UDZSYWE0dFBEQ19qTHROMW9oNVVmbnBjSE5ubGdfZXB5aWF1X1RJU0ZoeUZETnk3S3dKWXM4QlFuRFFfSEpXX1RNT0RoRDNSVktGNDBBUEFpRjZBejBNTWh5SzJTU1FqYlY2SVpVRjJiTGxqRGswdkI?oc=5",
+        "summary": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast New York Post White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast - New York Post",
+        "published": "Sat, 26 Dec 2026 17:26:00 GMT",
+        "published_kst": "2026-12-27T02:26:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkNjR2JzUF9sNWtqbXdZVVFxMl9za1dmTW84dDZTeG5iSVhudXBPMThtX0ZZZTdiblA0SUhlWTIxcmtxRnR3Z2xDSEZPX1NpTUFQQ1FmTkVLcExybmhJTVRwc2pHVjROcDFmWFZXaEZzZWVQRjdJWGdDVnBMenFSLTRBWGVueng2dXFaa1NxVUtfNjRhR0F0cXdET2U1Zw?oc=5",
-        "summary": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money Yahoo Finance A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance",
-        "published": "Sat, 26 Dec 2026 14:22:26 GMT",
-        "published_kst": "2026-12-26T23:22:26+09:00",
+        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "summary": "Navy ship off Cuba on Christmas Eve as U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "published": "Sat, 26 Dec 2026 17:15:53 GMT",
+        "published_kst": "2026-12-27T02:15:53+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House Office Overseeing War On Drugs Still Isn't Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says - Marijuana Moment",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUU9ZbWlvVVV3bnhYU0pINGs2Q3k0STFKeWIwaTl0WmxSSjlzLXRxQkNiSXFKZE9RZ0ZjWXB5T1BZdWRzT21feExBNExzN3hua2F3LUFvVk10NU9haUU1NXl1eVdBVUsxbi1taEFqTk9aY2l4eWFNNy1SNnNmWWM0eDhIQWxNRjNzUU9FN0I0MF9wbC1LMVQxSEFZVTI0cUpSaWd4RXcwWGx2aWgzaUhETFJmVHR2OVU3SW5ISUMzY1YyNmFDWl9KNmY0NEhNWGNEa3g3a2F6SnFRd0c2ZHNpOXFkX1lQdEtCcnV5bXM4bDcwVUdZU0Zkc0U0M2lYazZWRXNHSWhB?oc=5",
+        "summary": "White House Office Overseeing War On Drugs Still Isn't Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says Marijuana Moment White House Office Overseeing War On Drugs Still Isn't Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says - Marijuana Moment",
+        "published": "Sat, 26 Dec 2026 16:52:30 GMT",
+        "published_kst": "2026-12-27T01:52:30+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEptZHcxaXdtdkNHXzJPMnZDaER5MWZvVHAzNU9zdjhpcmc5dFFKeWFBSTZONEo4cmRCNVZ5MFRaSXFWZ0NpVzRfS1J1NWNyNzNrR0tyVjdVZXZnY282eW1xOThEWjhQV1VSdllPbDFTTGl2SHhfdWNFSzNMQngyRVBGT3F4dnFxcFhCUFdVQ1pkMGE0Vk41WGxvWktqNHZoeXBSbUR2d055a3hkUF9FXzBlMzRZbDJ6RTVBYW9MWDNXbnZQMUwwd2k5THpkMGs?oc=5",
-        "summary": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money 24/7 Wall St.",
-        "published": "Sat, 26 Dec 2026 14:22:00 GMT",
-        "published_kst": "2026-12-26T23:22:00+09:00",
+        "title": "Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’ - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW54b0taSk41Y1FYREluRkNzQ3EwWWJPYzlaZzdhZ0ZsS0JyNWw0LVgwLXhvZ00tRTdTYW54WHBmei1ONWpCN1RwNHg4YmYzS1BzeW9FTE9SSUoxamJUMzNQNm9lNU93QVc5LTdYdXE5eFpUcnlzQ1FrQXNjaGYybEN1cUZVUnNV0gGOAUFVX3lxTE5MUEFPWDBkTVdZSElwbmNxMEhjYnNoV0JEWFR2SlNwRmNZWlZVRWVFUjN1cWFJNTVWaWhVVWxpTmlGNU53ZFktdno2QzJicG83dEIwcDdsdDRZQmt1UWpJMjVGWUkyN1ZvaDJ3N3UxVTkwdi16MWhDQlNEM2JPenZxdkdmVUNaV1V6cGZnbGc?oc=5",
+        "summary": "Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’ The Hill Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’ - The Hill",
+        "published": "Sat, 26 Dec 2026 16:14:00 GMT",
+        "published_kst": "2026-12-27T01:14:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -60,32 +71,28 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-        "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-        "published": "Sat, 26 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-26T15:00:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "[오늘의 운세] 2026년 12월 27일 별자리 운세 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mU3gzamdtTU9qREhtS2pSRW5ScE1xWUVYZ1ItNjVNZTVkbFJzREF5SEpYcDhfOEhCMGtmZHRzSDVpcGh6ckNCWlozXzExS1FJeXVncnJCQVRWUQ?oc=5",
-        "summary": "[오늘의 운세] 2026년 12월 27일 별자리 운세 한국경제 [오늘의 운세] 2026년 12월 27일 별자리 운세 - 한국경제",
-        "published": "Sat, 26 Dec 2026 15:00:03 GMT",
-        "published_kst": "2026-12-27T00:00:03+09:00",
+        "title": "\"코로나 때보다 더 힘들다\"…반도체 호황에 가려진 한국 경제의 민낯 - 뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtNkE1VVVMdkxNTkdZS18zRjdYMzVBMU9tamVQLS1HSDJ2bC1heUI0OFNxYmtPUXdoRXpEcXhLd1Y2TzhDbHMwdmJmS0JRS2NBZkxmZUNnc2FqVENqQmo3adIBeEFVX3lxTE1NNjFzR0FlYWRzSm1NNnVSb0l1OW1LM2xYd19Ya0xuelVlbjMySUtRU25HbjZGNUE5SkNQUF9zQWV2OHAxTlJSeEVJZ3RjSEtFc0YyMThrNExwWS13Nl9EYkR1QklFdnZSYm9Dcm8yQ0c1cXBXSm5TTQ?oc=5",
+        "summary": "\"코로나 때보다 더 힘들다\"…반도체 호황에 가려진 한국 경제의 민낯 뉴시스 \"코로나 때보다 더 힘들다\"…반도체 호황에 가려진 한국 경제의 민낯 - 뉴시스",
+        "published": "Sat, 26 Dec 2026 15:00:00 GMT",
+        "published_kst": "2026-12-27T00:00:00+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "한국외대 민주동문회 56명, 촛불집회서 \"조희대 파면·사법개혁\" 촉구 - 미디어인뉴스",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NzVNTEVKa2ZpMkROZzFTSjJwdXdyNDFncVFTVkd5Y1lacjIwb184ck5vWjA1SGRMWnhOX3lKaWlTR0d5ZGhJblBfQThHWmpBOWNrdzNsakxsa3ctS3ctODQ4ZGhQVVFuMS1LZDdB?oc=5",
+        "summary": "한국외대 민주동문회 56명, 촛불집회서 \"조희대 파면·사법개혁\" 촉구 미디어인뉴스 한국외대 민주동문회 56명, 촛불집회서 \"조희대 파면·사법개혁\" 촉구 - 미디어인뉴스",
+        "published": "Sat, 26 Dec 2026 12:55:16 GMT",
+        "published_kst": "2026-12-26T21:55:16+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -97,19 +104,6 @@
         "published_kst": "2026-12-26T20:41:33+09:00",
         "domain": "google.com",
         "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "“한국, 2041년 세계 9위 경제 대국 오른다” - 에너지경제신문",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QVUNCcVd3cGZibnJoSVlxVW0yRjVVbGlOQ3pReklSclJjd19Wd2JOdlNJc3d1ZkJ6cjVoRXBGaUtFQ0ZQWF8xMXJqWWcwVC1fdy1jQnpQUE5ZT2M?oc=5",
-        "summary": "“한국, 2041년 세계 9위 경제 대국 오른다” 에너지경제신문 “한국, 2041년 세계 9위 경제 대국 오른다” - 에너지경제신문",
-        "published": "Sat, 26 Dec 2026 11:36:39 GMT",
-        "published_kst": "2026-12-26T20:36:39+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2041"
-        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
@@ -154,6 +148,6 @@
       }
     ]
   },
-  "wrap_summary": "jobs market is frozen. When it will thaw is anyone’s guess. / [오늘의 운세] 2026년 12월 27일 별자리 운세 한국경제 [오늘의 운세] 2026년 12월 27일 별자리 운세 - 한국경제 / 3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions Yahoo Finance 3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions - Yahoo Finance",
+  "wrap_summary": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast New York Post White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast - New York Post / \"코로나 때보다 더 힘들다\"…반도체 호황에 가려진 한국 경제의 민낯 뉴시스 \"코로나 때보다 더 힘들다\"…반도체 호황에 가려진 한국 경제의 민낯 - 뉴시스 / 3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions Yahoo Finance 3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions - Yahoo Finance",
   "invest_summary": ""
 }
