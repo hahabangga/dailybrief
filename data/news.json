@@ -1,9 +1,20 @@
 {
   "date": "2026-12-27",
-  "generated_at_utc": "2026-12-27T01:02:43Z",
-  "cutoff_kst": "2026-12-27T10:02:00+09:00",
+  "generated_at_utc": "2026-12-27T07:55:27Z",
+  "cutoff_kst": "2026-12-27T16:55:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+        "summary": "design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts. BYD is challenging U.K.",
+        "published": "Sun, 27 Dec 2026 06:00:01 GMT",
+        "published_kst": "2026-12-27T15:00:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Perrysburg resident decorates rooms in the White House - Sent-trib",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDRfZ1BRYlg2bTdYRzM3d3hNVmFxVGRkNDRRZm1DbzYwSl92TWYyNkg1VXhzUUgyZWtjZy1rZWg5ellxYjBSSWpyTnNyOTlzOUlHQXY0c0dYTnBIYVRWUzBoS0tfSTg5a1M5Tkp0NWdicWRPLXpuVzZ1aGZpSmVqQ2dRWE9JMk1pUXZpLURFckdhX0hCTjlZ?oc=5",
@@ -27,9 +38,9 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "White House says U.S. warships near Cuba are 'training exercises' - WGCU",
+        "title": "White House says U.S. warships near Cuba are on 'training exercises' - WGCU",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTZpMVBmdlVycV8tTzF2cHpHU3phRS02VXMyeVhDV0tJYW92VnQyajZEaFF1SUtpd1pUaXpYZjB2UGJSaWtRbUJGUmtNeUtnS2VzOXlHUmJiRUNhMl9RYzJDZmJSRnRiUVpuRFNRVWdXMjYySkc3UFdON09kazZSTmpMaDRPNnhiTzNTQ0c5MzNlTDY5eFZrQVp5NnZSeEVNYnBYQmRqSQ?oc=5",
-        "summary": "warships near Cuba are 'training exercises' WGCU White House says U.S. warships near Cuba are 'training exercises' - WGCU",
+        "summary": "warships near Cuba are on 'training exercises' WGCU White House says U.S. warships near Cuba are on 'training exercises' - WGCU",
         "published": "Sat, 26 Dec 2026 23:05:00 GMT",
         "published_kst": "2026-12-27T08:05:00+09:00",
         "domain": "google.com",
@@ -58,54 +69,37 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Buffett's children remain in control at Berkshire... for now",
-        "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-        "summary": "Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power. The Estate of Warren E.",
-        "published": "Sat, 26 Dec 2026 13:52:10 GMT",
-        "published_kst": "2026-12-26T22:52:10+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "30%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "성장률 3.8%의 역설, 사라진 고용 창출의 온기 - 한국안전뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nTFNBTExMTWoxZjBieUtwUUhadWk5LUNKMHRoYlZRdmdUWXZFZUZFTzhScHFFcXNZVkVOLW95Yk1LazZFc3ZtRXhBbmdXRGtGYThVOVAxcTZnRzFW?oc=5",
-        "summary": "성장률 3.8%의 역설, 사라진 고용 창출의 온기 한국안전뉴스 성장률 3.8%의 역설, 사라진 고용 창출의 온기 - 한국안전뉴스",
-        "published": "Sun, 27 Dec 2026 00:43:38 GMT",
-        "published_kst": "2026-12-27T09:43:38+09:00",
+        "title": "하나금융, 발달장애인 지원 카페 열어 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfLUVOMGRWN1BYbUlMMjFDLXFlNHhFdHZIN2NVSFlKMWNqcXlNQ1o0UUpOZGxEelo5M3doampONzlRZ0QzUkQtUzVsSDZuOV8wNzBwaHJXWmJyQQ?oc=5",
+        "summary": "하나금융, 발달장애인 지원 카페 열어 한국경제 하나금융, 발달장애인 지원 카페 열어 - 한국경제",
+        "published": "Sun, 27 Dec 2026 07:52:55 GMT",
+        "published_kst": "2026-12-27T16:52:55+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "3.8%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국 수출 1조달러 시대…성장률 3.8%에도 가계소득 뒷걸음 - OBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEYnJSOXJrRG5uZEd3a1l4cVRTM3hNdEpyclFDc3owVUJCdjZvc2tuY2FfTDN5UXktLXMxeUxMMC1YOWxnUlZhX2luakU0R1pPUDU1bkhDM09QbHVKem5zSHN2RFEyRU5L?oc=5",
-        "summary": "한국 수출 1조달러 시대…성장률 3.8%에도 가계소득 뒷걸음 OBC 뉴스 한국 수출 1조달러 시대…성장률 3.8%에도 가계소득 뒷걸음 - OBC 뉴스",
-        "published": "Sun, 27 Dec 2026 00:39:26 GMT",
-        "published_kst": "2026-12-27T09:39:26+09:00",
+        "title": "[다산칼럼] '지금이 버블인지'보다 중요한 것 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sb1g3ME1sc05VQjJWTFBFOXpQWUV6NGZnNlBSd1FrOUtwVVRaRFkzMEF0SmEyNXpyUXFReHpybUY2UXItQUdaVXl0d2lRNUVydXhKWjhqSUFpUQ?oc=5",
+        "summary": "[다산칼럼] '지금이 버블인지'보다 중요한 것 한국경제 [다산칼럼] '지금이 버블인지'보다 중요한 것 - 한국경제",
+        "published": "Sun, 27 Dec 2026 07:44:42 GMT",
+        "published_kst": "2026-12-27T16:44:42+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "3.8%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "故 조석래 효성 명예회장 사망 의혹…의료진 추가 입건 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rck9yRG1tWWhHcWlNZXBnNWtQVTg5R01SWUlpS0ZLdnRvQVN2X3V6djJvTGlWWmRYNzdNWGtPRnpDZnhVSmtoUGNuZ1hUU1Z1ZjRpNGxqX0ZFZw?oc=5",
-        "summary": "故 조석래 효성 명예회장 사망 의혹…의료진 추가 입건 한국경제 故 조석래 효성 명예회장 사망 의혹…의료진 추가 입건 - 한국경제",
-        "published": "Sun, 27 Dec 2026 00:28:46 GMT",
-        "published_kst": "2026-12-27T09:28:46+09:00",
+        "title": "[데스크 칼럼] 보건당국이 쌓은 규제의 벽 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tdUFGQm5fZWNOZGpjVDM0a0F1dDZ5OGxaNl83MkxWN2JrVEFRY1Atd05EenZlRkJOckk1V1hDbk5lQkhWTE1PaTRZdkpFVEdzUlJMbDh6RzhfUQ?oc=5",
+        "summary": "[데스크 칼럼] 보건당국이 쌓은 규제의 벽 한국경제 [데스크 칼럼] 보건당국이 쌓은 규제의 벽 - 한국경제",
+        "published": "Sun, 27 Dec 2026 07:44:01 GMT",
+        "published_kst": "2026-12-27T16:44:01+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -113,6 +107,19 @@
       }
     ],
     "world": [
+      {
+        "title": "China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg?oc=5",
+        "summary": "China’s push to build its own AI chip supply chain faces a critical test in 2028 The Business Times China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
+        "published": "Sun, 27 Dec 2026 01:27:00 GMT",
+        "published_kst": "2026-12-27T10:27:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2028"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Dublin tech chief unlocks America’s $900bn food supply chain - The Times",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0hNN0Z3aFZNajVlY3F0cm1zM3Jza2lSZWZJVEg2dUpyXzRKMDJVaUlDTFFUeTFXU0xMcmVUMjZ0ekNsRTljclhDejltWF9qOGlJaElwSmVaVTdFNU9vMExQOE1MTnBlaC1rYmYzeUg1em9rVkl5a2FVSDRfUVVZcE51QzNaeHk2ZHN1QlFmdzZ4MURFaDV6d3R0ejNEeXpEeENXLUdWZ1RvZGF3cmQ2eThaMGJ1OURELU5ZTlpn?oc=5",
@@ -136,22 +143,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "How India strengthened its energy security in 2026 amid global supply chain disruptions - Telangana Today",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rSjhsS3dqNzNOVjZVNmR3YzF3eE1jLXRKNlI3ZG5XM0ptbEtKQ3g4TkM1N09XTlhqdDJlcGxuZ0k4d3E3OEZmZ09BUXIxNVJzZDN6bE1iRmNKVm5uU3d0c1ZYd2NFbVkxRTZxWU5DdHlvUQ?oc=5",
-        "summary": "How India strengthened its energy security in 2026 amid global supply chain disruptions Telangana Today How India strengthened its energy security in 2026 amid global supply chain disruptions - Telangana Today",
-        "published": "Sat, 26 Dec 2026 09:39:36 GMT",
-        "published_kst": "2026-12-26T18:39:36+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Perrysburg resident decorates rooms in the White House Sent-trib Perrysburg resident decorates rooms in the White House - Sent-trib / 성장률 3.8%의 역설, 사라진 고용 창출의 온기 한국안전뉴스 성장률 3.8%의 역설, 사라진 고용 창출의 온기 - 한국안전뉴스 / Dublin tech chief unlocks America’s $900bn food supply chain The Times Dublin tech chief unlocks America’s $900bn food supply chain - The Times",
+  "wrap_summary": "design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts. BYD is challenging U.K. / 하나금융, 발달장애인 지원 카페 열어 한국경제 하나금융, 발달장애인 지원 카페 열어 - 한국경제 / China’s push to build its own AI chip supply chain faces a critical test in 2028 The Business Times China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
   "invest_summary": ""
 }
