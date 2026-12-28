@@ -1,76 +1,73 @@
 {
   "date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T08:57:34Z",
-  "cutoff_kst": "2026-12-28T17:57:00+09:00",
+  "generated_at_utc": "2026-12-28T14:54:44Z",
+  "cutoff_kst": "2026-12-28T23:54:00+09:00",
   "regions": {
     "us": [
       {
+        "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+        "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+        "summary": "American Airlines operates more flights between the U.S. commercial flights from Cuba airspace after attack",
+        "published": "Mon, 28 Dec 2026 14:49:03 GMT",
+        "published_kst": "2026-12-28T23:49:03+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
         "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
         "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-        "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves. launched a ‘precision strike’ against Cuba",
-        "published": "Mon, 28 Dec 2026 08:06:21 GMT",
-        "published_kst": "2026-12-28T17:06:21+09:00",
+        "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves. launched a ‘precision strike’ against Cuba",
+        "published": "Mon, 28 Dec 2026 14:47:49 GMT",
+        "published_kst": "2026-12-28T23:47:49+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-        "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-        "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion. How the world’s super rich are investing in 2027 — and what they’re avoiding",
-        "published": "Mon, 28 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-28T15:00:01+09:00",
+        "title": "Our top 10 things to watch in the stock market Monday",
+        "url": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+        "summary": "launched an airstrike against Cuba. Stock futures are pointing to a lower open after the U.S.",
+        "published": "Mon, 28 Dec 2026 14:33:30 GMT",
+        "published_kst": "2026-12-28T23:33:30+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Incoming White House press secretary Waltz says U.S. strikes on Cuba eliminated potential threats to Florida nuclear plants, nearly 20 million Americans - Florida’s Voice",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQLTFqNWJtdXpRdFMzNUdpOWlJczNWUEhYZHVOV3RhQzlOaTFjeU81cVoyWWNRUUI0YTdyMVA0V0dQdFpVQ2p6R3NqQ1I5VFVqSzBPaHJTS19PeUF5QTRXOU9WSmozTHA3Mm1CV1ZhNnRSZk9sTXh6MVFBTm9VQXVBRTVpZFRJWlhqdUlGaU9aZ3NzM0xiaG5tWk50MzNtRG5lYlY4U1kwV1RrSFh5NWFqWTk0bWxhZkN6SUNTNlpReVFrbjF5X3RLcmxhZC1YWW9Hc2tTeTZSa0tkYWcybDRudEhDeFdSbm5nd1U3cmFDWUtOT0Yxck5Sb2NUcG5FVXBrYjZhRHB3?oc=5",
+        "summary": "strikes on Cuba eliminated potential threats to Florida nuclear plants, nearly 20 million Americans Florida’s Voice Incoming White House press secretary Waltz says U.S. strikes on Cuba eliminated potential threats to Florida nuclear plants, nearly 20 million Americans - Florida’s Voice",
+        "published": "Mon, 28 Dec 2026 14:14:00 GMT",
+        "published_kst": "2026-12-28T23:14:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US attack on Cuba divides Washington's allies - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
+        "summary": "US attack on Cuba divides Washington's allies Reuters US attack on Cuba divides Washington's allies - Reuters",
+        "published": "Mon, 28 Dec 2026 14:09:49 GMT",
+        "published_kst": "2026-12-28T23:09:49+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House Headlines - December 28, 2026 - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTVA0WlhOaElZZjdfZW9WTzJ1MVdienFpcDBvYk9jUXk4dGFFLUFMT3N1NEZHemlKbGl2enlYWHl4MzQ1SFFob0ZRak5pNFBxR2hrQmdGWnNXZ1BieE9KMkFnazRid0xhS0FhNW5DYkxjZk8tbE5keWVhOHpGUmRCaDF6MUhqdDlDNEE?oc=5",
+        "summary": "White House Headlines - December 28, 2026 Yahoo White House Headlines - December 28, 2026 - Yahoo",
+        "published": "Mon, 28 Dec 2026 13:19:00 GMT",
+        "published_kst": "2026-12-28T22:19:00+09:00",
+        "domain": "google.com",
         "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2g1cFRtVXdPblNudTZQMWVfQVc4RjNneF91MVBHRVYwajZZeXJfYzlJRHA1NlZkZ3ZDOGJ1elFnX2xJVllvVGhEaFFPc3puWld2S3FCdHg5eWhhR2NrRW12WVdTNEo3OGticHdNZDlka01QRkNzVlVBS3RtM2dIcy130gGHAUFVX3lxTE9jczhSd3QwX2dQN2JqN3ZsTjBSOEtDaFRKT2VoWk9PdUkyM1hseWFTVjc5VjhxM0IyNnNyVEh2Qm9HTlphSGpudjN5RjhMdV9ZVUNlZS1hQnpNV0M3RXNWMVRFemc1M1daYkppVWVRalQtV2kwSjh5MXdNcWxielpNZG1SeEZ6RQ?oc=5",
-        "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh CNBC Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC",
-        "published": "Mon, 28 Dec 2026 05:55:35 GMT",
-        "published_kst": "2026-12-28T14:55:35+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0t4cFpsV3ZfT1ZESVJQamN3bUh3TXNWaEVqdzVWWHVjQUQ4NDZHVXFpSUU0S1dfQ0piR2toSGtnVFV5MGdKc3ZfNlFmVVhwVUNWNWFBY0RQazBGLXBFT1lwbmR1b3ZBTElJRlRjZUNfWFdYQzhWR2hQUTlsVmFfX0N1V19jS0d1cmo1QlVEa3k4LUdsV1hzWjlkV0ZYaTM4V3M4M0tlSmpNYTRtcXZDckdhc2M?oc=5",
-        "summary": "United States Dollar Index rises on FOMC caution, US-China chip tensions FXStreet United States Dollar Index rises on FOMC caution, US-China chip tensions - FXStreet",
-        "published": "Mon, 28 Dec 2026 05:34:20 GMT",
-        "published_kst": "2026-12-28T14:34:20+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains - The Defense Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzIxa2FvYmxhaFhldFMzRXBuWkJsVjhBbU5rbW50ek42VTI3eE4tRXVzNGZMZ0pXSjlraTJpOVJCdFV5TEpNeERwOTF0MG9BTEVDQ3ZYWVVBbkFUOVB0TmNlclp1dHlFcmNrbi1NNENKWHNnUFQxTURMTjJkVUFaNXctc1JiTG14Y0FFa3FvckYwWlduMGRKR2FreTVEQzFxc1lHOVp6bmwtVHRjN3dVRUtab2dUOU0?oc=5",
-        "summary": "White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains The Defense Post White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains - The Defense Post",
-        "published": "Mon, 28 Dec 2026 04:30:12 GMT",
-        "published_kst": "2026-12-28T13:30:12+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-        "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-        "published": "Mon, 28 Dec 2026 04:04:59 GMT",
-        "published_kst": "2026-12-28T13:04:59+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "$162",
-          "$161.84"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -78,68 +75,70 @@
     ],
     "kr": [
       {
-        "title": "동남아서 美·유럽으로…달라진 보험사 M&A - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00U2F2a2dScVlCOWQ1VzVpZVEzX2xPMjJZRTh5ODFDVTdCTTBUb0ctXzZfY3VHdFliZGhackFLWmpPN0hLVjRWNjNKd0JDcVozMkI0N2dvcXd5QQ?oc=5",
-        "summary": "동남아서 美·유럽으로…달라진 보험사 M&A 한국경제 동남아서 美·유럽으로…달라진 보험사 M&A - 한국경제",
-        "published": "Mon, 28 Dec 2026 08:54:15 GMT",
-        "published_kst": "2026-12-28T17:54:15+09:00",
+        "title": "美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43V1IteGh4d1VzSXNrd2QwaC00ZHFKWENtQ2V1NTBRLTZfNU12OEV3NWtaakxLS05XZXNiY0hEZDlJRHBDNlR3UmhseTFPekhzcFVUblJZTFpKUQ?oc=5",
+        "summary": "美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] 한국경제 美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] - 한국경제",
+        "published": "Mon, 28 Dec 2026 13:44:55 GMT",
+        "published_kst": "2026-12-28T22:44:55+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "조선·방산·항공·증권까지…대우가 남긴 '위대한 유산' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wSURUbUhXMkx6S29sN1g1MWFYdnNHb3RpUU1XMThJckczS0VnaW5GWDZMZTdTaWhOcEgwOHVLNC1MMkxUVFhVcVZuc1ZVYUlVQi1ab2xlUzlqQQ?oc=5",
-        "summary": "조선·방산·항공·증권까지…대우가 남긴 '위대한 유산' 한국경제 조선·방산·항공·증권까지…대우가 남긴 '위대한 유산' - 한국경제",
-        "published": "Mon, 28 Dec 2026 08:49:00 GMT",
-        "published_kst": "2026-12-28T17:49:00+09:00",
+        "title": "한국경제를 오해하는 말들 - 브런치",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3WG80cm5aYUZWYUZEYnNfcGkwcG8yVWJ6b3ZLVnNxTUsyUkdrSVVEemZtTnpYS3lZaXd1cUJjYzIwWUY0RWk5ODk5YVVQWWlVZy0xbXo3ODM1QQ?oc=5",
+        "summary": "한국경제를 오해하는 말들 브런치 한국경제를 오해하는 말들 - 브런치",
+        "published": "Mon, 28 Dec 2026 12:34:22 GMT",
+        "published_kst": "2026-12-28T21:34:22+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "\"대우의 성공과 실패, 국가 자산 되길\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QTi03T2hFaUZiS2VpRW9yOWJLSjRST3FXa2hfNDF1d0R3alBGYTVfbXlKeS15M0VXYVFFUlNqMVF5QksxVGRYUjlkWmJkRDluNEUwX2JrTlh3UQ?oc=5",
-        "summary": "\"대우의 성공과 실패, 국가 자산 되길\" 한국경제 \"대우의 성공과 실패, 국가 자산 되길\" - 한국경제",
-        "published": "Mon, 28 Dec 2026 08:48:13 GMT",
-        "published_kst": "2026-12-28T17:48:13+09:00",
+        "title": "\"전쟁 나면 금사라\"옛말 되나…고점 대비 35% 추락 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BTkRfbWRSYmRtYzJaR0JfdzNJVjI0QzNZWGNRcUthakozbDdQT1RPeUJjeHF4VjNpeEsybHYxaVl2VHJkZWRBdGttbU9KNGx6UUxTSHo1azNUQQ?oc=5",
+        "summary": "\"전쟁 나면 금사라\"옛말 되나…고점 대비 35% 추락 한국경제 \"전쟁 나면 금사라\"옛말 되나…고점 대비 35% 추락 - 한국경제",
+        "published": "Mon, 28 Dec 2026 11:54:06 GMT",
+        "published_kst": "2026-12-28T20:54:06+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "35%"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "South Korea seeks to lead SMR supply chain - Aju Press",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HSGhLVkRjZzRyYkNWUWs4aDNKcjJ1VWlJcXVYa1YtZ0NWQ0tZNXk1WGRjOHNNdTBaenV2bDVBVU5IOWFYM2hhRmZWbUl5X3RNSExaQUpRbi1ObXc?oc=5",
-        "summary": "South Korea seeks to lead SMR supply chain Aju Press South Korea seeks to lead SMR supply chain - Aju Press",
-        "published": "Mon, 28 Dec 2026 08:37:02 GMT",
-        "published_kst": "2026-12-28T17:37:02+09:00",
+        "title": "Beyond Disruption: Navigating Global Economic Realignment - intlbm",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQemprc2lSZEFQSExlRndZa3F6dk02SDMwcWFUVWxPXzc1QXBhalk0ZG5IOThnM3FKZU9JT09NOUhQWmNVSnY0SHN6QS1IeURQWm5mdi0wNWFUUWd6ZG1yaVY0ajVPeTZRZHJKMFZrcTZCVjZtNTZ1Xzd4LURXMFdPMnZJUV9fNEFBcVRuOFNFXzQ?oc=5",
+        "summary": "Beyond Disruption: Navigating Global Economic Realignment intlbm Beyond Disruption: Navigating Global Economic Realignment - intlbm",
+        "published": "Mon, 28 Dec 2026 12:17:23 GMT",
+        "published_kst": "2026-12-28T21:17:23+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye - PR Newswire",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVUtHZGpvNGdMRWJBZjNDYXZZd1hQZjlrdVgwSnJZQ1FDcGpZd0dQMmdncmJPV0ZFQjItb3JMMU0xNi04RTBmZlpzRnhySFpPZmtNRFRMLXRFa3BRTFhxWVNITW5DVXZzRVZyT1R6RWUzd2loVkE1RWVwVmtGdDdfTzlRZExlUFRNVjNWT0ptOXQ0UXZ1N01PMWtYWngxU0NLU29oRXdWV2oyMFJERVJfNUwxQUNBeXM3UVE3WnpybXk4ekJyMjBwRHBwTHU2eHBTZUZNMmM4UkNqM2ItN0o0TmVn?oc=5",
-        "summary": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye PR Newswire Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye - PR Newswire",
-        "published": "Mon, 28 Dec 2026 07:11:00 GMT",
-        "published_kst": "2026-12-28T16:11:00+09:00",
+        "title": "Year in Review: AI, Drones and Circular Tech Fuel Supply Chain Funding Boom - WWD",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGhnZk9USm1OSFowZ2gwZC1FNHFRZzBLelE3RmlKZzEwdXRzY3I5SlczREpMdjN5NWFZVU5xdXVTTUo1SG1PRWMtNFF2V2NYYVVrcm1PMzhLWXdpMDlzSllVZ2pjQXZ4Z1pMM1oxTkZBSlJvZjhRMGN3TWx6TFZsWWdOc0lUcDdJMFlIajkxVEo3VjJNdi10dHRnM3JYZEZjY09VVW5ZOWZXanVzM2VSTDdtLVBhSl9G?oc=5",
+        "summary": "Year in Review: AI, Drones and Circular Tech Fuel Supply Chain Funding Boom WWD Year in Review: AI, Drones and Circular Tech Fuel Supply Chain Funding Boom - WWD",
+        "published": "Mon, 28 Dec 2026 12:02:42 GMT",
+        "published_kst": "2026-12-28T21:02:42+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Malaysia Urged To Build Own Rare Earth Supply Chain - Sarawak Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTFRvQ0dCQVgzYWJSVk9SaWNvTWpRX2xIclNaQThVNVBWN19PQW9JWjdtYXRFem1uNFJUUFF5TWxSVEl1WV9JRWdMaU5EejEzcFBjUE4zRFFQa2xjTHppNFhWSmtnX3lpMHJWRWtYYThLNkthMHJHdThUWnViRWFvM0FSdlRPNDJJRFpR?oc=5",
-        "summary": "Malaysia Urged To Build Own Rare Earth Supply Chain Sarawak Tribune Malaysia Urged To Build Own Rare Earth Supply Chain - Sarawak Tribune",
-        "published": "Mon, 28 Dec 2026 07:09:34 GMT",
-        "published_kst": "2026-12-28T16:09:34+09:00",
+        "title": "Indian manufacturers look to bridge supply chain visibility gaps through digitisation - DQ",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWlwbXJ0eFF0amhGWnBqNFhqVmxtSmVJNHEzRmNIQWdKdlRlMHlER2lVSkNLODlQaVRHRUI4QmF6UWZMb3F2YlM5NS1UU0Z5MEFGUFBvMThpQUdVQkI1clBCZlJySGJmYlNiQV82eEN3TVN2NmZRZHQ3NThiQWNNZ3N6cFBDWHVNVVpScUZhZVZlOWRIY3pOdHNKT2JvZ0RnRFVDMdIBpAFBVV95cUxQYWlwbXJ0eFF0amhGWnBqNFhqVmxtSmVJNHEzRmNIQWdKdlRlMHlER2lVSkNLODlQaVRHRUI4QmF6UWZMb3F2YlM5NS1UU0Z5MEFGUFBvMThpQUdVQkI1clBCZlJySGJmYlNiQV82eEN3TVN2NmZRZHQ3NThiQWNNZ3N6cFBDWHVNVVpScUZhZVZlOWRIY3pOdHNKT2JvZ0RnRFVDMQ?oc=5",
+        "summary": "Indian manufacturers look to bridge supply chain visibility gaps through digitisation DQ Indian manufacturers look to bridge supply chain visibility gaps through digitisation - DQ",
+        "published": "Mon, 28 Dec 2026 11:12:37 GMT",
+        "published_kst": "2026-12-28T20:12:37+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -147,6 +146,6 @@
       }
     ]
   },
-  "wrap_summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves. launched a ‘precision strike’ against Cuba / 동남아서 美·유럽으로…달라진 보험사 M&A 한국경제 동남아서 美·유럽으로…달라진 보험사 M&A - 한국경제 / South Korea seeks to lead SMR supply chain Aju Press South Korea seeks to lead SMR supply chain - Aju Press",
+  "wrap_summary": "American Airlines operates more flights between the U.S. commercial flights from Cuba airspace after attack / 美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] 한국경제 美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] - 한국경제 / Beyond Disruption: Navigating Global Economic Realignment intlbm Beyond Disruption: Navigating Global Economic Realignment - intlbm",
   "invest_summary": ""
 }
