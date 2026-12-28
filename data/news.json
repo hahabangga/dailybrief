@@ -1,73 +1,74 @@
 {
   "date": "2026-12-28",
-  "generated_at_utc": "2026-12-27T18:21:40Z",
-  "cutoff_kst": "2026-12-28T03:21:00+09:00",
+  "generated_at_utc": "2026-12-28T01:44:22Z",
+  "cutoff_kst": "2026-12-28T10:44:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap - Bitcoin News",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmtYWnRSeHV2ZlpoaDBXU0FwZkJHWXlQQ0JBSjV5TVBmRUdhcVpYMnEyR1I2VS01NWJiZ1h4bm1ucTJXeGZLTnRuODJJR3pTejZ1cUtHWDhDOTFXSFJPU2dRUHhiT0hFZFZvYUlFMFZtR282VTlEYWIwYXRySHE1REo3MUtrb2lUa2tDWEx4ZlB0WjNhTWxfenBnQVJocURDMVJpNUMyb2hMWUZvTGQ2cHJacGxWQndrTDZlaVdTSXpOREl5NnFCczNVTTRVUGxJNVJ1T3FXN3ZUTzhWYUE?oc=5",
-        "summary": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap Bitcoin News Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap - Bitcoin News",
-        "published": "Sun, 27 Dec 2026 18:08:08 GMT",
-        "published_kst": "2026-12-28T03:08:08+09:00",
+        "title": "Japan’s megabanks are betting billions on India’s credit boom",
+        "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+        "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market. Japan’s megabanks are betting billions on India’s credit boom",
+        "published": "Mon, 28 Dec 2026 01:22:23 GMT",
+        "published_kst": "2026-12-28T10:22:23+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary? - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQ0otOHlieXRpcy14aWtwX2dTazhCbmJDazIzamV4YS1uUnJuOF9Bams1RGxPckVGRjNvX1gwQ2l0V201RmdpUTZkVFBPejRhTWxEc1h0eWZTNUU?oc=5",
+        "summary": "BBC Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+        "published": "Mon, 28 Dec 2026 01:01:56 GMT",
+        "published_kst": "2026-12-28T10:01:56+09:00",
         "domain": "google.com",
         "key_figures": [
-          "3.4%",
-          "2027"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Week Ahead in Washington: Week of December 27 - Gray TV",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa1ZQZDNmeUhMODI2cHJzN1ZjbzVjWHV1UnFxU1JGR0lBaVV1QnUzdUtKZWUtQi10WjJNTDNzWUJfaDVBQ2ZvcGtZQXczMkZrcFF0elJKZWRRRHRrNlAxckFIZGpFb1FOSldLd2MxWmVGSHRWa3FtTVZadm12eF9MeXZjN3RtejA?oc=5",
-        "summary": "Week Ahead in Washington: Week of December 27 Gray TV Week Ahead in Washington: Week of December 27 - Gray TV",
-        "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-        "published_kst": "2026-12-28T03:00:00+09:00",
+        "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+        "summary": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill WSJ Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill - WSJ",
+        "published": "Mon, 28 Dec 2026 00:10:00 GMT",
+        "published_kst": "2026-12-28T09:10:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Make the White House Ballroom work for a living - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1V5Mk4xcGI3VVI3dERpUmZ2M3dUMmFNQXB6VkFSbjdpeVZIVlhfV2ZIYzE3UHZoZzNfMlVvdU9uM1pkR3RZSHQwdEZFMHFsQjc5UDNyRXJXU01rSkg0bU5LYi1mRDZ0NTVIdU1CUnhEb0xaa21jLWtfbzUxTHpYWWRCY9IBiAFBVV95cUxPbnFOSWp4cm9GbjNCVVZ0VjFVNGFEak5ZM2UtY1A2d2w4QTZHbFl4Wk9WTlNxS19ueTQ2dmoxWlVtNENKVUhHUGwyaW1nelA1eDdZN1N2VkZCeEExbUhXdHNhOEdUQVZ5UWYweWdRMEJrZ25LNVdkZnFKQUVpOTZ5VXU3TkYxSDlT?oc=5",
-        "summary": "Make the White House Ballroom work for a living The Hill Make the White House Ballroom work for a living - The Hill",
-        "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-        "published_kst": "2026-12-28T03:00:00+09:00",
+        "title": "Gold weakens as US inflation keeps rate hikes in play - Bangkok Post",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlFMZi15a1VPdnJtQmFTbVI2eWJ1NmJMOUJJeHNmSVRkcTVNaEVvOEMwbHVYV3M4QmRoaWQxSlhvU01tUHl2c0NvSVZ4dlctbEFySjVtb0NPMEJTdGZSMUV1OHNlQXBzMGFJRm1CTUpHWHdXZS1jZVZsUk1mLU52ZDJKcFF0dWpGM1ppR3VjY2VmYVk5TXgwYnRTVTV6NWVORU1UWl9mUG02UQ?oc=5",
+        "summary": "Gold weakens as US inflation keeps rate hikes in play Bangkok Post Gold weakens as US inflation keeps rate hikes in play - Bangkok Post",
+        "published": "Mon, 28 Dec 2026 00:04:00 GMT",
+        "published_kst": "2026-12-28T09:04:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-        "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-        "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech. Santa Claus rally hopes collide with chip export concerns.",
-        "published": "Sun, 27 Dec 2026 14:17:41 GMT",
-        "published_kst": "2026-12-27T23:17:41+09:00",
+        "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+        "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+        "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026. Asia’s year in review: Who had it best — and who had it worst — in 2026",
+        "published": "Sun, 27 Dec 2026 23:54:57 GMT",
+        "published_kst": "2026-12-28T08:54:57+09:00",
         "domain": "cnbc.com",
-        "key_figures": [],
+        "key_figures": [
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-        "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-        "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. The best way to help when your child is nervous—at every age",
-        "published": "Sun, 27 Dec 2026 14:15:01 GMT",
-        "published_kst": "2026-12-27T23:15:01+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-        "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors. Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "published": "Sun, 27 Dec 2026 13:42:06 GMT",
-        "published_kst": "2026-12-27T22:42:06+09:00",
+        "title": "Trump says he will let export-control bill become law without his signature",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law. Trump says he will let export-control bill become law without his signature",
+        "published": "Sun, 27 Dec 2026 22:58:31 GMT",
+        "published_kst": "2026-12-28T07:58:31+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -76,33 +77,33 @@
     ],
     "kr": [
       {
-        "title": "(보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다. - 대한민국 정책브리핑",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RZl80d01MaEZSLW12YUVIck9Pd0Zxc3FKY0VDUUhqeDRpLXNiSTQweXpiYmVvbHNZT3BmMUFoWENacmNuajVQUXZ5RlFrdFY1NUdwWnFPZkVrUzdZRlNjSzBGZVh2RXZwYnBNc1UtVQ?oc=5",
-        "summary": "대한민국 정책브리핑 (보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다.",
-        "published": "Sun, 27 Dec 2026 13:08:46 GMT",
-        "published_kst": "2026-12-27T22:08:46+09:00",
+        "title": "한덕래 국장(한국육류유통수출협회)의 모친상 - 축산신문",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUdm9TN2JCYnh4eXFwWGJjTGt1TnZBU2R3bklvcjRpRzk0WXFfamg5VUFEY1MzTThTclg5NmhKUVRhV1MzLVA2Yk5NNW50UF9hU0FQYmVLeTJIRW9CNGQzNmZGS3V1MmhL?oc=5",
+        "summary": "한덕래 국장(한국육류유통수출협회)의 모친상 축산신문 한덕래 국장(한국육류유통수출협회)의 모친상 - 축산신문",
+        "published": "Mon, 28 Dec 2026 01:32:43 GMT",
+        "published_kst": "2026-12-28T10:32:43+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "조성진을 감동시킨 샤마유 온다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRQUpoUXkzSk9TNDBqZGVHZ2dJMXk0TXotQzgwc19fTl9oQmltRk9uSEpMNzBtaWpvLWo0UThPUUItbjFoWWtoUUc0ZGYtckt3aDRhSUExcDBsdw?oc=5",
-        "summary": "조성진을 감동시킨 샤마유 온다 한국경제 조성진을 감동시킨 샤마유 온다 - 한국경제",
-        "published": "Sun, 27 Dec 2026 11:35:12 GMT",
-        "published_kst": "2026-12-27T20:35:12+09:00",
+        "title": "공공기관 174곳 지방 이전 … 대한민국 경제지도 변화 - 용인신문",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRUVVIZjItMWU2Zjd2X3JNTE5yMG5Ba1VfblJ6V0tqWFRLTGFNdkJpbUM1eUxIckEtdVF1aW8zTl9oY2ZxbEVKdWljUmJBNm0xZlRfT0MyZEtrU3B4ZEx2MHJ6Q1Q?oc=5",
+        "summary": "공공기관 174곳 지방 이전 … 대한민국 경제지도 변화 용인신문 공공기관 174곳 지방 이전 … 대한민국 경제지도 변화 - 용인신문",
+        "published": "Mon, 28 Dec 2026 00:53:40 GMT",
+        "published_kst": "2026-12-28T09:53:40+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[정치평론] 무치지치의 한국 정치와 적대적 공생관계 - 천지일보",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42WU5tZGpSOXVxbkJTSnZrZ3JGSFowanlVVVFiMFIwQTBFeEREQkl0eXRPSnNDeHVnSzJiRUR3UUhqQ1BKRXVFT1VJMDcxUDJkYVhtOG43ZHhyTFlhQ053UEV0ZXJKSU5ySWc?oc=5",
-        "summary": "[정치평론] 무치지치의 한국 정치와 적대적 공생관계 천지일보 [정치평론] 무치지치의 한국 정치와 적대적 공생관계 - 천지일보",
-        "published": "Sun, 27 Dec 2026 09:10:00 GMT",
-        "published_kst": "2026-12-27T18:10:00+09:00",
+        "title": "[박근종 칼럼] 한국은행 새해에도 ‘긴축’과 ‘금리인상’ 시사, 취약계층 고통부터 최우선으로 살펴야 - 시사일보",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iRjRQWGJaQzFvNUxCY3JFZklNN3VCNEl6NHNzQUVIVXFDS1QwMEc3MmlpckZ1emMyV29xSnlfMlFETE5QcThYcmY5a2I?oc=5",
+        "summary": "[박근종 칼럼] 한국은행 새해에도 ‘긴축’과 ‘금리인상’ 시사, 취약계층 고통부터 최우선으로 살펴야 시사일보 [박근종 칼럼] 한국은행 새해에도 ‘긴축’과 ‘금리인상’ 시사, 취약계층 고통부터 최우선으로 살펴야 - 시사일보",
+        "published": "Mon, 28 Dec 2026 00:49:00 GMT",
+        "published_kst": "2026-12-28T09:49:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -110,6 +111,19 @@
       }
     ],
     "world": [
+      {
+        "title": "Yearender: Iran through 2026 -- weathering war and sanctions - Xinhua",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ul9Ud3FzNHZZUTczR0ZaVWp4V2JndWVIZDJWOG5MM1FuS2dRNmNuQlNaTGVIdXQzWDVzNHF3cVRRVzR6NkdhcWJSVFlJeWFYNVlhZ2Qxd0JJMzdJV2JnNEtoUUoycFVxVkowNzF4QUxlUGt0WHBXWk83TFM?oc=5",
+        "summary": "Yearender: Iran through 2026 -- weathering war and sanctions Xinhua Yearender: Iran through 2026 -- weathering war and sanctions - Xinhua",
+        "published": "Sun, 27 Dec 2026 21:51:15 GMT",
+        "published_kst": "2026-12-28T06:51:15+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Beyond Extraction: Canada’s Critical Minerals Processing Gap and NATO’s Supply Chain Security - NATO Association",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFpQWGZGbnJ2Tkx1R20xdlprRWV2NHVKYU1BcGo2dkx6dnRxSU1CNFFBdU5QQVFLTEdsNWd4cHBreXR5Wmd0eW54WTNhdklaMU1SWnViMjU3SGZKNHpWRkJTbHJkSElnVzYtdERBY25zMmdVcW1lMGlaaFVsc3BDcHRCSVc3UzZsQy1HVXZkSV9tQ2lja1lWX3BETWszZDZOQzU2YXROQV82LTdFNEpNRWJidWFKZkFfUWc?oc=5",
@@ -122,13 +136,14 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg?oc=5",
-        "summary": "China’s push to build its own AI chip supply chain faces a critical test in 2028 The Business Times China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
-        "published": "Sun, 27 Dec 2026 01:27:00 GMT",
-        "published_kst": "2026-12-27T10:27:00+09:00",
+        "title": "TSMC's CoPoS Panel-Level Packaging Supply Chain Takes Shape; Equipment Investment Expected to Begin in 2027, Mass Production Around 2028 - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uaDB4Zmxmc2NWWGhxNE5KSklNUjVIdkNQb2JJZUFzX0EtejFxeWVvaWxFenNHTlRzMkpnZW5QSWp2eEdWdkdNNW5NZEl4dFBJdnJGQzBmNW55dWx6djA3ZkZ4LTN3NVRhS2dHanQ2M2VhdlJBUVE?oc=5",
+        "summary": "TSMC's CoPoS Panel-Level Packaging Supply Chain Takes Shape; Equipment Investment Expected to Begin in 2027, Mass Production Around 2028 BigGo Finance TSMC's CoPoS Panel-Level Packaging Supply Chain Takes Shape; Equipment Investment Expected to Begin in 2027, Mass Production Around 2028 - BigGo Finance",
+        "published": "Sun, 27 Dec 2026 13:35:00 GMT",
+        "published_kst": "2026-12-27T22:35:00+09:00",
         "domain": "google.com",
         "key_figures": [
+          "2027",
           "2028"
         ],
         "why_matters": "핵심 동향 파악.",
@@ -136,6 +151,6 @@
       }
     ]
   },
-  "wrap_summary": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap Bitcoin News Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap - Bitcoin News / 대한민국 정책브리핑 (보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다. / Beyond Extraction: Canada’s Critical Minerals Processing Gap and NATO’s Supply Chain Security NATO Association Beyond Extraction: Canada’s Critical Minerals Processing Gap and NATO’s Supply Chain Security - NATO Association",
+  "wrap_summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market. Japan’s megabanks are betting billions on India’s credit boom / 한덕래 국장(한국육류유통수출협회)의 모친상 축산신문 한덕래 국장(한국육류유통수출협회)의 모친상 - 축산신문 / Yearender: Iran through 2026 -- weathering war and sanctions Xinhua Yearender: Iran through 2026 -- weathering war and sanctions - Xinhua",
   "invest_summary": ""
 }
