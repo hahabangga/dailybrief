@@ -1,44 +1,17 @@
 {
   "date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T04:02:24Z",
-  "cutoff_kst": "2026-12-29T13:02:00+09:00",
+  "generated_at_utc": "2026-12-29T08:54:21Z",
+  "cutoff_kst": "2026-12-29T17:54:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-        "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-        "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing. chip curbs put Washington and Beijing’s trade truce to the test",
-        "published": "Tue, 29 Dec 2026 03:55:19 GMT",
-        "published_kst": "2026-12-29T12:55:19+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-        "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-        "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. The Iran war tested crypto.",
-        "published": "Tue, 29 Dec 2026 03:44:43 GMT",
-        "published_kst": "2026-12-29T12:44:43+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Oil prices climb towards US$90 as inflation concerns linger heading into 2027 - Yahoo Finance Australia",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXNCTnZlbGJlc1FvYzdaQnVZb0JhczNVbDBsd0tSOHd6TjhiUE1GYWQ3RVNFaWZ0RXJsd0VQZExKTmp0YXpPWXk1R2dIOXZjc2l4RUVGYWUxTTk0dzJ0WG8tc2xBSXlOcy1NV3VUNW5VWXpDa21SU19CMkw4aVU2cnln?oc=5",
-        "summary": "Oil prices climb towards US$90 as inflation concerns linger heading into 2027 Yahoo Finance Australia Oil prices climb towards US$90 as inflation concerns linger heading into 2027 - Yahoo Finance Australia",
-        "published": "Tue, 29 Dec 2026 03:05:00 GMT",
-        "published_kst": "2026-12-29T12:05:00+09:00",
+        "title": "Euro revisits 21-month low against US Dollar in countdown to FOMC minutes - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSF9kalJwSlRSUVlDWlhpWlQtUzl4UDZOdG5xMHNTOXBkNHE1bVFQbVY0QUhmQmFzRVZuejlVZjR2WE0tX2VjOUdBYXNNU28wVzY4dzN0VjlBRHhKbllEZ3ZFQVJhQnVIRGJzSDFlQlV0emRLczRod2F0dktNakRuSlNSc20zQ3M0ZmJDcEMzaVBNdGM5M3pXOWY0VkRFNWEtQnk2ZHpkQnc1NllzcWEySVJ0OG4xME0?oc=5",
+        "summary": "Euro revisits 21-month low against US Dollar in countdown to FOMC minutes FXStreet Euro revisits 21-month low against US Dollar in countdown to FOMC minutes - FXStreet",
+        "published": "Tue, 29 Dec 2026 08:48:19 GMT",
+        "published_kst": "2026-12-29T17:48:19+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "$90",
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -46,31 +19,57 @@
         "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
         "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
         "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-        "published": "Tue, 29 Dec 2026 02:47:37 GMT",
-        "published_kst": "2026-12-29T11:47:37+09:00",
+        "published": "Tue, 29 Dec 2026 08:38:02 GMT",
+        "published_kst": "2026-12-29T17:38:02+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVNvdWtvbDZJYzZ6WjV6QkluVEduUHZ5XzBTUWx1UGYzdS1XYXdZc21ub1NiTFRNS1JDSGJ0Y3lpOFY5ZzBaY1cwc3RuNUNfeEZkb1JQQno0V0xsTENiUDdGUi0wVm1fOU56dW9qdkVLX1Rya2t6Wk9rSWFBdWhWeFpOcWNLSzFFZk82Z3lMWlBPTWpiSy1PRW41X0dRY0hT0gGmAUFVX3lxTE9nNlZ0V0RmeW5KdGdYbUdXeE9sdVl0bUZEd1hZYTJNZ3V6aHlVWW1HNHEzQlBzWmtBNjlnQzlMcTdJTnJJR21nV0Y3VTlaUmlKQV9qVEp5S1RiRkt5dkhiOVBCbW9mZjRzeEJvdFdVQm5tN0VRbmR3RUgtTWlDQVc0ODNqQ0l5amt6M2hLbWt2ZkhIcVliR3ZReWlEQ1ZpZE9nc0ZpS1E?oc=5",
-        "summary": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress ABC News - Breaking News, Latest News and Videos Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - ABC News - Breaking News, Latest News and Videos",
-        "published": "Tue, 29 Dec 2026 01:48:17 GMT",
-        "published_kst": "2026-12-29T10:48:17+09:00",
+        "title": "Protesters rally outside White House against US strikes on Cuba - The New Arab",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmxvWXdOZGpoT3QyN1FpQ041SU9tdjd6OFg0YUFYRi16QUo2TmdFTWc5QnEybmZsTENTWkFBbHczdkxUWnRoVEs2Q29ObVJBQ3B6SVktMnVlbF9SdTJ1eG1WTnk0MWgxY0ZNbkl3T19haHlGNG9zbmY5cFRfVFJJTmF6VVFBZkd4N0tpLXpLUzhGaWPSAZgBQVVfeXFMTmhvX1hZVi1MZnc3VzNhNEdrai1rSmtudW5MbjYwUnBuVDltbEdad21OR01FUktjNEhyN3ZNdzloRmlNTUx1QzNIR2tNMkpLYmZWOUtoZ3lKZnByWmxpdExlMzNzeVBoM0lnd1ZFajZwTEQtaExhekpTWTJ3UzJ4c1JuTHpaWHFNS2dnNlJvaHJKVGREWExnSmY?oc=5",
+        "summary": "Protesters rally outside White House against US strikes on Cuba The New Arab Protesters rally outside White House against US strikes on Cuba - The New Arab",
+        "published": "Tue, 29 Dec 2026 08:26:58 GMT",
+        "published_kst": "2026-12-29T17:26:58+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "AI boosts US construction jobs, squeezes junior coders - Aju Press",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cd0IyOFBUd1R2OHVrQngtWDdPdXVibWYyeUQ3WlprREpKY1BOdEVMMDcya0xPR1RzV211VDJuOFEzaHdvRU5fNWs2bkw5Z0RsYlpDVElKQmJQS1k?oc=5",
-        "summary": "AI boosts US construction jobs, squeezes junior coders Aju Press AI boosts US construction jobs, squeezes junior coders - Aju Press",
-        "published": "Tue, 29 Dec 2026 01:44:59 GMT",
-        "published_kst": "2026-12-29T10:44:59+09:00",
+        "title": "AI uncertainty, rising rates and slowing earnings threaten US stocks in 2027 - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHZ3cmtmYkR6WkhKR3dpQW95X01NU2RRMFFER3hJbTBrSW9mdFlSU3VuNXFubS1yeHVodGtqWHZDSWoyQnNJNUtwbVJybmRyVDFkeDFUU2xDQUlJMC1VZUt0R3dVOVg0U1hXekY5aHZtLUx6SEZsZk1rWU13Y183UlQzWnRMVTQtWFlRWjRtR3VtcFJKV2VOUlB3bXVtRExjS05FWDRjenNUTlRacmF6VHNGeVhpTF9yS3RfQTR0QXd0V3NZOTl6U1VHaVpnNnQ0ZVNtWVB0UU9RN2VqU1ZQcE1WUG1oZFFZeW1DWE9Gc3hIN3FfbFlUSdIB_gFBVV95cUxQVlJIc29Kd2d0dzhCbXJabHg5NmZxbGZldEtFX29XUHBxYzNmczhSR1BnLTNtR1FiOWFBWE96YjRxTzdRZkRfd01YeER5MHVNUDl3cXpHWUdtODdwT0VoOE9WTUtrOEp1M3FHdk5mQS1aLV9OYnZwcXVycmhCVzJfUnhwTU5NNW41VGRNdXZlVlNyS041MDc1Y2k2SlZFUXFtNnk3V3BkQnhoT1ZHYWthMUN6Um5TVTZGX1Zyb2lXSm93OHRBd0pKRU1id2E0LUZ6ZXNKWnVjdVM2aHM3cGE3bXVxeWhEWjlyajlmQjBmS21FV2cweFQ1QVBJRW15Zw?oc=5",
+        "summary": "AI uncertainty, rising rates and slowing earnings threaten US stocks in 2027 The Economic Times AI uncertainty, rising rates and slowing earnings threaten US stocks in 2027 - The Economic Times",
+        "published": "Tue, 29 Dec 2026 08:11:33 GMT",
+        "published_kst": "2026-12-29T17:11:33+09:00",
         "domain": "google.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+        "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026. From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "published": "Tue, 29 Dec 2026 06:20:47 GMT",
+        "published_kst": "2026-12-29T15:20:47+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2026"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+        "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. Iran says direct talks hinge on Washington meeting its demands.",
+        "published": "Tue, 29 Dec 2026 05:17:31 GMT",
+        "published_kst": "2026-12-29T14:17:31+09:00",
+        "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -78,42 +77,62 @@
     ],
     "kr": [
       {
-        "title": "“한국 좋다” 일본인 늘었지만…베트남·필리핀·인도에도 밀렸다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5odkN5dUQzUEhPRktTMWNSOVkxaGZQMklGY0lLTVo1TGpGLXlWcDlCa0I2cTBjX2R0a1NUdTVNSWw5NV9VbDZWQ1B5NUFtVHYtZzZNNXoxMEhrQQ?oc=5",
-        "summary": "“한국 좋다” 일본인 늘었지만…베트남·필리핀·인도에도 밀렸다 한국경제 “한국 좋다” 일본인 늘었지만…베트남·필리핀·인도에도 밀렸다 - 한국경제",
-        "published": "Tue, 29 Dec 2026 03:54:50 GMT",
-        "published_kst": "2026-12-29T12:54:50+09:00",
+        "title": "[다산칼럼] 중앙은행이 설 자리 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWDlYZ0hPZ0ZHY0g3Q3V6dkVDVjF2Q0pvMG5HaGNSaEhHcFlIbGVwS0FZUmZSYnBMUXhoRjRjR2tRN29pY1RENXZTSm5xRG44ejhySzJYbm5tUQ?oc=5",
+        "summary": "[다산칼럼] 중앙은행이 설 자리 한국경제 [다산칼럼] 중앙은행이 설 자리 - 한국경제",
+        "published": "Tue, 29 Dec 2026 08:38:57 GMT",
+        "published_kst": "2026-12-29T17:38:57+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[신년사]류진 한경협 회장 \"기업 혁신이 국민 모두 기회로 이어지는 경제\" - 한국세정신문",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGNUZEaGdJaDBlNVdxeFJtNi1QekphaURsMkRYOWJSZ3ZOM0V5NDB0RW1zSmRNRTZwSmp2eExSLTBuQjNmOTV4MGI5SWVYaGl2ODRycmVjNFVHU2Nwbm1z?oc=5",
-        "summary": "[신년사]류진 한경협 회장 \"기업 혁신이 국민 모두 기회로 이어지는 경제\" 한국세정신문 [신년사]류진 한경협 회장 \"기업 혁신이 국민 모두 기회로 이어지는 경제\" - 한국세정신문",
-        "published": "Tue, 29 Dec 2026 03:06:17 GMT",
-        "published_kst": "2026-12-29T12:06:17+09:00",
+        "title": "바이오 덜고, 보험 담고…ETF의 '송구영신' - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qNlhyVks3ekhCaW5aZ1VOYlBfVXJ3Y0J2RjV4MkV4dHIwQXhMS2pXY1hudm95UEVCdExYR1VwbGxTUDcycjZoTDNIa0Q4c041T1Vnb3pvYnM5UQ?oc=5",
+        "summary": "바이오 덜고, 보험 담고…ETF의 '송구영신' 한국경제 바이오 덜고, 보험 담고…ETF의 '송구영신' - 한국경제",
+        "published": "Tue, 29 Dec 2026 08:35:24 GMT",
+        "published_kst": "2026-12-29T17:35:24+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "류진 “수출 1조달러 성과에 안주 안돼…한국 경제 2050 청사진 마련” - 브릿지경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aNDQ3bTBUbUV0cUxxcTN5eThIemlyRnItZDJoOTVjOFZLM3RJS3pZcXBpQS0yNWpzQjhJOWFyNWVsYUhVbUZSSmNzTTNZUFRwU2x4c3F2emVTdw?oc=5",
-        "summary": "류진 “수출 1조달러 성과에 안주 안돼…한국 경제 2050 청사진 마련” 브릿지경제 류진 “수출 1조달러 성과에 안주 안돼…한국 경제 2050 청사진 마련” - 브릿지경제",
-        "published": "Tue, 29 Dec 2026 03:01:00 GMT",
-        "published_kst": "2026-12-29T12:01:00+09:00",
+        "title": "“축배는 이르다”…수출 1조 달러 시대, 경제단체장 새해 화두는 - 중앙일보",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hVXJuTWpvZk9sZE5oV2ZLY1pPRVlIc3AtSkRJS3FxMDlBNkZVeXpRSVh3VDI5c0ozT1pQNkhZTXdjSG1MMjdMcl84cVNrVmdlalNyWUR3?oc=5",
+        "summary": "“축배는 이르다”…수출 1조 달러 시대, 경제단체장 새해 화두는 중앙일보 “축배는 이르다”…수출 1조 달러 시대, 경제단체장 새해 화두는 - 중앙일보",
+        "published": "Tue, 29 Dec 2026 08:34:43 GMT",
+        "published_kst": "2026-12-29T17:34:43+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2050"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
+      {
+        "title": "DHL: Supply Chains Built for Constant Peak Demand - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWd6Ynh4cGZhekxRZ0tYNTc2TmRHT0hzbl84aFo2a0FsOXd3UDBGZmdIWGI1QjFmVUlFZVZfVmVIaHFEa2R4dTkxd2NZUW9YSEJtUlVoWXhDMWcyN3NTZXZPdFJPODlhRGVDMlhraDN1RUFzOGsyREwxakJtWGswbFdobmRkMVFBYTlpNVdaNm55Z2p5Rk91ejhkRTNOcjlEdnprOFFwazlnM29sOGc?oc=5",
+        "summary": "DHL: Supply Chains Built for Constant Peak Demand Supply Chain Digital DHL: Supply Chains Built for Constant Peak Demand - Supply Chain Digital",
+        "published": "Tue, 29 Dec 2026 08:30:00 GMT",
+        "published_kst": "2026-12-29T17:30:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Affirming Viet Nam’s position in global supply chains - Nhan Dan Online",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0pTUHNnRnBoX2hudVdWY2pWbU9PYW03NHBZOGtlX1NhaGR5MDdxZDZTRHVvWnBsZlp4OVpadkx3VGNQX1FoblhIdF9lTFR6RGx1T3VickJXcEdfRWVuT1YtcE1HazFMQXZzUjlOSWlNcDJxcmFGSGJlbTU1b3RqQjJYMDgzVU1LM3JMbFhEMFZ3aThI?oc=5",
+        "summary": "Affirming Viet Nam’s position in global supply chains Nhan Dan Online Affirming Viet Nam’s position in global supply chains - Nhan Dan Online",
+        "published": "Tue, 29 Dec 2026 03:33:08 GMT",
+        "published_kst": "2026-12-29T12:33:08+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Editorial | Everyone loses in a full-blown chip war – even the US - South China Morning Post",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnAzMktsR0xmU1NrWjRWcjFOaWlMekRzR3hhOC1aRXJrZG1LQVlHMFBJU3I5c3B0Z3BBU2VXcDlYX0k0NTFjdmpiODZDaXZQc2g4ZVJ0T2I1YmdObkNhZnFBMHR3Q1ZaYUlTaElFUkZVMWVBLVpVMFRJa3VqaTJZTGtQUDBycy1SR05DYmhQa2Yzb0h4YjBIWTBWWdIBmwFBVV95cUxOUHFXWkhpclRtVUNRRFl6RXpVRGxVaWhLNXZiS3JweldlbmZlZDBzdGFQSUg2eGJOZ0FLR1V1S0lnZ3UwWm56RG1NcnVUOWRzY2UzTHNMcFlGNVFqVXdRcE1qWlpJX1RiX0w3bzd0cjBZNm5JSW5YNHNsTzhpMzdna1ZGR2FDX0xRRXdMdWhIR3ZHc1Jic1pVSnNNUQ?oc=5",
@@ -124,33 +143,9 @@
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Mexico Seeks a Larger Role in the AI Chip Supply Chain - Mexico Business News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFA1WjJEV2V4M0JUV2hJT0g1NG1mMTlrTnhseGZMcV9BYzRCcHVzY09fT2F6S3lITjlMbm5nV1ZMWm5kazJISlNZcjVCVHl4c2xTNGJoTzdMcGhpUHR1bnlIaHgyMElmam93Y1hQdXNaUGRybEt1dWViSnAzd0FDR0o5RDE5c25XT1FYWXlxVWNRcXZNaGVJbi1mdEVSdGNR?oc=5",
-        "summary": "Mexico Seeks a Larger Role in the AI Chip Supply Chain Mexico Business News Mexico Seeks a Larger Role in the AI Chip Supply Chain - Mexico Business News",
-        "published": "Mon, 28 Dec 2026 19:21:45 GMT",
-        "published_kst": "2026-12-29T04:21:45+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "TCW Transform Supply Chain ETF Q3 2026 Commentary (SUPP) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFZ6OG0tN05DRGpwaXhFeHFNa0lrNERyWUlab2JGbl9vMmhJSWNJenNxd1h2bU82b2lYUDlPTW54NWhUSU9KNzZDZU5ZNVNYWVJHelVzM1R2aGhlYThLeWVrbWpkRVN4QkpZWU14WVFMMDVmTk9XNlRmUVgteEhWWnRoX2lna3NyMjVQblgwSXVGdVRu?oc=5",
-        "summary": "TCW Transform Supply Chain ETF Q3 2026 Commentary (SUPP) Seeking Alpha TCW Transform Supply Chain ETF Q3 2026 Commentary (SUPP) - Seeking Alpha",
-        "published": "Mon, 28 Dec 2026 17:05:00 GMT",
-        "published_kst": "2026-12-29T02:05:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2026"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing. chip curbs put Washington and Beijing’s trade truce to the test / “한국 좋다” 일본인 늘었지만…베트남·필리핀·인도에도 밀렸다 한국경제 “한국 좋다” 일본인 늘었지만…베트남·필리핀·인도에도 밀렸다 - 한국경제 / Editorial | Everyone loses in a full-blown chip war – even the US South China Morning Post Editorial | Everyone loses in a full-blown chip war – even the US - South China Morning Post",
+  "wrap_summary": "Euro revisits 21-month low against US Dollar in countdown to FOMC minutes FXStreet Euro revisits 21-month low against US Dollar in countdown to FOMC minutes - FXStreet / [다산칼럼] 중앙은행이 설 자리 한국경제 [다산칼럼] 중앙은행이 설 자리 - 한국경제 / DHL: Supply Chains Built for Constant Peak Demand Supply Chain Digital DHL: Supply Chains Built for Constant Peak Demand - Supply Chain Digital",
   "invest_summary": ""
 }
