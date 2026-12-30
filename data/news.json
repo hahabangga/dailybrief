@@ -1,71 +1,73 @@
 {
   "date": "2026-12-31",
-  "generated_at_utc": "2026-12-30T17:31:38Z",
-  "cutoff_kst": "2026-12-31T02:31:00+09:00",
+  "generated_at_utc": "2026-12-30T20:04:25Z",
+  "cutoff_kst": "2026-12-31T05:04:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Google says the Gemini hack was material. It hasn’t said why",
-        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-        "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route. Google says the Gemini hack was material.",
-        "published": "Wed, 30 Dec 2026 17:20:35 GMT",
-        "published_kst": "2026-12-31T02:20:35+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "ICE Plans Macro Economic Futures Tied to US Inflation Data - GuruFocus",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUNfMVdhaUVxYXdMOC13UDdKcnpCaHNOZ0ZJYlJtZ1diZTRtNlhkMDBIWllocllTMHRoQkRjb1pBQ1NRY2s2eHcyNFpaaHRWbGc0aXRXZ2FQY3VpaHpKZnZsSzlDblVaUVpQWWpYOTA3R01FdjBaQ04zWDZsYzJlWXY0SnpjMFY5T2x4S3BRdVFqMGRQcTdZbXRtaEZ6QQ?oc=5",
-        "summary": "ICE Plans Macro Economic Futures Tied to US Inflation Data GuruFocus ICE Plans Macro Economic Futures Tied to US Inflation Data - GuruFocus",
-        "published": "Wed, 30 Dec 2026 17:09:07 GMT",
-        "published_kst": "2026-12-31T02:09:07+09:00",
+        "title": "Most Fed policymakers see progress on US inflation as 'stalled' - Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3R1M1owMTNKZ0FDU2d5b2Q0QU5BWFdldDMwUXN5SzZmd2VYbUNjLXJDcGxCTTRXdlJMdTNIVlNDS2t5U2poT2t3SDZCaHBPLTFJemJqTVN6c3M1dzZGSEFoRU03VlVjU1hqclBncTI5ZDBxQzluMzBWZGFFSkgtd3NYRmRDajJRTC0w?oc=5",
+        "summary": "Most Fed policymakers see progress on US inflation as 'stalled' Yahoo Finance UK Most Fed policymakers see progress on US inflation as 'stalled' - Yahoo Finance UK",
+        "published": "Wed, 30 Dec 2026 19:53:45 GMT",
+        "published_kst": "2026-12-31T04:53:45+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US Home Prices Are Still Near Peak, Except After Inflation - Better Dwelling",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYW5JTGdsdFNFWjZ2LVliSXJrM1VBMzZUd3ZGWWlKWV9Cc0VnckxLcUhCVkprazJTSm91N1RqdWxIMnNrYllCVGdzWkZac1A5WnVHMzkya3QxQmFETjI1ZnlVZmd0Qlh3MEM2WDBaVU13aWJnaFFPMUNpcUMzWWttWXRNeVNHaFV5OF8yODdn?oc=5",
-        "summary": "US Home Prices Are Still Near Peak, Except After Inflation Better Dwelling US Home Prices Are Still Near Peak, Except After Inflation - Better Dwelling",
-        "published": "Wed, 30 Dec 2026 17:06:04 GMT",
-        "published_kst": "2026-12-31T02:06:04+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "title": "Prediction market traders are split on rate outlook for 2027",
+        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+        "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year. Prediction market traders are split on rate outlook for 2027",
+        "published": "Wed, 30 Dec 2026 19:47:49 GMT",
+        "published_kst": "2026-12-31T04:47:49+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Study shows the fastest-growing jobs in the U.S. - Lake Okeechobee News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3BnRUlwQTl4Y1oyMjc4WXVpQ1FVRXRMX2dnNTRidktzZVN3TlMydkNjN0lUM3BqWWttVmNSS2tyQVFKTzVUS182Skx2d2VyMFU4c3FCU3h3WENJSnRvQU80bEZlblVnVkYydF9RV1c2VE9MZTUyTmZPMGJFWWlfNFJRbTNQWUJrT2xESVVDWS1zY1IyZjZ4NmF3RVJKZw?oc=5",
-        "summary": "Lake Okeechobee News Study shows the fastest-growing jobs in the U.S. - Lake Okeechobee News",
-        "published": "Wed, 30 Dec 2026 16:50:00 GMT",
-        "published_kst": "2026-12-31T01:50:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-        "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
-        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-        "published": "Wed, 30 Dec 2026 16:43:50 GMT",
-        "published_kst": "2026-12-31T01:43:50+09:00",
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "summary": "The Federal Reserve on Wednesday released minutes from its Dec. Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "published": "Wed, 30 Dec 2026 19:43:41 GMT",
+        "published_kst": "2026-12-31T04:43:41+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-        "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-        "summary": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes \"We want to see a free Cuba, and I think it's going to happen.",
-        "published": "Wed, 30 Dec 2026 16:39:00 GMT",
-        "published_kst": "2026-12-31T01:39:00+09:00",
+        "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+        "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading. Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+        "published": "Wed, 30 Dec 2026 19:43:26 GMT",
+        "published_kst": "2026-12-31T04:43:26+09:00",
         "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
+        "summary": "White House sends war powers notification on Cuba to Congress ABC News - Breaking News, Latest News and Videos White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
+        "published": "Wed, 30 Dec 2026 19:17:05 GMT",
+        "published_kst": "2026-12-31T04:17:05+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House releases aggressive space strategy focused on protecting US interests - Nextgov/FCW",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWDNEVVc2MWFmS3djSEx3bW5Gam0xZXFRRHVCRU1ERWM4UHJFMlN1azc5TFRzTkxraXVpNFNjSHNZSmdaYzd1NHJJSXFrQzNyUVFocmQ2MTRYSTdZdFBCSkx0eWQ5UnVQQjBlOGpOaUVCTmFDQjlNaDBRQUprSFFaVFh0U2R3NDloNnlmNV9lYmpZaHZVMWhyVS1PWnNlUWhIMUFLZXR0RVJyaXN4bkM1ZmV4Y25SdUxjXzM1U3RXU1pSTkI4TFl1V3RUNWFaTldMRzVVWVNTRnQ3WF9LVWVJWTVJUQ?oc=5",
+        "summary": "White House releases aggressive space strategy focused on protecting US interests Nextgov/FCW White House releases aggressive space strategy focused on protecting US interests - Nextgov/FCW",
+        "published": "Wed, 30 Dec 2026 18:57:00 GMT",
+        "published_kst": "2026-12-31T03:57:00+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -73,33 +75,33 @@
     ],
     "kr": [
       {
-        "title": "고물가에…세금 깎고 현금 뿌리는 선진국 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40OUdzZEJhX2VHTGlRVzdXbHplN0dTMURWN1RBNFdLSDdoSTdZOFZjN0hRWHNwbjNLbXR0RXh6TlBFVXo4aHFHcVZEY205NVItSU41WDVZaXVBUQ?oc=5",
-        "summary": "고물가에…세금 깎고 현금 뿌리는 선진국 한국경제 고물가에…세금 깎고 현금 뿌리는 선진국 - 한국경제",
-        "published": "Wed, 30 Dec 2026 17:21:00 GMT",
-        "published_kst": "2026-12-31T02:21:00+09:00",
+        "title": "미국, 한국·나토 등에 무기 부품 재이전 규제 면제 확대 - 글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX1pScnhvYk5tWjlPcUtmcU1yS05YZEVObkR2R1drY1JWUDR3SmZXWDFWUHRnOTVveU1NcDZ3S0NzY0pfbTFDb0dfaGZKMHo2MDFKQ3paTlBUc1VWRlVzSHdUd2Y5dUtvS29kRDZmV20yM1ZfN3d1ZVByOE5oMTc1THlR?oc=5",
+        "summary": "미국, 한국·나토 등에 무기 부품 재이전 규제 면제 확대 글로벌이코노믹 미국, 한국·나토 등에 무기 부품 재이전 규제 면제 확대 - 글로벌이코노믹",
+        "published": "Wed, 30 Dec 2026 18:09:47 GMT",
+        "published_kst": "2026-12-31T03:09:47+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONmIzWmRYWlZ0RUx5YVV1TXJLVXVqSnpueEpqdkJYYWljRFZDUXZSNDdkT2d4cEVSX0FvNmV4amh5TFVSZkJBaHJHNFJwNVB2dm9vRi1YNXByVk1rR3dnYnhRMkEza09XRjU5R1RJdno2YkpiNzdRMERxRHg3Sm82bDNUYWJ1ckY1THhXT25mSGs4c2tQU09yb2oxWXo5eFJTWmtV?oc=5",
-        "summary": "No.1 경제·증권 채널 : @HKWOWTV 한국경제TV No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
-        "published": "Wed, 30 Dec 2026 16:51:27 GMT",
-        "published_kst": "2026-12-31T01:51:27+09:00",
+        "title": "[초점] 한국·대만 반도체 수출 호황…美 빅테크로 향하는 아시아 자금 - 글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUm5KVG41OUNLaURETTJNY2V5T2V2TG9BSjlVeEdENEtaS1RlZFlKQVVvUUVoOC0xUGJvU0h5TlFCei05VDFVejQ5YVNmRE1WSzRFTW8ySzVIbXJpb0xzajdjZTZwd1pnTnFhREpJWWNCS3FHdWVxQndscF9IYTNRRVBn?oc=5",
+        "summary": "[초점] 한국·대만 반도체 수출 호황…美 빅테크로 향하는 아시아 자금 글로벌이코노믹 [초점] 한국·대만 반도체 수출 호황…美 빅테크로 향하는 아시아 자금 - 글로벌이코노믹",
+        "published": "Wed, 30 Dec 2026 18:00:00 GMT",
+        "published_kst": "2026-12-31T03:00:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOG1hNURhVlpDaFBnaVFhMURQUTdyamtzd2p0U1ZXQWJDd2hFU2ZNRWpkTExBU0JSMm5SQ3ZuUlRaZWJ0UXlmb192X3JQWElDdXFiTVlRcTdoUQ?oc=5",
-        "summary": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만] 한국경제 심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만] - 한국경제",
-        "published": "Wed, 30 Dec 2026 15:37:19 GMT",
-        "published_kst": "2026-12-31T00:37:19+09:00",
+        "title": "방글라데시, 복수의 정치가 다시 벼랑을 만들었다 - 한국공공정책신문",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tekNwMFpxdkJOVzU2elk0d2VTTkJ3c1ZxeTV1bjdNZDAwQ3hXZVY0Rm1uZkZzUWFnVHF4QkY5UFlZYTFj?oc=5",
+        "summary": "방글라데시, 복수의 정치가 다시 벼랑을 만들었다 한국공공정책신문 방글라데시, 복수의 정치가 다시 벼랑을 만들었다 - 한국공공정책신문",
+        "published": "Wed, 30 Dec 2026 17:40:01 GMT",
+        "published_kst": "2026-12-31T02:40:01+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -107,6 +109,17 @@
       }
     ],
     "world": [
+      {
+        "title": "Cuba's cobalt supply chain in the crossfire - Metal Tech News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHltdkVITThpeG9ZWW5qZXdMT2xqV2ZrZVFyaWJLUmJLRnYxMFAzeXl4N21YYWRFTEhSTWk0S0xiVTRtb2xVeVJnbUlDUEliQWlISHpDSDg1czlRQ205c3J6ZXhBMUZteFRNNUIwOGgwVlA5eC1SQU5lYjVic01rbkE5bGRKWVB6c2xZTElaaDR0TVlaYXo2ZzQzblo2RWVTZmt5UzNCNTdhT1lpSjktbA?oc=5",
+        "summary": "Cuba's cobalt supply chain in the crossfire Metal Tech News Cuba's cobalt supply chain in the crossfire - Metal Tech News",
+        "published": "Wed, 30 Dec 2026 19:13:01 GMT",
+        "published_kst": "2026-12-31T04:13:01+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Wella Co. Names New Supply Chain Chief as Part of Pre-IPO C-Suite Overhaul - Consumer Goods Technology",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTllKWkpWU2EtekNwaS1CN0ZhM2V1MjdFMnpqY3Y2aC1BUEdKa3ZOd2xZZ0kwNVRSeXB4VHdYV0xMelBJN201dnVyYTdGcWFydkdNZWUwSVloYm5qSElzelppQjZJcnE3WjlHVVNSNUxPQkYwZ0FFX0pLdXFITzdWbEdiUDUyd0g3N0pDZ0h5YWZkMkhaWUxPOQ?oc=5",
@@ -122,19 +135,8 @@
         "title": "RoboSense Unveils SC1, the World's Smallest Spatial Camera, Already in Silicon Valley AI Supply Chain - BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84OXh2Vk81MWpTSGU2N2l0NTFNWnpfckMwbUxLZzdUdHYyRjVOaHYxRmUwdnJlbERTMWxkenlWVzhGWkd0b1R5d24tZzJEZm8zbkRaQlJ0elJFdUJCZmFra1d5SWJfNnIxbVFSamNZUjc4dFgtZlE?oc=5",
         "summary": "RoboSense Unveils SC1, the World's Smallest Spatial Camera, Already in Silicon Valley AI Supply Chain BigGo Finance RoboSense Unveils SC1, the World's Smallest Spatial Camera, Already in Silicon Valley AI Supply Chain - BigGo Finance",
-        "published": "Wed, 30 Dec 2026 12:59:57 GMT",
-        "published_kst": "2026-12-30T21:59:57+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Taiwan’s Ministry of Economic Affairs targets Participation in Global Photonics Supply Chain - Bisinfotech",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUR6LXB2eTh2YnZoRDdUVG5QdDlRVW9fQTZUYmRxUHdvZkFQWWxkUWthWVhsVFZTZzhkQnNTQzhFN0dRd2xGMGhLUDdPTkl0WjN5N2VNamREZkFiazk3T182MGw1SWlpUXhvNDVOUG1LdUtMTWNlNmpMblFLUG05d2pUU3haZnB5UjNOTjlhajl4TGloNFdmeWNmSGRHREhxZWhaZVp6SjBhTlQ0T2tsb0Raa1Vkb0t2SGJ0WA?oc=5",
-        "summary": "Taiwan’s Ministry of Economic Affairs targets Participation in Global Photonics Supply Chain Bisinfotech Taiwan’s Ministry of Economic Affairs targets Participation in Global Photonics Supply Chain - Bisinfotech",
-        "published": "Wed, 30 Dec 2026 10:35:55 GMT",
-        "published_kst": "2026-12-30T19:35:55+09:00",
+        "published": "Wed, 30 Dec 2026 12:55:00 GMT",
+        "published_kst": "2026-12-30T21:55:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -142,6 +144,6 @@
       }
     ]
   },
-  "wrap_summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route. Google says the Gemini hack was material. / 고물가에…세금 깎고 현금 뿌리는 선진국 한국경제 고물가에…세금 깎고 현금 뿌리는 선진국 - 한국경제 / Names New Supply Chain Chief as Part of Pre-IPO C-Suite Overhaul Consumer Goods Technology Wella Co.",
+  "wrap_summary": "Most Fed policymakers see progress on US inflation as 'stalled' Yahoo Finance UK Most Fed policymakers see progress on US inflation as 'stalled' - Yahoo Finance UK / 미국, 한국·나토 등에 무기 부품 재이전 규제 면제 확대 글로벌이코노믹 미국, 한국·나토 등에 무기 부품 재이전 규제 면제 확대 - 글로벌이코노믹 / Cuba's cobalt supply chain in the crossfire Metal Tech News Cuba's cobalt supply chain in the crossfire - Metal Tech News",
   "invest_summary": ""
 }
