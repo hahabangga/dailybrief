@@ -1,15 +1,26 @@
 {
   "date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T02:17:51Z",
-  "cutoff_kst": "2026-12-30T11:17:00+09:00",
+  "generated_at_utc": "2026-12-30T08:45:49Z",
+  "cutoff_kst": "2026-12-30T17:45:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+        "title": "South Korean Investment in U.S. Can Create Jobs and Political Clout - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MlhicUE3M04yVzExMEZBc2RqS2pILWZHSVROaEx0VGpvSllxcm9KMmQyVDUwSUk1VklVTUt4NXZqbWhhSTBGUzl3QlZFeVE?oc=5",
+        "summary": "Can Create Jobs and Political Clout 매일경제 South Korean Investment in U.S. Can Create Jobs and Political Clout - 매일경제",
+        "published": "Wed, 30 Dec 2026 08:11:37 GMT",
+        "published_kst": "2026-12-30T17:11:37+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
         "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
         "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Asian bank cyberattacks led to $20 million in unauthorized transfers.",
-        "published": "Wed, 30 Dec 2026 01:46:12 GMT",
-        "published_kst": "2026-12-30T10:46:12+09:00",
+        "published": "Wed, 30 Dec 2026 07:50:23 GMT",
+        "published_kst": "2026-12-30T16:50:23+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "$20",
@@ -19,99 +30,86 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US Senate Blocks the CLARITY Act Again: What Happens to Crypto Regulation Now? - Coinpaper",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUU52X2JJTG1sS25nbUtpdFY0c0FtaEpteE5oMzRDMlg0VFlWYlFMdk5BUFJzd2xDNU10Rk1qTERvZ1c4TkhybTBfUmhUdUV3bVVPdzBqNG9VcFlaMk04Rzg0QWRvUmxpbFBpMTdFQkg1elB3LXZ6ODJjdU1lbUl3cldBaUdlbi1iRmZsaGJrc003dXplcGpLOGVaYTBiZkwxYjhiSFA3MA?oc=5",
-        "summary": "Coinpaper US Senate Blocks the CLARITY Act Again: What Happens to Crypto Regulation Now?",
-        "published": "Wed, 30 Dec 2026 01:20:49 GMT",
-        "published_kst": "2026-12-30T10:20:49+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy' - CNN",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON05MeXNYX29ocDd0VklUZUlqYkdQaFZwY0FoSTJQV25WV01ROXZVVDlHbGlOMXhEc0hHT2lkaW54S1RUaU9HcWszeTlQUExuS19JQUU2cmZFcGtsemo2ZUQwYWhDd2V6N2dIR2hEZ28zd3Q4aGprN1BieEktcUd3TDhhZDd2UEZvNk82SlNGd09UZjFlTWpr?oc=5",
-        "summary": "Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy' CNN Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy' - CNN",
-        "published": "Wed, 30 Dec 2026 00:46:47 GMT",
-        "published_kst": "2026-12-30T09:46:47+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRvd0pQT1BrbHZVbERxV3I4N2dKQW96Ny12RDhjSHVxQy04SFpuMWw5NTZWd1EyaTBoQndWbW9nM2FoRU0wcDZzWUlqUE9PRWVpdzBYVzJhSmJrMlJTNkgwV3F6WjM1aFBRX2RQd1c2NXY4VjdIRTRMWUNRenhUc1VjWG1RVVVKQ0U1NlNoNzhzWnBmbTQzbm0zeDBaQUJ0X2E2MmxLUjM0NlZobzk0U1hObEo0TDRIaEttTmhEOS0xUl9LTU1CRmpn0gHQAUFVX3lxTE9wWXB5M2lfellzS2cyZlkzRUhXeVZ0YUZLZDZJQ1E2Q0pyajRGc0dQTHliVGJUZ1l5c1B2cWVyanVyOEFPV0h3SnNTcnh1Q3VGUnVCS0kzdmFnaUpGZTlfOTk4clhXYnZzbWViN1hzSm9iem94T3loQXBrQXJVM1hpbVdodVRscFJfbUZjR3JuZERKNm56SW5LT0MwdnRQZ0dVRHB5bFR6SnRmNVRLckZXS1lQZXJyYzBWLXVrVXZCc2dnTDNTZDZtNFlzLXlwMjA?oc=5",
-        "summary": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates The Financial Express Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
-        "published": "Wed, 30 Dec 2026 00:36:00 GMT",
-        "published_kst": "2026-12-30T09:36:00+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-        "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes. China's stock market is headed for its worst year since 2022.",
-        "published": "Tue, 29 Dec 2026 23:59:49 GMT",
-        "published_kst": "2026-12-30T08:59:49+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2022",
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-        "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February. House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-        "published": "Tue, 29 Dec 2026 21:53:43 GMT",
-        "published_kst": "2026-12-30T06:53:43+09:00",
+        "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+        "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting. Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+        "published": "Wed, 30 Dec 2026 07:49:43 GMT",
+        "published_kst": "2026-12-30T16:49:43+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU05akV5bDZqYkhyNXVHckxETXRpaXdWNnBzei1jM25XM2txWThGRzktb29sM19nVXh0d3BQbHhKMGd0RkVaWG1rQ2lNWjVnQjd0Z1NvMXVibTdPdlktNHJEMUt0Y3QtbVNtYXlsUmc0VDBKNlh6RVA5R2cxN0RsdE4yM0FhNkNZY2dydDIwSWtkQWFUZ1ZrQUk3OENkbVZybG15VENrR2dVQlVuQko0emNuNmpuYzNVb2xWRk5n?oc=5",
+        "summary": "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes FXStreet US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
+        "published": "Wed, 30 Dec 2026 07:44:52 GMT",
+        "published_kst": "2026-12-30T16:44:52+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU0ZLY1hQcWt0UmdOdmNTWHNMdzNQNkx5RFRFcDN5Y29SUWprRmN6dUVZeWVPZUNjSjBneDUySUh4ZlNNQlI3MXJjNmMxWjRYNWJFanA3U2ZKeFN3VUctNEU1ZFczVWlQV0tqRnY2NzVkWkFxbFBQUjZaR2EwcUhMRndKQW1XT2xoMGloSFgzRjlMblNFMlV5WUZlTnU5MzFIR1lKeE00b3gzMzBrSVMtcWhaVk45Z09U?oc=5",
+        "summary": "Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes FXStreet Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes - FXStreet",
+        "published": "Wed, 30 Dec 2026 06:58:20 GMT",
+        "published_kst": "2026-12-30T15:58:20+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+        "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+        "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market. The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+        "published": "Wed, 30 Dec 2026 06:44:35 GMT",
+        "published_kst": "2026-12-30T15:44:35+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027",
+          "$25",
+          "$150",
+          "2026"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSFk3RkxYNnQ5VWZlcld4ajFZd1pPa2JVRG9KbU41ZGs4Z1F0UURXcDhMcTU4Q0pMM3NBcU5YMDk0TWRGWHp5NHhzWjYtdW9nS2FYY0ZyS3ZLdw?oc=5",
-        "summary": "가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 한국경제 가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 - 한국경제",
-        "published": "Wed, 30 Dec 2026 02:14:04 GMT",
-        "published_kst": "2026-12-30T11:14:04+09:00",
+        "title": "EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적 - 임팩트온",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tOWk4TkZkYldlX0lWUXNnMlNGU2MwWGxRVlVQSUcyNmpMUkdnYjZMR09hcnVUa1VDQ3FxbkREbmllRmtEMDdiZnduRVdHN2twRkVSMWU5VGo4V2dGLUdRLTJIZlJqcWFJT2c?oc=5",
+        "summary": "EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적 임팩트온 EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적 - 임팩트온",
+        "published": "Wed, 30 Dec 2026 08:38:08 GMT",
+        "published_kst": "2026-12-30T17:38:08+09:00",
         "domain": "google.com",
         "key_figures": [
-          "62.6%"
+          "3.8%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "AI 인프라 투자 타고 한국 수출 날개… 2027년 반도체·전기기기 ‘대폭 증가’, 일반기계 ‘소폭 증가’ - 기계신문",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xVEphSHJBdnp6QTVvSUZKdnVkSTEzYUd5QzQtckU4RVd2SHlWYmxFNkpwbHV3RENRamhzRlVIOXc4LXJxOXgyeDJzWHBzdzlhNVZZZUw3d0xBTjJxa0x3TC1wQUhLUQ?oc=5",
-        "summary": "AI 인프라 투자 타고 한국 수출 날개… 2027년 반도체·전기기기 ‘대폭 증가’, 일반기계 ‘소폭 증가’ 기계신문 AI 인프라 투자 타고 한국 수출 날개… 2027년 반도체·전기기기 ‘대폭 증가’, 일반기계 ‘소폭 증가’ - 기계신문",
-        "published": "Wed, 30 Dec 2026 02:10:29 GMT",
-        "published_kst": "2026-12-30T11:10:29+09:00",
+        "title": "\"예금보다 낫네\"…자산가 뭉칫돈 국고채로 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMW96bUI3T25KV05ZNUtDRnJNQmFSb25TeTlkV3ZTM0U0RkFmbGs2VWxFVG9JVHVGd1I2UlAwRzZuNWFNQ3Jhd0N2bWVXYV92V2N4a0VZeEZjUQ?oc=5",
+        "summary": "\"예금보다 낫네\"…자산가 뭉칫돈 국고채로 한국경제 \"예금보다 낫네\"…자산가 뭉칫돈 국고채로 - 한국경제",
+        "published": "Wed, 30 Dec 2026 08:37:05 GMT",
+        "published_kst": "2026-12-30T17:37:05+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "덕성여대 박경희 기획예산과장, 한국대학신문 대학직원대상 교육부장관상 수상 - 스포트라이트유",
-        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNUUxzQVhNUlBCMTlPM3RwSmx0Y3UtRkhNMmVMNVFLQVZxYmUyMW0wWUlBaDVEYmM3OHVDVnpMbGMwbm5OWDlrZ3A3UmUzTkFTbUlzNWR5U1h1MHVpbkNoU1hnbThJTGdzWUR3RUpNVlFtNG9EdWJjb3E4azZWUVVQNlNaclRnY0NPNjBzSG9yWXg2TUx5U19BUWs1U1RhTHlkX2xMaGtQNmFYZC0tRTJ4dlJUd0pPVkxaYTBoX2pWTWJpSUxxV0FkdXZnZWlGY0NsQWJOb2dJNTUyLTNwaU9wMFo1ZWFaWkNydVJPM2xqWkdfZEhkOTJsMnhpSGNjUmw4ZHlZc0szTHRCa0hGelV0dU1xeDNqUUI0TnhJZUg4VWsxYmpsQXVvWjhIX0tUd2FBQVhwZmVaYU53R1lIcWRGUDVmM3hsLWc?oc=5",
-        "summary": "덕성여대 박경희 기획예산과장, 한국대학신문 대학직원대상 교육부장관상 수상 스포트라이트유 덕성여대 박경희 기획예산과장, 한국대학신문 대학직원대상 교육부장관상 수상 - 스포트라이트유",
-        "published": "Wed, 30 Dec 2026 01:37:06 GMT",
-        "published_kst": "2026-12-30T10:37:06+09:00",
+        "title": "'대기업 부도' 트라우마…은행들 30년간 주담대만 늘렸다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNVndDb3dOcmp1YWtOQkpsZ2YyZWxsLVpCUXViWmd0OFZGZURlWEpDMkdSY3pSYXRnUFE4V3dwUFg1cnY5aXFKb3BzelFNWGVVSGtjeXJweERTZw?oc=5",
+        "summary": "'대기업 부도' 트라우마…은행들 30년간 주담대만 늘렸다 한국경제 '대기업 부도' 트라우마…은행들 30년간 주담대만 늘렸다 - 한국경제",
+        "published": "Wed, 30 Dec 2026 08:34:00 GMT",
+        "published_kst": "2026-12-30T17:34:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -120,42 +118,42 @@
     ],
     "world": [
       {
-        "title": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2U1dTb0J0dmV4Q2dfMmc0UzA5aGVmanJQRnFCaFhUWmZvUVpCSXdFZjZxXzZISnZYRER5dVFLVnlTc3BBV3dmT3FaajAzZWJvak00SWZFenlsOFBzT1dyemVWREtLb3NDNXU2M0FQYThfWG85OGc?oc=5",
-        "summary": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain BigGo Finance Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
-        "published": "Tue, 29 Dec 2026 19:27:07 GMT",
-        "published_kst": "2026-12-30T04:27:07+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ - Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93OGlXVmpPSGhPVXVtTUZJT0ZsRUVuVklBb0Jtck1uR0IxczhhdTgyTm9qNDF3TTdYZWU4Z0M4bGZMeGljWlU0TXBoaGxCaERaMFE?oc=5",
-        "summary": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ Iran International US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ - Iran International",
-        "published": "Tue, 29 Dec 2026 19:10:35 GMT",
-        "published_kst": "2026-12-30T04:10:35+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Sourcerer raises $5.8M seed to build the autonomous supply chain - StreetInsider",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmgxcGthWlZ5bjRBWUZVaUhEVFRvaC1ndjI2V2N5Zmc5ZW9SRDJBNjB4MDVEaXpGcDh4V0RubmdBM1JuMzdqWFI4OUNUNTlXYkN1LXhKNXdGaUxLOEptckJlRy0tamkwRlZmNWdGZUFGNnY5czRpSjJia0lzcGEtemowY1N1bEpYZjQ5SVRzeHppdFNYMDFMNUd0VUpSVE5lWFhxb0ZYV043MEhwdlVwaXVsZmc2dDZTMHVGLUFB?oc=5",
-        "summary": "Sourcerer raises $5.8M seed to build the autonomous supply chain StreetInsider Sourcerer raises $5.8M seed to build the autonomous supply chain - StreetInsider",
-        "published": "Tue, 29 Dec 2026 15:59:37 GMT",
-        "published_kst": "2026-12-30T00:59:37+09:00",
+        "title": "Best of Supply Chain Digital Top 10s 2026 - Part 2 - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTBXSnplUmYwQ2lKVzRLSW5VYWFBZ1RadzFBWTFnWF9XeTYxVVFiVUxMOENmZndfbGhjSXRtaDFkMVZFenhfQktTSUJxM0Mwd0FlOVhhbTRsRG1PajhlZFZrM1BDd2laMzNlZXF6eGNNMHdsTzVfX3RWNGxxVi1xTmo3a25JRzRqY0YxM3ZB?oc=5",
+        "summary": "Best of Supply Chain Digital Top 10s 2026 - Part 2 Supply Chain Digital Best of Supply Chain Digital Top 10s 2026 - Part 2 - Supply Chain Digital",
+        "published": "Wed, 30 Dec 2026 08:30:00 GMT",
+        "published_kst": "2026-12-30T17:30:00+09:00",
         "domain": "google.com",
         "key_figures": [
-          "$5.8"
+          "2026"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Live shopping, drone deliveries, supply chain automation pushes see Walmart named among RTIH's Retailers of the Year series - Retail Technology Innovation Hub",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLTJqMGNpQjdYODZkOEhsSkFHZ1doa2NHQkRxQnd6dXF6dWhGbU50ZS1lOU85T1U2V1ZrSU9vekk0TjdsSmJfcTBzbHpVaUlZUUpYWU1ScjNCSWFNTGJKcUpWWjdQN3JIRUxjQzMySEtjSTgyU09mU1h4T2N1cDdWaVk1T0RlSnA0NFBjMFNoaEVHNDF5ZGFNRmFDSkl3cExmVVZrLVJlR1l2TDhtWmk4bHJVYWVqeWhsaHpnQ2RtWjBOamk4dmlRR1FGeDNqcnByR1B1bkMzMVJDOUJycnV6alJaME8yeXd1aG9vQXdrb0NJNEtWMlRHUndtbFMzMUNaZWc?oc=5",
+        "summary": "Live shopping, drone deliveries, supply chain automation pushes see Walmart named among RTIH's Retailers of the Year series Retail Technology Innovation Hub Live shopping, drone deliveries, supply chain automation pushes see Walmart named among RTIH's Retailers of the Year series - Retail Technology Innovation Hub",
+        "published": "Wed, 30 Dec 2026 06:26:41 GMT",
+        "published_kst": "2026-12-30T15:26:41+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Beijing Says U.S. Chip Bill Will Hit Taiwan's Supply Chain, Warns of Countermeasures - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSDlSTnc1VjgwNzhzS2g5dHQxRXBVOC1QYkpac2N5UWJJQkNHLVpMSjNHdGZaRkU5YzZwZS1OX1JDN3R1a3BzSW03YlY3NGNtc016NVpfVVhRdE0tbUVqakd5dVR6NlUwNllJMEhGaXhxRjg4S0E?oc=5",
+        "summary": "Chip Bill Will Hit Taiwan's Supply Chain, Warns of Countermeasures BigGo Finance Beijing Says U.S.",
+        "published": "Wed, 30 Dec 2026 05:55:00 GMT",
+        "published_kst": "2026-12-30T14:55:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Asian bank cyberattacks led to $20 million in unauthorized transfers. / 가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 한국경제 가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 - 한국경제 / Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain BigGo Finance Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
+  "wrap_summary": "Can Create Jobs and Political Clout 매일경제 South Korean Investment in U.S. Can Create Jobs and Political Clout - 매일경제 / EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적 임팩트온 EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적 - 임팩트온 / Best of Supply Chain Digital Top 10s 2026 - Part 2 Supply Chain Digital Best of Supply Chain Digital Top 10s 2026 - Part 2 - Supply Chain Digital",
   "invest_summary": ""
 }
