@@ -1,61 +1,69 @@
 {
   "date": "2026-12-30",
-  "generated_at_utc": "2026-12-29T20:38:43Z",
-  "cutoff_kst": "2026-12-30T05:38:00+09:00",
+  "generated_at_utc": "2026-12-30T02:17:51Z",
+  "cutoff_kst": "2026-12-30T11:17:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnZWd1pJcFpIZVNnV29xeUtPUnhSeVVKczdaMWQ1c2NNZmNwTlZ1YkdNSGJYX05BUV9wWVNkOWM3TmJZeUcxUVM5a3c3NTdLQkRSbnQ2MnR5b0tuSDZEc0YzS0lBdmwxSHo0YWs4aUhncFZpYXFwc0FSMTA4RjI1ekxJa25FVEhGLWdrZ2xOYldZTTZIR3pXMldIVWluWFR0?oc=5",
-        "summary": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes The Guardian Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes - The Guardian",
-        "published": "Tue, 29 Dec 2026 20:18:00 GMT",
-        "published_kst": "2026-12-30T05:18:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Martin Lee Griffith Obituary - Visitation & Funeral Information - Austin & Bell Funeral Home",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiZ0JTZTZrX3JkQ0ViVGttY3dfNGRnOTZuWnJwcTY3bkItMmNmTVNkUlA0VDRtOUg0YVBSMkhoVzROdWY3VDRrRlZZN0R1NHpSQWR6cmE2U0pIbVFqQmM5NUdDS1hYaWxh?oc=5",
-        "summary": "Martin Lee Griffith Obituary - Visitation & Funeral Information Austin & Bell Funeral Home Martin Lee Griffith Obituary - Visitation & Funeral Information - Austin & Bell Funeral Home",
-        "published": "Tue, 29 Dec 2026 20:04:33 GMT",
-        "published_kst": "2026-12-30T05:04:33+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZjBSaWt5czYtRHgyN3Jhd1NCVVZJVUtEc01CVjg0cXpVSGR0WmdvYVRieDdvejJxVjVVNkJNNFJiS1ZfaTlLQUkyWDdMYVRqc0hHT1lJeVRMT3F2WTFwc2gwS3FPTUM1SURhS3c2d0ttMWpGUmliSFdxMVZ1MGotUm80ODRaTXNDTUptMld3Z0lHOUR3UzIwQ3NYRGpkRFU3RmFQTlljY3NuTGRwVEd6RlVOSTJUc1BKb09iZjNranlQMWtPc0FUeWhpc2tDTUlJOTZ1Q3FiYjJCOWctVlhzSHo2ay1CT0xH?oc=5",
-        "summary": "Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says Anadolu Ajansı Trump had no warning of imminent Cuban attack before ordering strikes, incoming White House press secretary says - Anadolu Ajansı",
-        "published": "Tue, 29 Dec 2026 20:00:23 GMT",
-        "published_kst": "2026-12-30T05:00:23+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-        "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week. Google says attacker stole code of Gemini AI models in cyber breach",
-        "published": "Tue, 29 Dec 2026 19:44:35 GMT",
-        "published_kst": "2026-12-30T04:44:35+09:00",
+        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+        "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+        "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Asian bank cyberattacks led to $20 million in unauthorized transfers.",
+        "published": "Wed, 30 Dec 2026 01:46:12 GMT",
+        "published_kst": "2026-12-30T10:46:12+09:00",
         "domain": "cnbc.com",
+        "key_figures": [
+          "$20",
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "US Senate Blocks the CLARITY Act Again: What Happens to Crypto Regulation Now? - Coinpaper",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUU52X2JJTG1sS25nbUtpdFY0c0FtaEpteE5oMzRDMlg0VFlWYlFMdk5BUFJzd2xDNU10Rk1qTERvZ1c4TkhybTBfUmhUdUV3bVVPdzBqNG9VcFlaMk04Rzg0QWRvUmxpbFBpMTdFQkg1elB3LXZ6ODJjdU1lbUl3cldBaUdlbi1iRmZsaGJrc003dXplcGpLOGVaYTBiZkwxYjhiSFA3MA?oc=5",
+        "summary": "Coinpaper US Senate Blocks the CLARITY Act Again: What Happens to Crypto Regulation Now?",
+        "published": "Wed, 30 Dec 2026 01:20:49 GMT",
+        "published_kst": "2026-12-30T10:20:49+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-        "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading. What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-        "published": "Tue, 29 Dec 2026 19:27:36 GMT",
-        "published_kst": "2026-12-30T04:27:36+09:00",
-        "domain": "cnbc.com",
+        "title": "Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy' - CNN",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON05MeXNYX29ocDd0VklUZUlqYkdQaFZwY0FoSTJQV25WV01ROXZVVDlHbGlOMXhEc0hHT2lkaW54S1RUaU9HcWszeTlQUExuS19JQUU2cmZFcGtsemo2ZUQwYWhDd2V6N2dIR2hEZ28zd3Q4aGprN1BieEktcUd3TDhhZDd2UEZvNk82SlNGd09UZjFlTWpr?oc=5",
+        "summary": "Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy' CNN Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy' - CNN",
+        "published": "Wed, 30 Dec 2026 00:46:47 GMT",
+        "published_kst": "2026-12-30T09:46:47+09:00",
+        "domain": "google.com",
         "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRvd0pQT1BrbHZVbERxV3I4N2dKQW96Ny12RDhjSHVxQy04SFpuMWw5NTZWd1EyaTBoQndWbW9nM2FoRU0wcDZzWUlqUE9PRWVpdzBYVzJhSmJrMlJTNkgwV3F6WjM1aFBRX2RQd1c2NXY4VjdIRTRMWUNRenhUc1VjWG1RVVVKQ0U1NlNoNzhzWnBmbTQzbm0zeDBaQUJ0X2E2MmxLUjM0NlZobzk0U1hObEo0TDRIaEttTmhEOS0xUl9LTU1CRmpn0gHQAUFVX3lxTE9wWXB5M2lfellzS2cyZlkzRUhXeVZ0YUZLZDZJQ1E2Q0pyajRGc0dQTHliVGJUZ1l5c1B2cWVyanVyOEFPV0h3SnNTcnh1Q3VGUnVCS0kzdmFnaUpGZTlfOTk4clhXYnZzbWViN1hzSm9iem94T3loQXBrQXJVM1hpbVdodVRscFJfbUZjR3JuZERKNm56SW5LT0MwdnRQZ0dVRHB5bFR6SnRmNVRLckZXS1lQZXJyYzBWLXVrVXZCc2dnTDNTZDZtNFlzLXlwMjA?oc=5",
+        "summary": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates The Financial Express Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
+        "published": "Wed, 30 Dec 2026 00:36:00 GMT",
+        "published_kst": "2026-12-30T09:36:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+        "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes. China's stock market is headed for its worst year since 2022.",
+        "published": "Tue, 29 Dec 2026 23:59:49 GMT",
+        "published_kst": "2026-12-30T08:59:49+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2022",
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -63,8 +71,8 @@
         "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
         "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
         "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February. House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-        "published": "Tue, 29 Dec 2026 19:01:43 GMT",
-        "published_kst": "2026-12-30T04:01:43+09:00",
+        "published": "Tue, 29 Dec 2026 21:53:43 GMT",
+        "published_kst": "2026-12-30T06:53:43+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -73,35 +81,37 @@
     ],
     "kr": [
       {
-        "title": "한국 수출 12월에도 88% 급증 전망…반도체 정점론 무색 - 글로벌이코노믹",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGtUcHgySk1jMDlzX04tS2FjQWk3TU0tT3Z4dTFoR3NKRHF0Wk4teUNUb1U5blZOWTFTeUd0Y0JBSVNRT2xOMlMyczBVbTlMNVMzZlp0akk5QUk0cTdBRkh6aFpkVl9zb19oOFFvZXhxV0RfLUNDY0xKVnMxRHZxeVh3?oc=5",
-        "summary": "한국 수출 12월에도 88% 급증 전망…반도체 정점론 무색 글로벌이코노믹 한국 수출 12월에도 88% 급증 전망…반도체 정점론 무색 - 글로벌이코노믹",
-        "published": "Tue, 29 Dec 2026 19:00:00 GMT",
-        "published_kst": "2026-12-30T04:00:00+09:00",
+        "title": "가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSFk3RkxYNnQ5VWZlcld4ajFZd1pPa2JVRG9KbU41ZGs4Z1F0UURXcDhMcTU4Q0pMM3NBcU5YMDk0TWRGWHp5NHhzWjYtdW9nS2FYY0ZyS3ZLdw?oc=5",
+        "summary": "가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 한국경제 가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 - 한국경제",
+        "published": "Wed, 30 Dec 2026 02:14:04 GMT",
+        "published_kst": "2026-12-30T11:14:04+09:00",
         "domain": "google.com",
         "key_figures": [
-          "88%"
+          "62.6%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한경 글로벌마켓 - 한국경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREZlYmhtMkVBNVBKUmw0dGR5ckx1YTRVMWtTMjFXeVhFek1SVGY4VFNZVTVpeU5lTWhHQlFrSjgtMHdXeFU2VEs4ZzZyZFBRVmw3TlZVYXQ0eFhwX3Vvd1l4MURKTGp1N19WUHJUU09uT2pIVVk2Nk1tdDNVYUdpcHRKNGQ0NVozQk0tYWotRVpJSU1hUUdBdTc1QW1ZOE80LW5r?oc=5",
-        "summary": "한경 글로벌마켓 한국경제TV 한경 글로벌마켓 - 한국경제TV",
-        "published": "Tue, 29 Dec 2026 14:28:30 GMT",
-        "published_kst": "2026-12-29T23:28:30+09:00",
+        "title": "AI 인프라 투자 타고 한국 수출 날개… 2027년 반도체·전기기기 ‘대폭 증가’, 일반기계 ‘소폭 증가’ - 기계신문",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xVEphSHJBdnp6QTVvSUZKdnVkSTEzYUd5QzQtckU4RVd2SHlWYmxFNkpwbHV3RENRamhzRlVIOXc4LXJxOXgyeDJzWHBzdzlhNVZZZUw3d0xBTjJxa0x3TC1wQUhLUQ?oc=5",
+        "summary": "AI 인프라 투자 타고 한국 수출 날개… 2027년 반도체·전기기기 ‘대폭 증가’, 일반기계 ‘소폭 증가’ 기계신문 AI 인프라 투자 타고 한국 수출 날개… 2027년 반도체·전기기기 ‘대폭 증가’, 일반기계 ‘소폭 증가’ - 기계신문",
+        "published": "Wed, 30 Dec 2026 02:10:29 GMT",
+        "published_kst": "2026-12-30T11:10:29+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "헌재, 조희대 측엔 \"이유 밝혀라\" 국회 측엔 \"근거 보완하라\" - 시애틀코리안데일리",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GaU9Wa0ZJT0tmZy1XNDZBUmpkRExNZE91bWd3TzdtS3VkcTlhTUJtVExYRlRtMjRQR09VcXJnQ2tuTUoxR2E5X3FFQ0s5TmZqRkdMVHJfbWI2Zjl0S0JKclpfQ2NVVUFhX2NmT0c0UlU?oc=5",
-        "summary": "헌재, 조희대 측엔 \"이유 밝혀라\" 국회 측엔 \"근거 보완하라\" 시애틀코리안데일리 헌재, 조희대 측엔 \"이유 밝혀라\" 국회 측엔 \"근거 보완하라\" - 시애틀코리안데일리",
-        "published": "Tue, 29 Dec 2026 13:23:52 GMT",
-        "published_kst": "2026-12-29T22:23:52+09:00",
+        "title": "덕성여대 박경희 기획예산과장, 한국대학신문 대학직원대상 교육부장관상 수상 - 스포트라이트유",
+        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNUUxzQVhNUlBCMTlPM3RwSmx0Y3UtRkhNMmVMNVFLQVZxYmUyMW0wWUlBaDVEYmM3OHVDVnpMbGMwbm5OWDlrZ3A3UmUzTkFTbUlzNWR5U1h1MHVpbkNoU1hnbThJTGdzWUR3RUpNVlFtNG9EdWJjb3E4azZWUVVQNlNaclRnY0NPNjBzSG9yWXg2TUx5U19BUWs1U1RhTHlkX2xMaGtQNmFYZC0tRTJ4dlJUd0pPVkxaYTBoX2pWTWJpSUxxV0FkdXZnZWlGY0NsQWJOb2dJNTUyLTNwaU9wMFo1ZWFaWkNydVJPM2xqWkdfZEhkOTJsMnhpSGNjUmw4ZHlZc0szTHRCa0hGelV0dU1xeDNqUUI0TnhJZUg4VWsxYmpsQXVvWjhIX0tUd2FBQVhwZmVaYU53R1lIcWRGUDVmM3hsLWc?oc=5",
+        "summary": "덕성여대 박경희 기획예산과장, 한국대학신문 대학직원대상 교육부장관상 수상 스포트라이트유 덕성여대 박경희 기획예산과장, 한국대학신문 대학직원대상 교육부장관상 수상 - 스포트라이트유",
+        "published": "Wed, 30 Dec 2026 01:37:06 GMT",
+        "published_kst": "2026-12-30T10:37:06+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -109,6 +119,17 @@
       }
     ],
     "world": [
+      {
+        "title": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2U1dTb0J0dmV4Q2dfMmc0UzA5aGVmanJQRnFCaFhUWmZvUVpCSXdFZjZxXzZISnZYRER5dVFLVnlTc3BBV3dmT3FaajAzZWJvak00SWZFenlsOFBzT1dyemVWREtLb3NDNXU2M0FQYThfWG85OGc?oc=5",
+        "summary": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain BigGo Finance Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
+        "published": "Tue, 29 Dec 2026 19:27:07 GMT",
+        "published_kst": "2026-12-30T04:27:07+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ - Iran International",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93OGlXVmpPSGhPVXVtTUZJT0ZsRUVuVklBb0Jtck1uR0IxczhhdTgyTm9qNDF3TTdYZWU4Z0M4bGZMeGljWlU0TXBoaGxCaERaMFE?oc=5",
@@ -121,29 +142,20 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2U1dTb0J0dmV4Q2dfMmc0UzA5aGVmanJQRnFCaFhUWmZvUVpCSXdFZjZxXzZISnZYRER5dVFLVnlTc3BBV3dmT3FaajAzZWJvak00SWZFenlsOFBzT1dyemVWREtLb3NDNXU2M0FQYThfWG85OGc?oc=5",
-        "summary": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain BigGo Finance Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
-        "published": "Tue, 29 Dec 2026 18:25:00 GMT",
-        "published_kst": "2026-12-30T03:25:00+09:00",
+        "title": "Sourcerer raises $5.8M seed to build the autonomous supply chain - StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmgxcGthWlZ5bjRBWUZVaUhEVFRvaC1ndjI2V2N5Zmc5ZW9SRDJBNjB4MDVEaXpGcDh4V0RubmdBM1JuMzdqWFI4OUNUNTlXYkN1LXhKNXdGaUxLOEptckJlRy0tamkwRlZmNWdGZUFGNnY5czRpSjJia0lzcGEtemowY1N1bEpYZjQ5SVRzeHppdFNYMDFMNUd0VUpSVE5lWFhxb0ZYV043MEhwdlVwaXVsZmc2dDZTMHVGLUFB?oc=5",
+        "summary": "Sourcerer raises $5.8M seed to build the autonomous supply chain StreetInsider Sourcerer raises $5.8M seed to build the autonomous supply chain - StreetInsider",
+        "published": "Tue, 29 Dec 2026 15:59:37 GMT",
+        "published_kst": "2026-12-30T00:59:37+09:00",
         "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Washington Has a Bigger Nvidia Problem Than It Realizes - TechNewsWorld",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeElEOUJScVB4N1RqNjlPMDg5eG9RdC1sdEM3QnNvdXhrc2pWUHRxd3I2bmJKREl4ejBjNG9BQ2pJWTZSQTJmZnlyVWhtTGlnTDkySk9MaFJXTFRUTTdUYjdrYU80bkRlVExpTXQxdTlCbVkxVWZnZEtSUjAwWWhkdVNhdGJtMlZsVG9CTW51M3BReTdGT1B3anBQc3NIMldHZmRySTB3?oc=5",
-        "summary": "Washington Has a Bigger Nvidia Problem Than It Realizes TechNewsWorld Washington Has a Bigger Nvidia Problem Than It Realizes - TechNewsWorld",
-        "published": "Tue, 29 Dec 2026 16:32:45 GMT",
-        "published_kst": "2026-12-30T01:32:45+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "$5.8"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ]
   },
-  "wrap_summary": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes The Guardian Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes - The Guardian / 한국 수출 12월에도 88% 급증 전망…반도체 정점론 무색 글로벌이코노믹 한국 수출 12월에도 88% 급증 전망…반도체 정점론 무색 - 글로벌이코노믹 / US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ Iran International US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ - Iran International",
+  "wrap_summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Asian bank cyberattacks led to $20 million in unauthorized transfers. / 가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 한국경제 가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주 - 한국경제 / Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain BigGo Finance Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
   "invest_summary": ""
 }
