@@ -1,27 +1,55 @@
 {
   "date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T08:43:13Z",
-  "cutoff_kst": "2026-12-31T17:43:00+09:00",
+  "generated_at_utc": "2026-12-31T13:32:05Z",
+  "cutoff_kst": "2026-12-31T22:32:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-        "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-        "published": "Thu, 31 Dec 2026 08:40:01 GMT",
-        "published_kst": "2026-12-31T17:40:01+09:00",
+        "title": "Nike: Just buy it — for less, says Mike Khouw",
+        "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+        "summary": "Mike Khouw thinks the worst might be over for Nike. Nike: Just buy it — for less, says Mike Khouw",
+        "published": "Thu, 31 Dec 2026 13:28:05 GMT",
+        "published_kst": "2026-12-31T22:28:05+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-        "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-        "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test. Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-        "published": "Thu, 31 Dec 2026 06:00:01 GMT",
-        "published_kst": "2026-12-31T15:00:01+09:00",
+        "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "summary": "tariff on refined copper imports from Jan. Copper prices surge as Trump puts 15% tariff on refined product",
+        "published": "Thu, 31 Dec 2026 13:11:15 GMT",
+        "published_kst": "2026-12-31T22:11:15+09:00",
         "domain": "cnbc.com",
+        "key_figures": [
+          "15%",
+          "30%",
+          "2028"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "published": "Thu, 31 Dec 2026 13:02:21 GMT",
+        "published_kst": "2026-12-31T22:02:21+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "6%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "December jobs report to test US stocks as S&P 500 heads into 2027 - PrimeXBT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnJNRkpWak1KaXYtTDRDbnNScTNJQmpReUVqMzN3bDNQVnR1ZlpSMENXenVwVlJhWFRJZGE3VVU4LTliRGo2YmlDQ09Wc2dPdjZuRTV6QlAzRFhNNjkzR0ZicnVpd2EzQklhMlZTZ24wWXJwRlNyR09NLVBub3NaMWM5LTZvMHBHd0ZBSzJ1ZGd5SEg3?oc=5",
+        "summary": "December jobs report to test US stocks as S&P 500 heads into 2027 PrimeXBT December jobs report to test US stocks as S&P 500 heads into 2027 - PrimeXBT",
+        "published": "Thu, 31 Dec 2026 12:02:58 GMT",
+        "published_kst": "2026-12-31T21:02:58+09:00",
+        "domain": "google.com",
         "key_figures": [
           "2027"
         ],
@@ -29,20 +57,101 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-        "summary": "forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon. forces out of a Taiwan conflict, Pentagon says",
-        "published": "Thu, 31 Dec 2026 05:39:43 GMT",
-        "published_kst": "2026-12-31T14:39:43+09:00",
-        "domain": "cnbc.com",
+        "title": "Top Wall Street Forecasters Revamp U.S. Bancorp Expectations Ahead Of Q4 Earnings - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEl2b0dpOGM1YkVOb2FDQjhCNzBlZzR5VDZPM0JhYlRsc1M1ampxWE9xTUx0Vk9Ib0hBYTVHa3U4Vjd0eWNGRVI0TkJ0LV9yZmlTeDlCNkg2WHVwM3RjeXJZVDlkMDMtT0NsbTg3V2RjVDRxZmRmbGdTQ3I1OWFfdjdXTzdFOGdncnJCOXUxLTRBSjFUNnBTWWhTWWlWYXRkWVB6a280S2d1czBFSXdTcHlUc1YyYnhlMk5QQmgtaU5TcXV2SlN4b1h3NUNiSDMxZU8td0lfQTVpUER1Y2owcWd2RTRDYW5Udjc3LTNR?oc=5",
+        "summary": "Bancorp Expectations Ahead Of Q4 Earnings Benzinga Top Wall Street Forecasters Revamp U.S. Bancorp Expectations Ahead Of Q4 Earnings - Benzinga",
+        "published": "Thu, 31 Dec 2026 12:01:05 GMT",
+        "published_kst": "2026-12-31T21:01:05+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Iran’s Inflation Falls to 120% Despite US Economic Blockade - WANA News Agency",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTW9rdmFqR1ZYdERNbFJHM3VJZ2hrYTE2NTdTOW8ydUlEQlpJUDVJU2hoWlhyc2V5VGFidXlZY3F1V0R2MVlkOTJkcDE5T1BfWWUwSXhHclRIcjZ5RkNrekpyTHFoNkJCcXdhSG1BWmd4VDZUeHRQS2RxZHh2Y0R3RUhPZw?oc=5",
+        "summary": "Iran’s Inflation Falls to 120% Despite US Economic Blockade WANA News Agency Iran’s Inflation Falls to 120% Despite US Economic Blockade - WANA News Agency",
+        "published": "Thu, 31 Dec 2026 11:52:20 GMT",
+        "published_kst": "2026-12-31T20:52:20+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "120%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ],
+    "kr": [
+      {
+        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일) - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZXdqSXJMRUtSNXhVZ1k3YjhKYjRKWnZzdFgtdDRnb3FIVUtSZ1FkSGNRRlVENjlwRk56UzYzQzNFTjd2aE9WRzk3V19DLVlqMklZcm5MbHRhQQ?oc=5",
+        "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일) - 한국경제",
+        "published": "Thu, 31 Dec 2026 12:04:00 GMT",
+        "published_kst": "2026-12-31T21:04:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[설명] 한국경제(12.31.) 혁신 싹부터 자른 공정위 등 기사 관련 - 대한민국 정책브리핑",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVl9IaDRoNkVscVNzZHNobVdlQzk3bUE1VnBzM0MwSllCOW9JejNqd0ZLSWZTVVRRaldidDF3ekNjS1puSG96aVdCWkQ4SDBuY09IZEZXUk5odklaTjVrVjdGdUlvTDlQZnZObzRqQXhkT2l4bXdPb3ZKTGFUclVQX3dQcXBKb29NejZCVk5ydw?oc=5",
+        "summary": "[설명] 한국경제(12.31.) 혁신 싹부터 자른 공정위 등 기사 관련 대한민국 정책브리핑 [설명] 한국경제(12.31.) 혁신 싹부터 자른 공정위 등 기사 관련 - 대한민국 정책브리핑",
+        "published": "Thu, 31 Dec 2026 12:00:56 GMT",
+        "published_kst": "2026-12-31T21:00:56+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "이만희 의원, “한국 마사회 본사 영천 이전 확정\" - 글로벌뉴스통신GNA",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5abUhDbWVSQlZKNVhKWlhGakpXWmVkVDVWbkpBdGR3VjBLZ19vRzdQQURpaE5MRWNIb05oX1ZQYUpMZXREaW1yYVFhaXFFak1tdUFwWXdOX2dqUUI2WFhCSGtUV3RFXzFHR3ZIbUd0b2FIamdD?oc=5",
+        "summary": "이만희 의원, “한국 마사회 본사 영천 이전 확정\" 글로벌뉴스통신GNA 이만희 의원, “한국 마사회 본사 영천 이전 확정\" - 글로벌뉴스통신GNA",
+        "published": "Thu, 31 Dec 2026 11:58:46 GMT",
+        "published_kst": "2026-12-31T20:58:46+09:00",
+        "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "kr": [],
-    "world": []
+    "world": [
+      {
+        "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFdjUU42cF9kdWlRa3ZEaTJnNkpQOEZheThSQm9DVW5oVTROUG5jUl9VQnB4N3hhd21SUm9SaG84V1EtTTZ1R2pZYzhoTlMxNTR1YVB6NzdCbmlmWG1fWWpQVDdCMFRRVDlXYVFCRVVnNk5NMF82cGozWWptRDVLNUVqVHk5ZEdKMkx5cDdBaUVjNGtyVEpzcVRDYmVVcWIwYk9NRGxB?oc=5",
+        "summary": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear Crude Oil Prices Today | OilPrice.com Europe’s New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com",
+        "published": "Thu, 31 Dec 2026 10:36:51 GMT",
+        "published_kst": "2026-12-31T19:36:51+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Inside JD.com's Automated Joybuy Warehouse in Germany - Supply Chain Digital",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXhtM0kyZHpCcGsyUWU3NUlXeEs1RlFKMkZ5d2dCbE8yZEd5UU96UG9NOU1SaV9jYWlKZXBrdUR2bDByWWN2cHQ4dFFlXzZwVWhWYjVGM3FZWktmRmt4M0RyT0QtRGdIbWM1MmNES1c2aEo2UXZVMzJreU8wVzNKQ2V0SnJWYlFfbHhRdllieXpxUjh0dmhuVFhkOFAteWhMYXpB?oc=5",
+        "summary": "Inside JD.com's Automated Joybuy Warehouse in Germany Supply Chain Digital Inside JD.com's Automated Joybuy Warehouse in Germany - Supply Chain Digital",
+        "published": "Thu, 31 Dec 2026 08:30:00 GMT",
+        "published_kst": "2026-12-31T17:30:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Investigation finds major fashion brands linked to Indonesian deforestation through viscose supply chain - The Cool Down",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWlRU1RIM2ZadXJzQWZqeGdqaE9GblpOc1lfZ2ZIVnhzTzlaSy1SOWR5Y3VnajQyYldJUGZaSnNhQ251SzVEMDZPdVRsRTdKM2w5Ql9MN3ZIeGY1WUI3TEZTeURvelFZbTc5djR2LXlNbXZHQ3JRZFpGX3ZrUk80U2ZYUXczV29ERXFobnZRVmxHUkE?oc=5",
+        "summary": "Investigation finds major fashion brands linked to Indonesian deforestation through viscose supply chain The Cool Down Investigation finds major fashion brands linked to Indonesian deforestation through viscose supply chain - The Cool Down",
+        "published": "Thu, 31 Dec 2026 02:34:00 GMT",
+        "published_kst": "2026-12-31T11:34:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      }
+    ]
   },
-  "wrap_summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+  "wrap_summary": "Mike Khouw thinks the worst might be over for Nike. Nike: Just buy it — for less, says Mike Khouw / 오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일) 한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일) - 한국경제 / Europe’s New Russia Sanctions Reveal a Deeper Security Fear Crude Oil Prices Today | OilPrice.com Europe’s New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com",
   "invest_summary": ""
 }
