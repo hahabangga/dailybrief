@@ -1,16 +1,27 @@
 {
   "date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T01:59:40Z",
-  "cutoff_kst": "2026-12-31T10:59:00+09:00",
+  "generated_at_utc": "2026-12-31T08:43:13Z",
+  "cutoff_kst": "2026-12-31T17:43:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
-        "summary": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
-        "published": "Thu, 31 Dec 2026 01:49:31 GMT",
-        "published_kst": "2026-12-31T10:49:31+09:00",
-        "domain": "google.com",
+        "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "published": "Thu, 31 Dec 2026 08:40:01 GMT",
+        "published_kst": "2026-12-31T17:40:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+        "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+        "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test. Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+        "published": "Thu, 31 Dec 2026 06:00:01 GMT",
+        "published_kst": "2026-12-31T15:00:01+09:00",
+        "domain": "cnbc.com",
         "key_figures": [
           "2027"
         ],
@@ -18,134 +29,20 @@
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "China's factory activity contracts for a third straight month",
-        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-        "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction. China's factory activity contracts for a third straight month",
-        "published": "Thu, 31 Dec 2026 01:38:29 GMT",
-        "published_kst": "2026-12-31T10:38:29+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
-        "summary": "White House sends war powers notification on Cuba to Congress ABC News - Breaking News, Latest News and Videos White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
-        "published": "Thu, 31 Dec 2026 01:18:45 GMT",
-        "published_kst": "2026-12-31T10:18:45+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump's Offshoring Crackdown: Experts Doubt US Can Bring The Jobs Back - ETV Bharat",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUlkUFl4a1pLVTVXSDU4SE9kZURCWVRvR0xOWEpxTXptRVVKRUxxRktfNzl0aXpKX1ZjNl9pN1drVVVpYTlSMDZyRWttQUlUT1pPOFl5YkItekZDN0pmYnVvYWNKenJkRUhEbjA4VnRKNWJqNkdpRDVaUjhpNWREbXRmR0U5Yk1JUkNxdThPbjQ3bmR4dGpJd243QWhyZUJXdU9ZV1hUa2JUcXRVYjBQTjRKQmcyNWxSeVRhRmRkQ1JXZnJxcWhjX0VlZDNXUdIB0wFBVV95cUxNby1WaHRxSHl2dVVxUWVyaU9Ccmw1Y2RuN3EycDFTMVNhU1U3NzVySmZReE04eU91WVVzaWlJbzVOUVNDWGtSU3hUX0d6U0gxc2lHUXZYS01rZWxPbmVmaWZYdm42MDhqQUl1VFpVNXQ2V1RzZnFMbGNSdmFqUFVENmpFTVJKT0xaLU5JSEswZENTcWNINVg0c1M1NnE3MXo4NUhDdFNxSkhvcVpMa0p1ZEd2T0F4V0JHQUZDcG5YMU9VRWYzU3ZJc3RRa3hEU1NCNG04?oc=5",
-        "summary": "Trump's Offshoring Crackdown: Experts Doubt US Can Bring The Jobs Back ETV Bharat Trump's Offshoring Crackdown: Experts Doubt US Can Bring The Jobs Back - ETV Bharat",
-        "published": "Thu, 31 Dec 2026 01:12:28 GMT",
-        "published_kst": "2026-12-31T10:12:28+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-        "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-        "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans. Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-        "published": "Thu, 31 Dec 2026 00:24:13 GMT",
-        "published_kst": "2026-12-31T09:24:13+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "2013"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-        "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-        "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China. This tiny Asian country is set to be the first to fly tourists in air taxis",
-        "published": "Wed, 30 Dec 2026 23:13:14 GMT",
-        "published_kst": "2026-12-31T08:13:14+09:00",
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "summary": "forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon. forces out of a Taiwan conflict, Pentagon says",
+        "published": "Thu, 31 Dec 2026 05:39:43 GMT",
+        "published_kst": "2026-12-31T14:39:43+09:00",
         "domain": "cnbc.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "kr": [
-      {
-        "title": "[국회] 임미애 의원, “ 한국마사회 · 산림조합중앙회 등 공공기관 12 곳 경북 이전 환영 ” - 월간친환경",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUYTVrbkxXQXdiUnY1WlcxSTJuMkI5TWVLbGhaTHN4U29TNXlNUVN4T2k3b1c1RTN0LWtFeVlGNVYyemxoUmRWWXlDVDROSm10TFQ5UTBtelA2VFo4cDliNlc1VXdoR190amlaU0VIX3hwUQ?oc=5",
-        "summary": "[국회] 임미애 의원, “ 한국마사회 · 산림조합중앙회 등 공공기관 12 곳 경북 이전 환영 ” 월간친환경 [국회] 임미애 의원, “ 한국마사회 · 산림조합중앙회 등 공공기관 12 곳 경북 이전 환영 ” - 월간친환경",
-        "published": "Thu, 31 Dec 2026 01:46:28 GMT",
-        "published_kst": "2026-12-31T10:46:28+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "박준기 한국농촌경제연구원장, “미래 농정을 선도하는 든든한 연구원으로 거듭나겠습니다” - 한국농촌경제신문",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOT285RU8wVWY5b2VvTVF6RGtYbHJ0ZHY4dUV6SE9FekJsY1F4UE9jZHhkT0JkMHdHUE1GSnNpRzRZN0ViR0dwbDdGa2tPZncwSGgzUFFDUHRZaG5aVjdseA?oc=5",
-        "summary": "박준기 한국농촌경제연구원장, “미래 농정을 선도하는 든든한 연구원으로 거듭나겠습니다” 한국농촌경제신문 박준기 한국농촌경제연구원장, “미래 농정을 선도하는 든든한 연구원으로 거듭나겠습니다” - 한국농촌경제신문",
-        "published": "Thu, 31 Dec 2026 01:35:41 GMT",
-        "published_kst": "2026-12-31T10:35:41+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "반도체 호황에 가려진 ‘대둔화’ 30년, 축배보다 수술이 먼저다 - 교수신문",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hZ2ZVUmdndkpaVURQVzA3MWszN3VzTDB3c1U3dUQ0WDVSbmtRR2JYeS1mdlJaeGZuMVV5cEtuakNwa0JfdmFFUE54cHB6X3lZN2VNUGNxakdRZTFCeUF6T3VVbjVmbjQ?oc=5",
-        "summary": "반도체 호황에 가려진 ‘대둔화’ 30년, 축배보다 수술이 먼저다 교수신문 반도체 호황에 가려진 ‘대둔화’ 30년, 축배보다 수술이 먼저다 - 교수신문",
-        "published": "Thu, 31 Dec 2026 01:33:55 GMT",
-        "published_kst": "2026-12-31T10:33:55+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ],
-    "world": [
-      {
-        "title": "Tesla's Shanghai Gigafactory sees annual output top 1 million for first time - People's Daily Online",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHSjJEb3E5R19jNjd6bG9lS0VqRmo4WG8taGkta3MwT1lyRVh1NVRKT2Z2dVZLOHZnWGVvYklobDFxMzQtWkZ6NDN4blp3RTV0U0pVSWNsdVdTQS1TRjExSWwwMko?oc=5",
-        "summary": "Tesla's Shanghai Gigafactory sees annual output top 1 million for first time People's Daily Online Tesla's Shanghai Gigafactory sees annual output top 1 million for first time - People's Daily Online",
-        "published": "Thu, 31 Dec 2026 00:51:00 GMT",
-        "published_kst": "2026-12-31T09:51:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Taiwan sees openings as auto supply chain profits split in two - digitimes",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWF84bVF3aklBZmlvZ09NTFdnbnlWd2Z6UWk5ekZIMXVXckJ2cGlxRlMxcHF4UWJRU3BwcGpMYzJCZTBpM0RpWFk3OTI3X24wUHlSb3lkT2dhTi1Ud29YSXNnSmF2X00zOXBlaWNiWUtfQ0RzRlk5M2VPODJJSjQtR3Y1UnQxQ2l6UEs4Yk1YQWh5Y0h0V2hscGxST2lGb1dmeFFsRkdhNFRSZTMxS09JSzVxNVJuMDVMR3c?oc=5",
-        "summary": "Taiwan sees openings as auto supply chain profits split in two digitimes Taiwan sees openings as auto supply chain profits split in two - digitimes",
-        "published": "Wed, 30 Dec 2026 23:51:27 GMT",
-        "published_kst": "2026-12-31T08:51:27+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Cuba's cobalt supply chain in the crossfire - Metal Tech News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHltdkVITThpeG9ZWW5qZXdMT2xqV2ZrZVFyaWJLUmJLRnYxMFAzeXl4N21YYWRFTEhSTWk0S0xiVTRtb2xVeVJnbUlDUEliQWlISHpDSDg1czlRQ205c3J6ZXhBMUZteFRNNUIwOGgwVlA5eC1SQU5lYjVic01rbkE5bGRKWVB6c2xZTElaaDR0TVlaYXo2ZzQzblo2RWVTZmt5UzNCNTdhT1lpSjktbA?oc=5",
-        "summary": "Cuba's cobalt supply chain in the crossfire Metal Tech News Cuba's cobalt supply chain in the crossfire - Metal Tech News",
-        "published": "Wed, 30 Dec 2026 19:22:07 GMT",
-        "published_kst": "2026-12-31T04:22:07+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ]
+    "kr": [],
+    "world": []
   },
-  "wrap_summary": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? / [국회] 임미애 의원, “ 한국마사회 · 산림조합중앙회 등 공공기관 12 곳 경북 이전 환영 ” 월간친환경 [국회] 임미애 의원, “ 한국마사회 · 산림조합중앙회 등 공공기관 12 곳 경북 이전 환영 ” - 월간친환경 / Tesla's Shanghai Gigafactory sees annual output top 1 million for first time People's Daily Online Tesla's Shanghai Gigafactory sees annual output top 1 million for first time - People's Daily Online",
+  "wrap_summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
   "invest_summary": ""
 }
