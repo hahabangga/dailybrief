@@ -1,40 +1,67 @@
 {
   "date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T02:14:31Z",
-  "cutoff_kst": "2027-01-01T11:14:00+09:00",
+  "generated_at_utc": "2027-01-01T08:58:39Z",
+  "cutoff_kst": "2027-01-01T17:58:00+09:00",
   "regions": {
     "us": [
       {
-        "title": "Trump’s allies hold New Year’s Eve session to rush president’s projects - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUJ5c3Q3dnlZeXVWeU5wenpFYmUyYXVQa19YMk1vbVhkMHpWa2RZY3JhX2Z0YXI2N1BtNklfZlJGbDB0eWVzM2JRMW12UXh2RHFWd2dVd2dfU05qRk5IcW1Ddjk5bExVU2Z2ODJSYmV4UjlpcDlOeUx4YVYtbUM5QXdBYWtBVEh1VDlKck1XRDJ6czRTSGZUY0M2c1lNMFVYbGJETUJtaFlfUXVaSFk3V3RHQVZxeUhsUmNpNA?oc=5",
-        "summary": "Trump’s allies hold New Year’s Eve session to rush president’s projects The Washington Post Trump’s allies hold New Year’s Eve session to rush president’s projects - The Washington Post",
-        "published": "Fri, 01 Jan 2027 01:57:38 GMT",
-        "published_kst": "2027-01-01T10:57:38+09:00",
-        "domain": "google.com",
-        "key_figures": [],
+        "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "summary": "and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027 Will the Iran war end in 2027? A June deal unraveled.",
+        "published": "Fri, 01 Jan 2027 08:05:30 GMT",
+        "published_kst": "2027-01-01T17:05:30+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Trump orders DOJ to enforce ‘Red Scare’-era law after DSA denounces Cuba attack - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUExcGlWQzJjTk5zWExDellrSE9ZUXQyU1BGTFI2RHcwc1NGZHFRZE9pSkh5aEZVQk1ZZEstR2VReU10R2NMTkt0Y3VqTnh1LVdZUF9pVzhKdHhzbkk5VGFKM0FQbGNwZ1kyZjQtcHl6Y3kwWmFUM21oVzI1VzBCZEtLamR5NElIS2VpOXdJMlBSclRxcDVQT0hNRlpkVFVVTHhaUUN1NXNhN0hPMUVrblZBX25pLVl6LW1tRGZjZWk?oc=5",
-        "summary": "Trump orders DOJ to enforce ‘Red Scare’-era law after DSA denounces Cuba attack New York Post Trump orders DOJ to enforce ‘Red Scare’-era law after DSA denounces Cuba attack - New York Post",
-        "published": "Fri, 01 Jan 2027 01:56:41 GMT",
-        "published_kst": "2027-01-01T10:56:41+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 - Bloomberg",
+        "title": "Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 - Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVlSWERPYnRtV194VnNDeGFaallVUXV6QXl5R0RYRmtKeGxybXFfLV9jeV9mUGRKQkRGZG95Skx4OUNCallOVUpjaWVpUFlNWlowcHIxc0QyVFlQWF9HSm9qOGNlaGpvM2d4bm9pQzJIUVZMaU1Ed3cyT0pQNHpmaldwZHhTS3hWV0doZDBnZ3pJOFRUOGowaEFoR3JfaW5pTUptNW1GZ3BRb1NjN3JxMzF1RFVxUlhZZDNlOFN3dw?oc=5",
-        "summary": "Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 Bloomberg Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 - Bloomberg",
-        "published": "Fri, 01 Jan 2027 01:47:47 GMT",
-        "published_kst": "2027-01-01T10:47:47+09:00",
+        "summary": "Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 Bloomberg.com Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 - Bloomberg.com",
+        "published": "Fri, 01 Jan 2027 07:47:47 GMT",
+        "published_kst": "2027-01-01T16:47:47+09:00",
         "domain": "google.com",
         "key_figures": [
           "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "Digital-Asset Market Faces Four Key January Events, Including U.S. CPI and GENIUS Act - bloomingbit",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjViQTljeE9yVm12blpCcC1wRFA2ZjdCZTE1ZnFlajJGd0l3OUp2d2lFRDFlY3lPWi1JMHZxUmYxeFlDRzNXRS00ZXdUNEotQUhHaA?oc=5",
+        "summary": "CPI and GENIUS Act bloomingbit Digital-Asset Market Faces Four Key January Events, Including U.S. Digital-Asset Market Faces Four Key January Events, Including U.S.",
+        "published": "Fri, 01 Jan 2027 06:53:26 GMT",
+        "published_kst": "2027-01-01T15:53:26+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTVLYjNrY0VNTXlPaVo5VHhZV0p2dDJycXJFOHowV2pKYlpsREYzaExRWmh0T1dFZC1fS2hjZFc5elc2QzZrU3NIWEFYR0ZVb0dWYmVPYURvUkY2Vl9ZOV8xUFlycktTYzJXZXc0cXJ1ZXByWkJncVJRdUZlN1I4bHdidHhzMTNFdGhhNXlidFIyRllEWC12NU9LNmpJVXFVY3M3cnZqVlhiekUxc1NLZHZQdjNTLS1fS09LQWRZM1FxQQ?oc=5",
+        "summary": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving The Washington Post White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving - The Washington Post",
+        "published": "Fri, 01 Jan 2027 06:52:24 GMT",
+        "published_kst": "2027-01-01T15:52:24+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+        "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes. The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+        "published": "Fri, 01 Jan 2027 05:01:01 GMT",
+        "published_kst": "2027-01-01T14:01:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2027",
+          "1950"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -51,96 +78,74 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-        "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-        "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure. FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-        "published": "Thu, 31 Dec 2026 21:18:13 GMT",
-        "published_kst": "2027-01-01T06:18:13+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-        "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran. Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-        "published": "Thu, 31 Dec 2026 20:07:56 GMT",
-        "published_kst": "2027-01-01T05:07:56+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "주식시장에서 발을 빼기 전에 점검할 것들 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GU2RQeS1ZLXhhcFBYZExKNW5wbmJfeTJuZEpxTGk5aHdHeERDdDdyZ1VzeDZta3BEYktoLThtZzVRZVpKV0VBam5xRTlpYmVvLWJjNnluZXhvZw?oc=5",
-        "summary": "주식시장에서 발을 빼기 전에 점검할 것들 한국경제 주식시장에서 발을 빼기 전에 점검할 것들 - 한국경제",
-        "published": "Fri, 01 Jan 2027 02:00:02 GMT",
-        "published_kst": "2027-01-01T11:00:02+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[고금리 공습/上] 빚에 짓눌린 한국경제···소비·투자 회복 발목 - 서울파이낸스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1neXl1Z0VHeTZJQTVuTUpwNHhqWnlMYlNjZ1BWYlB5M0FPZnJVMU03SFFQeWZZN2RsTWNRVnNud2V0blZ1UDV4VTV4ZXFySlhpMksxRE1rWUhzNUdvR2VVQ0FJejhEUmZwWkE?oc=5",
-        "summary": "[고금리 공습/上] 빚에 짓눌린 한국경제···소비·투자 회복 발목 서울파이낸스 [고금리 공습/上] 빚에 짓눌린 한국경제···소비·투자 회복 발목 - 서울파이낸스",
-        "published": "Fri, 01 Jan 2027 02:00:00 GMT",
-        "published_kst": "2027-01-01T11:00:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "한국 작년 수출 1조 2000억 달러 육박… 세계 4위 전망 - 천지일보",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzYU1vQlRqNF8tNDVaUi0xOU9WRUpKRmpWcDRvMm9BUmRnMlY0d2JmNl80eTJrZ1d6TGRCQUtENFhHWm5qUnFLdFhpQXBpWDFDQmhVcXVEM0Uza3pCbGFfdGptYlRObjRBVHc?oc=5",
-        "summary": "한국 작년 수출 1조 2000억 달러 육박… 세계 4위 전망 천지일보 한국 작년 수출 1조 2000억 달러 육박… 세계 4위 전망 - 천지일보",
-        "published": "Fri, 01 Jan 2027 02:00:00 GMT",
-        "published_kst": "2027-01-01T11:00:00+09:00",
+        "title": "반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+        "summary": "반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" 한국경제 반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" - 한국경제",
+        "published": "Fri, 01 Jan 2027 08:43:19 GMT",
+        "published_kst": "2027-01-01T17:43:19+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2000"
+          "10%"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[최정봉의 호모 인베스티쿠스] 카리스마를 경계하라 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VVEZhX28xc2ZvMHRvRE1ySEFXODc5dmFnMHhDcUt1clFzemtJenJMVGJYWEpaVGZXWEhFTU4wcC0xMVpiYWZqcmZkTUduUjU5THY1N0FVczVtZw?oc=5",
+        "summary": "[최정봉의 호모 인베스티쿠스] 카리스마를 경계하라 한국경제 [최정봉의 호모 인베스티쿠스] 카리스마를 경계하라 - 한국경제",
+        "published": "Fri, 01 Jan 2027 08:31:16 GMT",
+        "published_kst": "2027-01-01T17:31:16+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[구본경의 동남아를 걷다] 한국도 아세안도 뭉쳐야 산다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IMHNucWgzMVNRNHc0U3F4X3dKeEJHbl9Lb3BHVkc3UFB4TDZrdmc4aUhLNlVMX29oQWNfbjN2Z2pfV0pRck50UmM4NHE3WC1UM3RYZmtTMVJDUQ?oc=5",
+        "summary": "[구본경의 동남아를 걷다] 한국도 아세안도 뭉쳐야 산다 한국경제 [구본경의 동남아를 걷다] 한국도 아세안도 뭉쳐야 산다 - 한국경제",
+        "published": "Fri, 01 Jan 2027 08:30:16 GMT",
+        "published_kst": "2027-01-01T17:30:16+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "US sanctions on ICC a big worry for PH drug war victims - Inquirer.net",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0lEZ3FmMmlYcy02V1otQjdvdVBOWGI2VEVFODlZWjJFb0hEcm5FRHMyYUxBd3hNbU1WRWkyLTROWC1GOGRVSWJDQVhNSFFMTTJIQVoxUHZYZkdtWVgycmF0OU1TZXZpbmVMSk80Zjd1dGtpOEZiSzJKVVBOY1JVRkFVN0xIQW1CYllxS2s5Rnp0WXNqQnZEYUlyNmbSAaIBQVVfeXFMTXJ3a2xTLTBzNEhMd3RBZ3Zfd1VhcHJDUkRtWDRVNzZQOHQ2WTAxeUJUR0NieEp6WDl0RWlQR3VTeEhWd3dfd3FPc1JTY3lRcS1Cd1FDUnZ3VFluX2xqT0cwZEJnMVo5SXR6a3FqQ01vV3puazR2cVYwOTBQZ0NNTFFqTndESUxyNXFKd3lGT2RWVXNnODFWMGs4ZGdJLUI4R0F3?oc=5",
-        "summary": "US sanctions on ICC a big worry for PH drug war victims Inquirer.net US sanctions on ICC a big worry for PH drug war victims - Inquirer.net",
-        "published": "Thu, 31 Dec 2026 21:40:00 GMT",
-        "published_kst": "2027-01-01T06:40:00+09:00",
+        "title": "The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models - SupplyChainBrain",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY2hESWlKTnY2T282WlRiTXFWVVRSZTJtN0ZmTDhHcWROUDZOWmJfbjMxbVZfSTFQclhSZzJNNkRNTjNMdmhDR1h3Vm9ZXzF0WnR0ZXJlUDNBTXhYQUhGaDIzaWZsME1zQTJxYVZ6a2xLbWhjQXp5NXRMLU5xVnBuOVUwUGxpUkFtWjRULXRHT056VzZ4TlNzLUJlV25INUtDNkVPM0s3aWllNGdkc3pKMkE2RjJ3Mk9Lam05ekR6TFFBTGNScl9pTzNvMldMRjJHUjJxWnRWd0FLWENDa3pjbXRDczFMQ1NRdjVFX2lYSGxEOEdJUGRZcHJZZWZhZ0gw?oc=5",
+        "summary": "The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models SupplyChainBrain The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models - SupplyChainBrain",
+        "published": "Fri, 01 Jan 2027 07:11:54 GMT",
+        "published_kst": "2027-01-01T16:11:54+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Inside the military-run business empire that dominates Cuba's economy - Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2dHYWRQZXNNMDFjdkIzTHlsSGI0bjE3X0dhSUhmSEpRV3VhVVFrdmpkVDRDNnN2ZWZFWDdPOU5GWVJSNE9pdzR1V2F2MHJHSFhYOGhCaGhkWV9sMnRaRXVmRFVzUmRtNkpwWFZ6VzYzdnZjRXBjNFhSbUpxOUlBbUEtOFFNc0RTQm5QbjF1V0o1RVgwSWJ3TC1MN3NTNVR6a0hDdzFaWlZzdEhoa2ZueExHS2NhRXhSQnl1QjhB?oc=5",
-        "summary": "Inside the military-run business empire that dominates Cuba's economy Euronews.com Inside the military-run business empire that dominates Cuba's economy - Euronews.com",
-        "published": "Thu, 31 Dec 2026 12:45:44 GMT",
-        "published_kst": "2026-12-31T21:45:44+09:00",
+        "title": "Picking on the Present: Supply chains as the fabric of global hegemony - The Edge Malaysia",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93S01VWlB2alFwMXJCSXdwamZyT3pHb0VzNzFnOGQyeDdNYUJKODRsVllTVF82VVR2ZTRPN2diYy16LTFPOGhEOWZKNExwVE9i?oc=5",
+        "summary": "Picking on the Present: Supply chains as the fabric of global hegemony The Edge Malaysia Picking on the Present: Supply chains as the fabric of global hegemony - The Edge Malaysia",
+        "published": "Fri, 01 Jan 2027 03:30:00 GMT",
+        "published_kst": "2027-01-01T12:30:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Europe's New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFdjUU42cF9kdWlRa3ZEaTJnNkpQOEZheThSQm9DVW5oVTROUG5jUl9VQnB4N3hhd21SUm9SaG84V1EtTTZ1R2pZYzhoTlMxNTR1YVB6NzdCbmlmWG1fWWpQVDdCMFRRVDlXYVFCRVVnNk5NMF82cGozWWptRDVLNUVqVHk5ZEdKMkx5cDdBaUVjNGtyVEpzcVRDYmVVcWIwYk9NRGxB0gGrAUFVX3lxTE9hVnp5UVdGMTBBbEdmaHAwbEtYaWZ4aV9iNUw4YTVseWNNZlBGLUNSd1cxSGdoUExGSi1LZEdQM1pmbnhTNWhqeXF5RzNKWm5GaXVud0N2aTE0MWRVMkFnRXNudXNrcHo3eTF1ZjlILVh1RENzc0oySmo2bFJ4Y2dsLXlGV0hLSnpReThUSHFfRldlaHBCNUFjZEwzWFlLdDBKdklsalkxay1Haw?oc=5",
-        "summary": "Europe's New Russia Sanctions Reveal a Deeper Security Fear Crude Oil Prices Today | OilPrice.com Europe's New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com",
-        "published": "Thu, 31 Dec 2026 10:36:51 GMT",
-        "published_kst": "2026-12-31T19:36:51+09:00",
+        "title": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlNQZnV3RHRTUVhqaTZRdGw2ZmF2eVdvcGJrTHpGdzUtTmF6S0pVN3lFcTJhTXc3ekJNQUpIaU1zWDZtMmdKdmQ1UGo4a01JekotOThMbkx6ZkswTFAxZmNicVBwRzJNTmJvS0ttYy1GWm5fdlAzdDZRYlJPXzlYWkR1a3Z6eEVwa1c3d3NGb2xLcDF5S3lFWGNrdHRNRWVJUmtLZE82YzlxTE5paXlCSjVsanlaVTV3cHMyOEJKSWtsUU1FcWRrTXU2aGs0QjQwanc?oc=5",
+        "summary": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender Rudaw US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw",
+        "published": "Thu, 31 Dec 2026 18:31:52 GMT",
+        "published_kst": "2027-01-01T03:31:52+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -148,6 +153,6 @@
       }
     ]
   },
-  "wrap_summary": "Trump’s allies hold New Year’s Eve session to rush president’s projects The Washington Post Trump’s allies hold New Year’s Eve session to rush president’s projects - The Washington Post / 주식시장에서 발을 빼기 전에 점검할 것들 한국경제 주식시장에서 발을 빼기 전에 점검할 것들 - 한국경제 / US sanctions on ICC a big worry for PH drug war victims Inquirer.net US sanctions on ICC a big worry for PH drug war victims - Inquirer.net",
+  "wrap_summary": "and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027 Will the Iran war end in 2027? A June deal unraveled. / 반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" 한국경제 반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" - 한국경제 / The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models SupplyChainBrain The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models - SupplyChainBrain",
   "invest_summary": ""
 }
