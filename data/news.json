@@ -1,31 +1,9 @@
 {
   "date": "2027-01-02",
-  "generated_at_utc": "2027-01-01T18:00:12Z",
-  "cutoff_kst": "2027-01-02T03:00:00+09:00",
+  "generated_at_utc": "2027-01-01T20:41:15Z",
+  "cutoff_kst": "2027-01-02T05:41:00+09:00",
   "regions": {
     "us": [
-      {
-        "title": "House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlNPdHRSMVlvakhFX0R4UHRsN3EzdFNaZUxKWjJuVjJIbDM1alM2aGVQak1KXzVqQXpmbWNJZGpnQlhjUHlfTnc0UXpsclVmTmdWcFRZTWRoUGphT2dmVmQweGNnd3k5Yjh4VFIyQV80SkdncExuQWlpeHgwRVBDVDk4UVFLRVpwbk5DMVB2VnhoaEJUODZZbUtlX1VzSFJNdm9tYklaWWtqdkxWaFVYVg?oc=5",
-        "summary": "House lawmakers aiming for child-friendly rule changes in next Congress The Washington Post House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post",
-        "published": "Fri, 01 Jan 2027 17:32:46 GMT",
-        "published_kst": "2027-01-02T02:32:46+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Bitcoin options show little relief in sight after US jobs and inflation reports - CryptoSlate",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1EdGJXSHNrOTMzb2lvWU5UU3F6RDltcC10Q2VKYkZxX2gzQjg3ZjFjU19nNG91OVlsTnNITFQwNk04aFNJbE9PM0tRVGhKWXZ6UlM0NGN2azdWNjd4S194bVlPYUF3cy1fblZIZlVXVTlIcnVicjUwdW83ZUI2eDNaQV9FTmtzT3MyX1BzSlkwVGZpYkw2ZGJkVkJRVW5rU2pDczRmaw?oc=5",
-        "summary": "Bitcoin options show little relief in sight after US jobs and inflation reports CryptoSlate Bitcoin options show little relief in sight after US jobs and inflation reports - CryptoSlate",
-        "published": "Fri, 01 Jan 2027 17:30:03 GMT",
-        "published_kst": "2027-01-02T02:30:03+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
       {
         "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
         "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -36,17 +14,6 @@
         "key_figures": [
           "2025"
         ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "White House’s Trump Brag Backfires Spectacularly - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONERxWTFtcTEzb3pMLXhnSGRDSUxfOEw0RTNKUXgxcE10Ni1NSVQ0U2tqdlBLUmhjTEVvSGI3RUNOXzM5X19RUWRtdm05aE5JalRzN0hnWWlZZVl4S3RXR1FaVUhoMnVBYlp2dVFHVkh2WUZWSmF1dVVsbzl0Y2E0NnlWMzRlQ1lnWE5td0Fma2FXYU8xLW80?oc=5",
-        "summary": "White House’s Trump Brag Backfires Spectacularly Yahoo White House’s Trump Brag Backfires Spectacularly - Yahoo",
-        "published": "Fri, 01 Jan 2027 16:48:57 GMT",
-        "published_kst": "2027-01-02T01:48:57+09:00",
-        "domain": "google.com",
-        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -80,81 +47,43 @@
     ],
     "kr": [
       {
-        "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MYnlPOHM1MldjQmh5TkEzQUhKNzhQMDdVdE9jWEgxZURoUzJvU3BmWDZ1NzJjYTgtRWotLUxwWXUxYnlJeUdFS3lwM3VLdXVFOHlacmt1WXM2Zw?oc=5",
-        "summary": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' 한국경제 전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제",
-        "published": "Fri, 01 Jan 2027 17:21:00 GMT",
-        "published_kst": "2027-01-02T02:21:00+09:00",
+        "title": "이진석 한국여행업협회장 “여행업계 성장 기회 넓히겠다”…정부 지원예산 65억 원 확보 - 유교신문",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cWFzLTNod0poNUprNmd6U2hWekliT0pHSllqZ0ZZQVFDc3J6MlFCNGJCM0RvN3JYdUdWWC1FZHJ1NnhXNTNXM3RRMjVuN2VYODhBVk1tTGNtOVJwbE9RQw?oc=5",
+        "summary": "이진석 한국여행업협회장 “여행업계 성장 기회 넓히겠다”…정부 지원예산 65억 원 확보 유교신문 이진석 한국여행업협회장 “여행업계 성장 기회 넓히겠다”…정부 지원예산 65억 원 확보 - 유교신문",
+        "published": "Fri, 01 Jan 2027 13:09:06 GMT",
+        "published_kst": "2027-01-01T22:09:06+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "95%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "한국 수출 첫 1조 달러 돌파…반도체 208% 증가 - elec4",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HT01aQ2ZjS0pYT2hYRV85emRLWTcyeXhCUFVWM1plQ1JlOUJwcXo2NUFTejhYLU1nR1pLd0M5SktmTmR2NXNvYzZBb0dCYThJVThnTXFQTU5FOHVkRUdRR2RUYmN3cEQxOENCd253?oc=5",
-        "summary": "한국 수출 첫 1조 달러 돌파…반도체 208% 증가 elec4 한국 수출 첫 1조 달러 돌파…반도체 208% 증가 - elec4",
-        "published": "Fri, 01 Jan 2027 17:00:50 GMT",
-        "published_kst": "2027-01-02T02:00:50+09:00",
+        "title": "문재인, 혁신당 지도부에 국민이 신뢰하는 정치 당부 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82b3VJd0tROU9jN29oVjNGY2NMWVlWY0tXYjh4a2xyTnpmYlo4eDA4SEpDT3ctSDQzVnRjNmMyaENXOElBWnQtUERiT3BrVDl5ZTdOVmlMTVk2QQ?oc=5",
+        "summary": "문재인, 혁신당 지도부에 국민이 신뢰하는 정치 당부 한국경제 문재인, 혁신당 지도부에 국민이 신뢰하는 정치 당부 - 한국경제",
+        "published": "Fri, 01 Jan 2027 09:42:19 GMT",
+        "published_kst": "2027-01-01T18:42:19+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "208%"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "[초점] 한국 12월 수출 증가분 87%가 반도체·컴퓨터 - 글로벌이코노믹",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTgzU1RNWkt1U0tuVXJvYzJ2Ynp0R3g0RXFPLVNVeGc2ZG9zRlJ6VXd1bU1SQVI2LXdZeXk2OVRoMi1Sd25iZ1ZVYVpIdjJoNEtwT3NZclVNblBscnNGUGlBa1Zlbl9tbS14a1NpdVpfeWN4anN6cF85VEtLM1BhcTRn?oc=5",
-        "summary": "[초점] 한국 12월 수출 증가분 87%가 반도체·컴퓨터 글로벌이코노믹 [초점] 한국 12월 수출 증가분 87%가 반도체·컴퓨터 - 글로벌이코노믹",
-        "published": "Fri, 01 Jan 2027 17:00:00 GMT",
-        "published_kst": "2027-01-02T02:00:00+09:00",
+        "title": "검찰청 폐지·대법원장 탄핵소추…2026 한국 정치 뒤흔든 5대 장면 - 영남일보",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVENnR2ZKUUpRNjhub1JXNktNRU5ZTjg5ZkpXZUlRa3ctcUNCRUYwcUtWZFVjOVU5eFJDajdBM1NfMGNPWVNDaFpzZDVGc2ZXeXZuenFqX3ZTYjRmUkhoSlZUMXJVaW9INGFV?oc=5",
+        "summary": "검찰청 폐지·대법원장 탄핵소추…2026 한국 정치 뒤흔든 5대 장면 영남일보 검찰청 폐지·대법원장 탄핵소추…2026 한국 정치 뒤흔든 5대 장면 - 영남일보",
+        "published": "Fri, 01 Jan 2027 08:30:13 GMT",
+        "published_kst": "2027-01-01T17:30:13+09:00",
         "domain": "google.com",
         "key_figures": [
-          "87%"
+          "2026"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
-    "world": [
-      {
-        "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
-        "summary": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law Los Angeles Times China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
-        "published": "Fri, 01 Jan 2027 17:39:19 GMT",
-        "published_kst": "2027-01-02T02:39:19+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "India's clean energy push enters critical phase amid supply chain gaps - Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU09DZE1sOGVFbjZzYnlrX2R0ZE5ZSGpreE1aOEM0aFRLZW03YjBULUpuR3ZjSExEUVczYVZHX2J5eTJHSktjNENjT3pYcWh6VHVhSmZYR1NDTUFzRmlBQVlPVGJRV3p4YTN1MW82NXBjWGdoVHVQWjJYNmVPNVdZU2ZLY09oeHI0dzM4U3NUMU5QazhvRk5ESk1TbVo4UHlZWkhlNzNkcndVRFlsUzZMX2JYRjh6dGRxOFNnNU15c0swM2I1Vm9PLUxNRlJjZFlOZldR0gHYAUFVX3lxTFB6Q2Q4S3Y3aTFhV1A4UVBCVkJmVE1XYTJqcjVKOW1wZTJCT0ZZdmJVMllKSDJGTzZTcjU0Z0FJTnNhd0xzUlZVaWF2VkVEakRBdTlpcy1qQ1FGc2c5TzFEeEtPOVgySHQtUWVFUWZoV1ZwTjJVM0tTSG0yUWxwMFhTY3Jadkx2VU80MkZxYndYMWFoN0l4c1k0LVUyY2xTbVIwQjVpNnQ3dkwtTVVwVTVCa1dVRm0zbzNZTWFIb0ZtNUh2NlBNcGh5Sm1kUDZYS3lvQnpzbkltNw?oc=5",
-        "summary": "India's clean energy push enters critical phase amid supply chain gaps Business Standard India's clean energy push enters critical phase amid supply chain gaps - Business Standard",
-        "published": "Fri, 01 Jan 2027 16:50:47 GMT",
-        "published_kst": "2027-01-02T01:50:47+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen - Bergen Record",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdk1OQ0NyTF9oR2QyeUd5dHZiSU9jclJaSjdPQkR0VjdReERlclhXY3F2UTBpY0ZZU1poOTFRcGVnLWZOWjAtVDNOdTAwTktXYkxuVXRFcVZpQUFTcWhabFhoRDdvVktEU0hudTBFT1FUN0NwZnhZbjFxOFduN19RakUzQjVxRGhnTGI0LVBPcVdNbEhwMWthTHhMS3dtSVo0M1ZCNld1WS0tTE9iVFdWeHh6X1MzSnFjMHlMTUxsczFyZHhYcEk0T3daMnMyZkxMNHRVYlUwdWFkRDdZ?oc=5",
-        "summary": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen Bergen Record MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen - Bergen Record",
-        "published": "Fri, 01 Jan 2027 16:49:04 GMT",
-        "published_kst": "2027-01-02T01:49:04+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      }
-    ]
+    "world": []
   },
-  "wrap_summary": "House lawmakers aiming for child-friendly rule changes in next Congress The Washington Post House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post / 전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' 한국경제 전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제 / China calls for strict controls on AI to curb ‘extreme risks’ in new draft law Los Angeles Times China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
+  "wrap_summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. / 이진석 한국여행업협회장 “여행업계 성장 기회 넓히겠다”…정부 지원예산 65억 원 확보 유교신문 이진석 한국여행업협회장 “여행업계 성장 기회 넓히겠다”…정부 지원예산 65억 원 확보 - 유교신문",
   "invest_summary": ""
 }
