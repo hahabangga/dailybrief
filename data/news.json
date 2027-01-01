@@ -1,41 +1,28 @@
 {
-  "date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T13:59:42Z",
-  "cutoff_kst": "2027-01-01T22:59:00+09:00",
+  "date": "2027-01-02",
+  "generated_at_utc": "2027-01-01T18:00:12Z",
+  "cutoff_kst": "2027-01-02T03:00:00+09:00",
   "regions": {
     "us": [
-      {
-        "title": "White House unveils national space security strategy with eye on superiority - Baltimore Sun",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnlSMjdsZzNqVXpfWUhsbGlJQlF0RnpWdXJuTVhnZkVBV0FIVTZHcG5mVHJiSFlwREFwZG9td0xfUnFHVTFHVklBSFBCazlBREZnNWo4RU94YmFkaXlxVFZ6bkp3dGNFenFkWU13eWVMZk9lamUwaThSd0l6RVd4emxXX0lZWmZKOUoyZTNfUDRmX19URU01MF9oaXpCcWtGS2tPVzlWQ0EyandPZzI5SFVhb3hpSWlC?oc=5",
-        "summary": "White House unveils national space security strategy with eye on superiority Baltimore Sun White House unveils national space security strategy with eye on superiority - Baltimore Sun",
-        "published": "Fri, 01 Jan 2027 13:30:00 GMT",
-        "published_kst": "2027-01-01T22:30:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
       {
         "title": "House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlNPdHRSMVlvakhFX0R4UHRsN3EzdFNaZUxKWjJuVjJIbDM1alM2aGVQak1KXzVqQXpmbWNJZGpnQlhjUHlfTnc0UXpsclVmTmdWcFRZTWRoUGphT2dmVmQweGNnd3k5Yjh4VFIyQV80SkdncExuQWlpeHgwRVBDVDk4UVFLRVpwbk5DMVB2VnhoaEJUODZZbUtlX1VzSFJNdm9tYklaWWtqdkxWaFVYVg?oc=5",
         "summary": "House lawmakers aiming for child-friendly rule changes in next Congress The Washington Post House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post",
-        "published": "Fri, 01 Jan 2027 13:02:46 GMT",
-        "published_kst": "2027-01-01T22:02:46+09:00",
+        "published": "Fri, 01 Jan 2027 17:32:46 GMT",
+        "published_kst": "2027-01-02T02:32:46+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "The nine US lawmakers who will prosecute and defend the Trump administration in 2027 - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaWdLNVg5ZDJMWHBZT1dnaHM1aThEMlkwU1NZUHdOV0JtZVpJcWlpNGdjM09rNTRoeEJGVmN4Zk1IdG1tdlBQZ1AwTFpxandyaFFPZWY1cXl5RlI4Vmd4cFg5eU9FcUVGQ1F1YXcyZGE2UTZpUFN1cUJkNEhKdUVDbXBUOXM5dTR4ZG9IbUcwUW94a3hTUmVQdTJqYw?oc=5",
-        "summary": "The nine US lawmakers who will prosecute and defend the Trump administration in 2027 The Guardian The nine US lawmakers who will prosecute and defend the Trump administration in 2027 - The Guardian",
-        "published": "Fri, 01 Jan 2027 13:02:00 GMT",
-        "published_kst": "2027-01-01T22:02:00+09:00",
+        "title": "Bitcoin options show little relief in sight after US jobs and inflation reports - CryptoSlate",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1EdGJXSHNrOTMzb2lvWU5UU3F6RDltcC10Q2VKYkZxX2gzQjg3ZjFjU19nNG91OVlsTnNITFQwNk04aFNJbE9PM0tRVGhKWXZ6UlM0NGN2azdWNjd4S194bVlPYUF3cy1fblZIZlVXVTlIcnVicjUwdW83ZUI2eDNaQV9FTmtzT3MyX1BzSlkwVGZpYkw2ZGJkVkJRVW5rU2pDczRmaw?oc=5",
+        "summary": "Bitcoin options show little relief in sight after US jobs and inflation reports CryptoSlate Bitcoin options show little relief in sight after US jobs and inflation reports - CryptoSlate",
+        "published": "Fri, 01 Jan 2027 17:30:03 GMT",
+        "published_kst": "2027-01-02T02:30:03+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -43,12 +30,23 @@
         "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
         "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
         "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan.",
-        "published": "Fri, 01 Jan 2027 11:00:01 GMT",
-        "published_kst": "2027-01-01T20:00:01+09:00",
+        "published": "Fri, 01 Jan 2027 17:22:10 GMT",
+        "published_kst": "2027-01-02T02:22:10+09:00",
         "domain": "cnbc.com",
         "key_figures": [
           "2025"
         ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "White House’s Trump Brag Backfires Spectacularly - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONERxWTFtcTEzb3pMLXhnSGRDSUxfOEw0RTNKUXgxcE10Ni1NSVQ0U2tqdlBLUmhjTEVvSGI3RUNOXzM5X19RUWRtdm05aE5JalRzN0hnWWlZZVl4S3RXR1FaVUhoMnVBYlp2dVFHVkh2WUZWSmF1dVVsbzl0Y2E0NnlWMzRlQ1lnWE5td0Fma2FXYU8xLW80?oc=5",
+        "summary": "White House’s Trump Brag Backfires Spectacularly Yahoo White House’s Trump Brag Backfires Spectacularly - Yahoo",
+        "published": "Fri, 01 Jan 2027 16:48:57 GMT",
+        "published_kst": "2027-01-02T01:48:57+09:00",
+        "domain": "google.com",
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -82,36 +80,40 @@
     ],
     "kr": [
       {
-        "title": "경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzVUZTRMYzc3LTZXUG1oekVpVmEzQ3lPRGs0bHVGUEdWZXM4b180UTBuR0ItNlFFUGRWaXk3eTUxZFJ1R0hzUnkzZkNfaU5lM1FFbll4UG41TFNSYzNGUUJ6UHBJeFVwYzVTWFRVRzc0RlZMbmJIR0lJcm9UU2otVl9QcGFMSzZSUzdLbEZjVkNocXRCQ2MxWkZqMA?oc=5",
-        "summary": "경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 네이버 프리미엄콘텐츠 경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠",
-        "published": "Fri, 01 Jan 2027 12:11:00 GMT",
-        "published_kst": "2027-01-01T21:11:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 - 경북매일",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSQTc3QkY2Q085NU85emFQZ2RCZ1oybC1wUUEyV3c3MW1NMXh4NDI2Rk9QaGN4QmZrSFBDcGRqemU4enh1ZkFmeGxxSHM1UWhVbTlQZ2ltVHFKUQ?oc=5",
-        "summary": "반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 경북매일 반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 - 경북매일",
-        "published": "Fri, 01 Jan 2027 12:04:00 GMT",
-        "published_kst": "2027-01-01T21:04:00+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 - 경북매일",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1cTg2QmVZNFd6UWJzV3pDWnE3T084QUxJYnQ1NGJHNzNZQi1CNURDU1ozckJxR0ZfbERSNEFHXzI0MTdmWmFHZWpNeUI4MUlyY2ItSGh3cU9SUQ?oc=5",
-        "summary": "2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 경북매일 2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 - 경북매일",
-        "published": "Fri, 01 Jan 2027 11:55:00 GMT",
-        "published_kst": "2027-01-01T20:55:00+09:00",
+        "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MYnlPOHM1MldjQmh5TkEzQUhKNzhQMDdVdE9jWEgxZURoUzJvU3BmWDZ1NzJjYTgtRWotLUxwWXUxYnlJeUdFS3lwM3VLdXVFOHlacmt1WXM2Zw?oc=5",
+        "summary": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' 한국경제 전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제",
+        "published": "Fri, 01 Jan 2027 17:21:00 GMT",
+        "published_kst": "2027-01-02T02:21:00+09:00",
         "domain": "google.com",
         "key_figures": [
-          "2027"
+          "95%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "한국 수출 첫 1조 달러 돌파…반도체 208% 증가 - elec4",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HT01aQ2ZjS0pYT2hYRV85emRLWTcyeXhCUFVWM1plQ1JlOUJwcXo2NUFTejhYLU1nR1pLd0M5SktmTmR2NXNvYzZBb0dCYThJVThnTXFQTU5FOHVkRUdRR2RUYmN3cEQxOENCd253?oc=5",
+        "summary": "한국 수출 첫 1조 달러 돌파…반도체 208% 증가 elec4 한국 수출 첫 1조 달러 돌파…반도체 208% 증가 - elec4",
+        "published": "Fri, 01 Jan 2027 17:00:50 GMT",
+        "published_kst": "2027-01-02T02:00:50+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "208%"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "[초점] 한국 12월 수출 증가분 87%가 반도체·컴퓨터 - 글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTgzU1RNWkt1U0tuVXJvYzJ2Ynp0R3g0RXFPLVNVeGc2ZG9zRlJ6VXd1bU1SQVI2LXdZeXk2OVRoMi1Sd25iZ1ZVYVpIdjJoNEtwT3NZclVNblBscnNGUGlBa1Zlbl9tbS14a1NpdVpfeWN4anN6cF85VEtLM1BhcTRn?oc=5",
+        "summary": "[초점] 한국 12월 수출 증가분 87%가 반도체·컴퓨터 글로벌이코노믹 [초점] 한국 12월 수출 증가분 87%가 반도체·컴퓨터 - 글로벌이코노믹",
+        "published": "Fri, 01 Jan 2027 17:00:00 GMT",
+        "published_kst": "2027-01-02T02:00:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "87%"
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
@@ -119,35 +121,33 @@
     ],
     "world": [
       {
-        "title": "RCEP marks five years, boosting regional trade, supply chain integration - 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOThCbFlUd1RtWlh6clRoNHBfTWdNTUJCMEhzVkRURkpCUXFpLS1YTG42cUNLNEFWOVlTWm5ib1VsU3ZzNVVzNEttMEhxeDc1Um1HeTMydkxZd3dNZGRwRE9ZZldZOThMUnNjY2VBNnQ4WlJjTGhzMS1RVF83UlRhN2ZJSVhwRHNaVTV0LW53SDFVUzVwMFY4eFdGZWk1RXpucXBvMlU0dzBHRmlxMks4UThwcDEtaUhzT3lxRGZZcw?oc=5",
-        "summary": "RCEP marks five years, boosting regional trade, supply chain integration 巴士的報 RCEP marks five years, boosting regional trade, supply chain integration - 巴士的報",
-        "published": "Fri, 01 Jan 2027 12:30:00 GMT",
-        "published_kst": "2027-01-01T21:30:00+09:00",
+        "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
+        "summary": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law Los Angeles Times China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
+        "published": "Fri, 01 Jan 2027 17:39:19 GMT",
+        "published_kst": "2027-01-02T02:39:19+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "TVS Supply Chain Solutions completes merger of five subsidiaries from January 1, 2027 - scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGNCWDNySVVXRHZUN2djUXdkU2htX3c2b0Q0UzV4MnJIWlUtZkJCNHl2dkpkaTlvbmxHSDQwWXoxdVowLWhNR2pxVFh2eEUxdUI4LTlmbm83a21xMTlVRlNoeUZQejZtdlhKVmtjMGZNQ0Iyd1owUzNTOHpQTW9XMEk0aUlZbWJzcVJtVGNLeERCUzBrUHJPS2QxOHZKZy1MQmEzT0ZlNXJVTGNRaGhKcExqd1ZTX21PQkZqcHFRazZ3b29w?oc=5",
-        "summary": "TVS Supply Chain Solutions completes merger of five subsidiaries from January 1, 2027 scanx.trade TVS Supply Chain Solutions completes merger of five subsidiaries from January 1, 2027 - scanx.trade",
-        "published": "Fri, 01 Jan 2027 11:09:16 GMT",
-        "published_kst": "2027-01-01T20:09:16+09:00",
+        "title": "India's clean energy push enters critical phase amid supply chain gaps - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU09DZE1sOGVFbjZzYnlrX2R0ZE5ZSGpreE1aOEM0aFRLZW03YjBULUpuR3ZjSExEUVczYVZHX2J5eTJHSktjNENjT3pYcWh6VHVhSmZYR1NDTUFzRmlBQVlPVGJRV3p4YTN1MW82NXBjWGdoVHVQWjJYNmVPNVdZU2ZLY09oeHI0dzM4U3NUMU5QazhvRk5ESk1TbVo4UHlZWkhlNzNkcndVRFlsUzZMX2JYRjh6dGRxOFNnNU15c0swM2I1Vm9PLUxNRlJjZFlOZldR0gHYAUFVX3lxTFB6Q2Q4S3Y3aTFhV1A4UVBCVkJmVE1XYTJqcjVKOW1wZTJCT0ZZdmJVMllKSDJGTzZTcjU0Z0FJTnNhd0xzUlZVaWF2VkVEakRBdTlpcy1qQ1FGc2c5TzFEeEtPOVgySHQtUWVFUWZoV1ZwTjJVM0tTSG0yUWxwMFhTY3Jadkx2VU80MkZxYndYMWFoN0l4c1k0LVUyY2xTbVIwQjVpNnQ3dkwtTVVwVTVCa1dVRm0zbzNZTWFIb0ZtNUh2NlBNcGh5Sm1kUDZYS3lvQnpzbkltNw?oc=5",
+        "summary": "India's clean energy push enters critical phase amid supply chain gaps Business Standard India's clean energy push enters critical phase amid supply chain gaps - Business Standard",
+        "published": "Fri, 01 Jan 2027 16:50:47 GMT",
+        "published_kst": "2027-01-02T01:50:47+09:00",
         "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
+        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "TVS Supply Chain Solutions’ Five-Company Merger Takes Effect - Multibagg AI",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUpVWmJwLUkybzhfTnR3V2ZiVHRDenhXTUo3M0xWMVZwZzRQRUozZHJySkdJSDNoTDRRQXJnM0FmajdpRmtldEsxaEdqNUNxYjZxNmNZZjc2UUYteVBvS1RNcFdpNzhiUGZvWnBfV1ExcUpSN3lVRmFZUXpLU2xUT3ZRMF9Rek0?oc=5",
-        "summary": "TVS Supply Chain Solutions’ Five-Company Merger Takes Effect Multibagg AI TVS Supply Chain Solutions’ Five-Company Merger Takes Effect - Multibagg AI",
-        "published": "Fri, 01 Jan 2027 10:33:06 GMT",
-        "published_kst": "2027-01-01T19:33:06+09:00",
+        "title": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen - Bergen Record",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdk1OQ0NyTF9oR2QyeUd5dHZiSU9jclJaSjdPQkR0VjdReERlclhXY3F2UTBpY0ZZU1poOTFRcGVnLWZOWjAtVDNOdTAwTktXYkxuVXRFcVZpQUFTcWhabFhoRDdvVktEU0hudTBFT1FUN0NwZnhZbjFxOFduN19RakUzQjVxRGhnTGI0LVBPcVdNbEhwMWthTHhMS3dtSVo0M1ZCNld1WS0tTE9iVFdWeHh6X1MzSnFjMHlMTUxsczFyZHhYcEk0T3daMnMyZkxMNHRVYlUwdWFkRDdZ?oc=5",
+        "summary": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen Bergen Record MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen - Bergen Record",
+        "published": "Fri, 01 Jan 2027 16:49:04 GMT",
+        "published_kst": "2027-01-02T01:49:04+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -155,6 +155,6 @@
       }
     ]
   },
-  "wrap_summary": "White House unveils national space security strategy with eye on superiority Baltimore Sun White House unveils national space security strategy with eye on superiority - Baltimore Sun / 경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 네이버 프리미엄콘텐츠 경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠 / RCEP marks five years, boosting regional trade, supply chain integration 巴士的報 RCEP marks five years, boosting regional trade, supply chain integration - 巴士的報",
+  "wrap_summary": "House lawmakers aiming for child-friendly rule changes in next Congress The Washington Post House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post / 전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' 한국경제 전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제 / China calls for strict controls on AI to curb ‘extreme risks’ in new draft law Los Angeles Times China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
   "invest_summary": ""
 }
