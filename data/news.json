@@ -1,9 +1,57 @@
 {
   "date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T08:58:39Z",
-  "cutoff_kst": "2027-01-01T17:58:00+09:00",
+  "generated_at_utc": "2027-01-01T13:59:42Z",
+  "cutoff_kst": "2027-01-01T22:59:00+09:00",
   "regions": {
     "us": [
+      {
+        "title": "White House unveils national space security strategy with eye on superiority - Baltimore Sun",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnlSMjdsZzNqVXpfWUhsbGlJQlF0RnpWdXJuTVhnZkVBV0FIVTZHcG5mVHJiSFlwREFwZG9td0xfUnFHVTFHVklBSFBCazlBREZnNWo4RU94YmFkaXlxVFZ6bkp3dGNFenFkWU13eWVMZk9lamUwaThSd0l6RVd4emxXX0lZWmZKOUoyZTNfUDRmX19URU01MF9oaXpCcWtGS2tPVzlWQ0EyandPZzI5SFVhb3hpSWlC?oc=5",
+        "summary": "White House unveils national space security strategy with eye on superiority Baltimore Sun White House unveils national space security strategy with eye on superiority - Baltimore Sun",
+        "published": "Fri, 01 Jan 2027 13:30:00 GMT",
+        "published_kst": "2027-01-01T22:30:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlNPdHRSMVlvakhFX0R4UHRsN3EzdFNaZUxKWjJuVjJIbDM1alM2aGVQak1KXzVqQXpmbWNJZGpnQlhjUHlfTnc0UXpsclVmTmdWcFRZTWRoUGphT2dmVmQweGNnd3k5Yjh4VFIyQV80SkdncExuQWlpeHgwRVBDVDk4UVFLRVpwbk5DMVB2VnhoaEJUODZZbUtlX1VzSFJNdm9tYklaWWtqdkxWaFVYVg?oc=5",
+        "summary": "House lawmakers aiming for child-friendly rule changes in next Congress The Washington Post House lawmakers aiming for child-friendly rule changes in next Congress - The Washington Post",
+        "published": "Fri, 01 Jan 2027 13:02:46 GMT",
+        "published_kst": "2027-01-01T22:02:46+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "The nine US lawmakers who will prosecute and defend the Trump administration in 2027 - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaWdLNVg5ZDJMWHBZT1dnaHM1aThEMlkwU1NZUHdOV0JtZVpJcWlpNGdjM09rNTRoeEJGVmN4Zk1IdG1tdlBQZ1AwTFpxandyaFFPZWY1cXl5RlI4Vmd4cFg5eU9FcUVGQ1F1YXcyZGE2UTZpUFN1cUJkNEhKdUVDbXBUOXM5dTR4ZG9IbUcwUW94a3hTUmVQdTJqYw?oc=5",
+        "summary": "The nine US lawmakers who will prosecute and defend the Trump administration in 2027 The Guardian The nine US lawmakers who will prosecute and defend the Trump administration in 2027 - The Guardian",
+        "published": "Fri, 01 Jan 2027 13:02:00 GMT",
+        "published_kst": "2027-01-01T22:02:00+09:00",
+        "domain": "google.com",
+        "key_figures": [
+          "2027"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan.",
+        "published": "Fri, 01 Jan 2027 11:00:01 GMT",
+        "published_kst": "2027-01-01T20:00:01+09:00",
+        "domain": "cnbc.com",
+        "key_figures": [
+          "2025"
+        ],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
       {
         "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
         "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
@@ -14,41 +62,6 @@
         "key_figures": [
           "2027"
         ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVlSWERPYnRtV194VnNDeGFaallVUXV6QXl5R0RYRmtKeGxybXFfLV9jeV9mUGRKQkRGZG95Skx4OUNCallOVUpjaWVpUFlNWlowcHIxc0QyVFlQWF9HSm9qOGNlaGpvM2d4bm9pQzJIUVZMaU1Ed3cyT0pQNHpmaldwZHhTS3hWV0doZDBnZ3pJOFRUOGowaEFoR3JfaW5pTUptNW1GZ3BRb1NjN3JxMzF1RFVxUlhZZDNlOFN3dw?oc=5",
-        "summary": "Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 Bloomberg.com Wars, AI, White House Race: The Issues Likely to Drive Politics in 2027 - Bloomberg.com",
-        "published": "Fri, 01 Jan 2027 07:47:47 GMT",
-        "published_kst": "2027-01-01T16:47:47+09:00",
-        "domain": "google.com",
-        "key_figures": [
-          "2027"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Digital-Asset Market Faces Four Key January Events, Including U.S. CPI and GENIUS Act - bloomingbit",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjViQTljeE9yVm12blpCcC1wRFA2ZjdCZTE1ZnFlajJGd0l3OUp2d2lFRDFlY3lPWi1JMHZxUmYxeFlDRzNXRS00ZXdUNEotQUhHaA?oc=5",
-        "summary": "CPI and GENIUS Act bloomingbit Digital-Asset Market Faces Four Key January Events, Including U.S. Digital-Asset Market Faces Four Key January Events, Including U.S.",
-        "published": "Fri, 01 Jan 2027 06:53:26 GMT",
-        "published_kst": "2027-01-01T15:53:26+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTVLYjNrY0VNTXlPaVo5VHhZV0p2dDJycXJFOHowV2pKYlpsREYzaExRWmh0T1dFZC1fS2hjZFc5elc2QzZrU3NIWEFYR0ZVb0dWYmVPYURvUkY2Vl9ZOV8xUFlycktTYzJXZXc0cXJ1ZXByWkJncVJRdUZlN1I4bHdidHhzMTNFdGhhNXlidFIyRllEWC12NU9LNmpJVXFVY3M3cnZqVlhiekUxc1NLZHZQdjNTLS1fS09LQWRZM1FxQQ?oc=5",
-        "summary": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving The Washington Post White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving - The Washington Post",
-        "published": "Fri, 01 Jan 2027 06:52:24 GMT",
-        "published_kst": "2027-01-01T15:52:24+09:00",
-        "domain": "google.com",
-        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
@@ -65,87 +78,76 @@
         ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "Trump hikes Canada auto tariffs to 35%",
-        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-        "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. Trump hikes Canada auto tariffs to 35%",
-        "published": "Thu, 31 Dec 2026 23:22:08 GMT",
-        "published_kst": "2027-01-01T08:22:08+09:00",
-        "domain": "cnbc.com",
-        "key_figures": [
-          "35%"
-        ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "kr": [
       {
-        "title": "반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
-        "summary": "반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" 한국경제 반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" - 한국경제",
-        "published": "Fri, 01 Jan 2027 08:43:19 GMT",
-        "published_kst": "2027-01-01T17:43:19+09:00",
+        "title": "경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzVUZTRMYzc3LTZXUG1oekVpVmEzQ3lPRGs0bHVGUEdWZXM4b180UTBuR0ItNlFFUGRWaXk3eTUxZFJ1R0hzUnkzZkNfaU5lM1FFbll4UG41TFNSYzNGUUJ6UHBJeFVwYzVTWFRVRzc0RlZMbmJIR0lJcm9UU2otVl9QcGFMSzZSUzdLbEZjVkNocXRCQ2MxWkZqMA?oc=5",
+        "summary": "경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 네이버 프리미엄콘텐츠 경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠",
+        "published": "Fri, 01 Jan 2027 12:11:00 GMT",
+        "published_kst": "2027-01-01T21:11:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 - 경북매일",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSQTc3QkY2Q085NU85emFQZ2RCZ1oybC1wUUEyV3c3MW1NMXh4NDI2Rk9QaGN4QmZrSFBDcGRqemU4enh1ZkFmeGxxSHM1UWhVbTlQZ2ltVHFKUQ?oc=5",
+        "summary": "반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 경북매일 반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 - 경북매일",
+        "published": "Fri, 01 Jan 2027 12:04:00 GMT",
+        "published_kst": "2027-01-01T21:04:00+09:00",
+        "domain": "google.com",
+        "key_figures": [],
+        "why_matters": "핵심 동향 파악.",
+        "whats_next": "후속 지표/발표 모니터."
+      },
+      {
+        "title": "2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 - 경북매일",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1cTg2QmVZNFd6UWJzV3pDWnE3T084QUxJYnQ1NGJHNzNZQi1CNURDU1ozckJxR0ZfbERSNEFHXzI0MTdmWmFHZWpNeUI4MUlyY2ItSGh3cU9SUQ?oc=5",
+        "summary": "2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 경북매일 2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 - 경북매일",
+        "published": "Fri, 01 Jan 2027 11:55:00 GMT",
+        "published_kst": "2027-01-01T20:55:00+09:00",
         "domain": "google.com",
         "key_figures": [
-          "10%"
+          "2027"
         ],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[최정봉의 호모 인베스티쿠스] 카리스마를 경계하라 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VVEZhX28xc2ZvMHRvRE1ySEFXODc5dmFnMHhDcUt1clFzemtJenJMVGJYWEpaVGZXWEhFTU4wcC0xMVpiYWZqcmZkTUduUjU5THY1N0FVczVtZw?oc=5",
-        "summary": "[최정봉의 호모 인베스티쿠스] 카리스마를 경계하라 한국경제 [최정봉의 호모 인베스티쿠스] 카리스마를 경계하라 - 한국경제",
-        "published": "Fri, 01 Jan 2027 08:31:16 GMT",
-        "published_kst": "2027-01-01T17:31:16+09:00",
-        "domain": "google.com",
-        "key_figures": [],
-        "why_matters": "핵심 동향 파악.",
-        "whats_next": "후속 지표/발표 모니터."
-      },
-      {
-        "title": "[구본경의 동남아를 걷다] 한국도 아세안도 뭉쳐야 산다 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IMHNucWgzMVNRNHc0U3F4X3dKeEJHbl9Lb3BHVkc3UFB4TDZrdmc4aUhLNlVMX29oQWNfbjN2Z2pfV0pRck50UmM4NHE3WC1UM3RYZmtTMVJDUQ?oc=5",
-        "summary": "[구본경의 동남아를 걷다] 한국도 아세안도 뭉쳐야 산다 한국경제 [구본경의 동남아를 걷다] 한국도 아세안도 뭉쳐야 산다 - 한국경제",
-        "published": "Fri, 01 Jan 2027 08:30:16 GMT",
-        "published_kst": "2027-01-01T17:30:16+09:00",
-        "domain": "google.com",
-        "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       }
     ],
     "world": [
       {
-        "title": "The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models - SupplyChainBrain",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY2hESWlKTnY2T282WlRiTXFWVVRSZTJtN0ZmTDhHcWROUDZOWmJfbjMxbVZfSTFQclhSZzJNNkRNTjNMdmhDR1h3Vm9ZXzF0WnR0ZXJlUDNBTXhYQUhGaDIzaWZsME1zQTJxYVZ6a2xLbWhjQXp5NXRMLU5xVnBuOVUwUGxpUkFtWjRULXRHT056VzZ4TlNzLUJlV25INUtDNkVPM0s3aWllNGdkc3pKMkE2RjJ3Mk9Lam05ekR6TFFBTGNScl9pTzNvMldMRjJHUjJxWnRWd0FLWENDa3pjbXRDczFMQ1NRdjVFX2lYSGxEOEdJUGRZcHJZZWZhZ0gw?oc=5",
-        "summary": "The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models SupplyChainBrain The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models - SupplyChainBrain",
-        "published": "Fri, 01 Jan 2027 07:11:54 GMT",
-        "published_kst": "2027-01-01T16:11:54+09:00",
+        "title": "RCEP marks five years, boosting regional trade, supply chain integration - 巴士的報",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOThCbFlUd1RtWlh6clRoNHBfTWdNTUJCMEhzVkRURkpCUXFpLS1YTG42cUNLNEFWOVlTWm5ib1VsU3ZzNVVzNEttMEhxeDc1Um1HeTMydkxZd3dNZGRwRE9ZZldZOThMUnNjY2VBNnQ4WlJjTGhzMS1RVF83UlRhN2ZJSVhwRHNaVTV0LW53SDFVUzVwMFY4eFdGZWk1RXpucXBvMlU0dzBHRmlxMks4UThwcDEtaUhzT3lxRGZZcw?oc=5",
+        "summary": "RCEP marks five years, boosting regional trade, supply chain integration 巴士的報 RCEP marks five years, boosting regional trade, supply chain integration - 巴士的報",
+        "published": "Fri, 01 Jan 2027 12:30:00 GMT",
+        "published_kst": "2027-01-01T21:30:00+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "Picking on the Present: Supply chains as the fabric of global hegemony - The Edge Malaysia",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93S01VWlB2alFwMXJCSXdwamZyT3pHb0VzNzFnOGQyeDdNYUJKODRsVllTVF82VVR2ZTRPN2diYy16LTFPOGhEOWZKNExwVE9i?oc=5",
-        "summary": "Picking on the Present: Supply chains as the fabric of global hegemony The Edge Malaysia Picking on the Present: Supply chains as the fabric of global hegemony - The Edge Malaysia",
-        "published": "Fri, 01 Jan 2027 03:30:00 GMT",
-        "published_kst": "2027-01-01T12:30:00+09:00",
+        "title": "TVS Supply Chain Solutions completes merger of five subsidiaries from January 1, 2027 - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGNCWDNySVVXRHZUN2djUXdkU2htX3c2b0Q0UzV4MnJIWlUtZkJCNHl2dkpkaTlvbmxHSDQwWXoxdVowLWhNR2pxVFh2eEUxdUI4LTlmbm83a21xMTlVRlNoeUZQejZtdlhKVmtjMGZNQ0Iyd1owUzNTOHpQTW9XMEk0aUlZbWJzcVJtVGNLeERCUzBrUHJPS2QxOHZKZy1MQmEzT0ZlNXJVTGNRaGhKcExqd1ZTX21PQkZqcHFRazZ3b29w?oc=5",
+        "summary": "TVS Supply Chain Solutions completes merger of five subsidiaries from January 1, 2027 scanx.trade TVS Supply Chain Solutions completes merger of five subsidiaries from January 1, 2027 - scanx.trade",
+        "published": "Fri, 01 Jan 2027 11:09:16 GMT",
+        "published_kst": "2027-01-01T20:09:16+09:00",
         "domain": "google.com",
-        "key_figures": [],
+        "key_figures": [
+          "2027"
+        ],
         "why_matters": "핵심 동향 파악.",
         "whats_next": "후속 지표/발표 모니터."
       },
       {
-        "title": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlNQZnV3RHRTUVhqaTZRdGw2ZmF2eVdvcGJrTHpGdzUtTmF6S0pVN3lFcTJhTXc3ekJNQUpIaU1zWDZtMmdKdmQ1UGo4a01JekotOThMbkx6ZkswTFAxZmNicVBwRzJNTmJvS0ttYy1GWm5fdlAzdDZRYlJPXzlYWkR1a3Z6eEVwa1c3d3NGb2xLcDF5S3lFWGNrdHRNRWVJUmtLZE82YzlxTE5paXlCSjVsanlaVTV3cHMyOEJKSWtsUU1FcWRrTXU2aGs0QjQwanc?oc=5",
-        "summary": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender Rudaw US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw",
-        "published": "Thu, 31 Dec 2026 18:31:52 GMT",
-        "published_kst": "2027-01-01T03:31:52+09:00",
+        "title": "TVS Supply Chain Solutions’ Five-Company Merger Takes Effect - Multibagg AI",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUpVWmJwLUkybzhfTnR3V2ZiVHRDenhXTUo3M0xWMVZwZzRQRUozZHJySkdJSDNoTDRRQXJnM0FmajdpRmtldEsxaEdqNUNxYjZxNmNZZjc2UUYteVBvS1RNcFdpNzhiUGZvWnBfV1ExcUpSN3lVRmFZUXpLU2xUT3ZRMF9Rek0?oc=5",
+        "summary": "TVS Supply Chain Solutions’ Five-Company Merger Takes Effect Multibagg AI TVS Supply Chain Solutions’ Five-Company Merger Takes Effect - Multibagg AI",
+        "published": "Fri, 01 Jan 2027 10:33:06 GMT",
+        "published_kst": "2027-01-01T19:33:06+09:00",
         "domain": "google.com",
         "key_figures": [],
         "why_matters": "핵심 동향 파악.",
@@ -153,6 +155,6 @@
       }
     ]
   },
-  "wrap_summary": "and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027 Will the Iran war end in 2027? A June deal unraveled. / 반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" 한국경제 반도체가 이끈 '수출 빅4'…\"올해도 10%대 중반 증가\" - 한국경제 / The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models SupplyChainBrain The Predictability Premium: Navigating Financial Risk with Dedicated Capacity Models - SupplyChainBrain",
+  "wrap_summary": "White House unveils national space security strategy with eye on superiority Baltimore Sun White House unveils national space security strategy with eye on superiority - Baltimore Sun / 경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 네이버 프리미엄콘텐츠 경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다 - 네이버 프리미엄콘텐츠 / RCEP marks five years, boosting regional trade, supply chain integration 巴士的報 RCEP marks five years, boosting regional trade, supply chain integration - 巴士的報",
   "invest_summary": ""
 }
